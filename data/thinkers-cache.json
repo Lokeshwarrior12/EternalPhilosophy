@@ -102,5 +102,92 @@
       }
     ],
     "mode": "wikipedia-grounded"
+  },
+  "plato": {
+    "seed": {
+      "id": "thinker-280",
+      "slug": "plato",
+      "name": "Plato",
+      "nativeName": "Πλάτων",
+      "periodLabel": "c. 428–348 BCE",
+      "eraBucket": "classical",
+      "primaryRole": "Philosopher",
+      "regions": [
+        "Mediterranean",
+        "Athens",
+        "Greece"
+      ],
+      "collections": [
+        "greek-roman",
+        "political-economic"
+      ],
+      "schoolsAndTraditions": [
+        "Platonism",
+        "Academy"
+      ],
+      "keyWorks": [
+        {
+          "title": "The Republic",
+          "bookSlug": "the-republic"
+        },
+        {
+          "title": "Phaedrus"
+        },
+        {
+          "title": "Symposium"
+        }
+      ],
+      "summary": "Founder of the Academy articulating eternal Forms, the divided line, and the tripartite soul.",
+      "connections": [
+        {
+          "name": "Plato",
+          "slug": "plato",
+          "relation": "Cross-civilizational philosophical resonance"
+        },
+        {
+          "name": "Gautama Buddha",
+          "slug": "gautama-buddha",
+          "relation": "Global inquiry into awareness and human flourishing"
+        }
+      ],
+      "featured": true,
+      "archiveSlug": "plato"
+    },
+    "wikipediaSummary": "Plato was an ancient Greek philosopher of Classical Athens who is most commonly considered the foundational thinker of the Western philosophical tradition. An innovator of the literary dialogue and dialectic forms, Plato influenced all the major areas of theoretical philosophy and practical philosophy, and was the founder of the Academy, a philosophical school in Athens where Plato taught the collection of philosophical theories that would later become known as Platonism.",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Plato",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Plato_Silanion_Musei_Capitolini_MC1377.png/330px-Plato_Silanion_Musei_Capitolini_MC1377.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "openLibraryWorks": [],
+    "synthesizedSections": {
+      "overview": "Plato was an ancient Greek philosopher of Classical Athens who is most commonly considered the foundational thinker of the Western philosophical tradition. An innovator of the literary dialogue and dialectic forms, Plato influenced all the major areas of theoretical philosophy and practical philosophy, and was the founder of the Academy, a philosophical school in Athens where Plato taught the collection of philosophical theories that would later become known as Platonism.",
+      "biography": "Plato (c. 428–348 BCE) is classified under Philosopher across Mediterranean, Athens, Greece. Founder of the Academy articulating eternal Forms, the divided line, and the tripartite soul.",
+      "historicalContext": "Associated with Platonism, Academy, active during c. 428–348 BCE across Mediterranean and Athens and Greece.",
+      "philosophyAndIdeology": "Founder of the Academy articulating eternal Forms, the divided line, and the tripartite soul. Key contributions center on Platonism, Academy.",
+      "coreConcepts": [
+        "Platonism",
+        "Academy"
+      ],
+      "legacyAndRelevance": "Remembered across Mediterranean, Athens, Greece for works including The Republic, Phaedrus, Symposium and cross-regional intellectual dialogues.",
+      "debatesAndCriticisms": [
+        "Scholars debate how Plato’s core concepts translate across historical periods and languages."
+      ]
+    },
+    "sources": [
+      {
+        "title": "Wikipedia Reference Summary — Plato",
+        "url": "https://en.wikipedia.org/wiki/Plato",
+        "kind": "Reference Encyclopedia"
+      },
+      {
+        "title": "Stanford Encyclopedia Search — Plato",
+        "url": "https://plato.stanford.edu/search/searcher.py?query=Plato",
+        "kind": "Academic Encyclopedia"
+      },
+      {
+        "title": "Library of Congress — Plato",
+        "url": "https://www.loc.gov/search/?q=Plato",
+        "kind": "National Archive"
+      }
+    ],
+    "mode": "wikipedia-grounded"
   }
 }

@@ -69,30 +69,39 @@ export function ThinkerDialoguePanel({
   const [messages, setMessages] = useState<ConversationMessage[]>([]);
   const [loading, setLoading] = useState(false);
   const [errorMsg, setErrorMsg] = useState<string | null>(null);
+  const [lastFailedTurn, setLastFailedTurn] = useState<{ mode: ThinkerInteractionMode; text: string } | null>(null);
   const [aiStatus, setAiStatus] = useState<'configured' | 'unconfigured' | null>(null);
   const [speakingMsgId, setSpeakingMsgId] = useState<string | null>(null);
   const [showVisualSheet, setShowVisualSheet] = useState(false);
 
   const hist = archetype.historicalThinker;
 
-  const sendTurn = async (customMode?: ThinkerInteractionMode, customPrompt?: string) => {
+  const sendTurn = async (
+    customMode?: ThinkerInteractionMode,
+    customPrompt?: string,
+    isRetry = false
+  ) => {
     const activeMode = customMode ?? mode;
-    const text = (customPrompt ?? promptInput).trim() || `Address "${topic}" through ${activeMode} mode.`;
+    const text =
+      (customPrompt ?? promptInput).trim() || `Address "${topic}" through ${activeMode} mode.`;
     setLoading(true);
     setErrorMsg(null);
+    setLastFailedTurn(null);
 
-    const userMsg: ConversationMessage = {
-      id: `user-${Date.now()}`,
-      speaker: 'user',
-      speakerLabel: 'Sovereign (You)',
-      mode: activeMode,
-      text,
-      timestamp: new Date().toISOString(),
-    };
-
-    const nextHistory = [...messages, userMsg];
-    setMessages(nextHistory);
-    if (!customPrompt) setPromptInput('');
+    let nextHistory = messages;
+    if (!isRetry) {
+      const userMsg: ConversationMessage = {
+        id: `user-${Date.now()}`,
+        speaker: 'user',
+        speakerLabel: 'Sovereign (You)',
+        mode: activeMode,
+        text,
+        timestamp: new Date().toISOString(),
+      };
+      nextHistory = [...messages, userMsg];
+      setMessages(nextHistory);
+      if (!customPrompt) setPromptInput('');
+    }
 
     try {
       const res = await api.converseWithThinker({
@@ -105,11 +114,15 @@ export function ThinkerDialoguePanel({
       });
 
       setAiStatus(res.aiStatus);
-      if (res.errorMessage) setErrorMsg(res.errorMessage);
+      if (res.errorMessage) {
+        setErrorMsg(res.errorMessage);
+        setLastFailedTurn({ mode: activeMode, text });
+      }
       if (res.messages.length > 0) {
         setMessages((prev) => [...prev, ...res.messages]);
       }
     } catch (err) {
+      setLastFailedTurn({ mode: activeMode, text });
       setErrorMsg(err instanceof Error ? err.message : 'Unable to reach Thinker Seat.');
     } finally {
       setLoading(false);
@@ -455,8 +468,21 @@ export function ThinkerDialoguePanel({
       )}
 
       {errorMsg && (
-        <div className="p-4 border border-rose-500/40 bg-[var(--bg2)] text-sm text-rose-300">
-          {errorMsg}
+        <div
+          role="alert"
+          className="p-4 border border-rose-500/40 bg-[var(--bg2)] text-sm text-rose-300 flex flex-wrap items-center justify-between gap-3"
+        >
+          <span>{errorMsg}</span>
+          {lastFailedTurn && (
+            <button
+              type="button"
+              disabled={loading}
+              onClick={() => void sendTurn(lastFailedTurn.mode, lastFailedTurn.text, true)}
+              className="px-3.5 py-1.5 bg-[var(--accent)] text-[var(--void)] text-xs font-semibold cursor-pointer disabled:opacity-50"
+            >
+              Retry Seat
+            </button>
+          )}
         </div>
       )}
 

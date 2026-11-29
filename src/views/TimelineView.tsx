@@ -11,14 +11,20 @@ export function TimelineView({ domains, onNavigate }: TimelineViewProps) {
   const [domain, setDomain] = useState('all');
   const [entries, setEntries] = useState<KnowledgeObject[]>([]);
   const [loading, setLoading] = useState(true);
+  const [error, setError] = useState<string | null>(null);
+  const [retryNonce, setRetryNonce] = useState(0);
 
   useEffect(() => {
     let active = true;
     setLoading(true);
+    setError(null);
     api
       .getTimeline(domain)
       .then((res) => {
         if (active) setEntries(res.entries);
+      })
+      .catch((err) => {
+        if (active) setError(err instanceof Error ? err.message : 'Unable to load timeline.');
       })
       .finally(() => {
         if (active) setLoading(false);
@@ -26,7 +32,7 @@ export function TimelineView({ domains, onNavigate }: TimelineViewProps) {
     return () => {
       active = false;
     };
-  }, [domain]);
+  }, [domain, retryNonce]);
 
   return (
     <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-8">
@@ -65,6 +71,20 @@ export function TimelineView({ domains, onNavigate }: TimelineViewProps) {
 
       {loading ? (
         <p className="text-sm text-[#9DA2BE]">Loading chronological timeline...</p>
+      ) : error ? (
+        <div
+          role="alert"
+          className="p-5 rounded-xl border border-[#D97757]/50 bg-[#0F1224] text-sm text-[#F4C4B6] flex flex-wrap items-center justify-between gap-3"
+        >
+          <span>{error}</span>
+          <button
+            type="button"
+            onClick={() => setRetryNonce((n) => n + 1)}
+            className="px-4 py-1.5 rounded bg-[#D4A359] text-[#080912] text-xs font-semibold cursor-pointer"
+          >
+            Retry
+          </button>
+        </div>
       ) : (
         <ol className="space-y-4 border-l border-white/15 ml-3 pl-6">
           {entries.map((entry) => (

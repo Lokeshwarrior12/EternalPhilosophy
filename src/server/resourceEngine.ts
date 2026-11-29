@@ -1,5 +1,3 @@
-import fs from 'node:fs';
-import path from 'node:path';
 import { GoogleGenAI, Type } from '@google/genai';
 import { KNOWLEDGE_OBJECTS } from '../data/knowledgeObjects.ts';
 import { VERIFIED_QUOTES } from '../data/textsAndQuotes.ts';
@@ -18,9 +16,15 @@ import type {
   Relationship,
   TopicExplorationPayload,
 } from '../shared/types.ts';
+import {
+  readSeededJson,
+  resolveSeedDataFile,
+  resolveWritableCacheFile,
+  safeWriteJson,
+} from './storagePaths.ts';
 
-const CACHE_DIR = path.resolve(process.cwd(), 'data');
-const CACHE_FILE = path.join(CACHE_DIR, 'resource-cache.json');
+const SEED_CACHE_FILE = resolveSeedDataFile('resource-cache.json');
+const WRITABLE_CACHE_FILE = resolveWritableCacheFile('resource-cache.json');
 const CACHE_TTL_MS = 24 * 60 * 60 * 1000;
 
 interface CacheEntry {
@@ -34,37 +38,28 @@ let diskLoaded = false;
 function loadDiskCache() {
   if (diskLoaded) return;
   diskLoaded = true;
-  try {
-    if (!fs.existsSync(CACHE_FILE)) return;
-    const raw = fs.readFileSync(CACHE_FILE, 'utf-8');
-    const parsed = JSON.parse(raw) as Record<string, CacheEntry>;
-    const now = Date.now();
-    for (const [k, v] of Object.entries(parsed)) {
-      if (v && typeof v.expiresAt === 'number' && v.expiresAt > now && v.payload) {
-        memoryCache.set(k, v);
-      }
+  const parsed = readSeededJson<Record<string, CacheEntry>>(
+    SEED_CACHE_FILE,
+    WRITABLE_CACHE_FILE
+  );
+  if (!parsed) return;
+  const now = Date.now();
+  for (const [k, v] of Object.entries(parsed)) {
+    if (v && typeof v.expiresAt === 'number' && v.expiresAt > now && v.payload) {
+      memoryCache.set(k, v);
     }
-  } catch {
-    // ignore corrupt cache file
   }
 }
 
 function persistDiskCache() {
-  try {
-    if (!fs.existsSync(CACHE_DIR)) {
-      fs.mkdirSync(CACHE_DIR, { recursive: true });
+  const now = Date.now();
+  const out: Record<string, CacheEntry> = {};
+  for (const [k, v] of memoryCache.entries()) {
+    if (v.expiresAt > now) {
+      out[k] = v;
     }
-    const now = Date.now();
-    const out: Record<string, CacheEntry> = {};
-    for (const [k, v] of memoryCache.entries()) {
-      if (v.expiresAt > now) {
-        out[k] = v;
-      }
-    }
-    fs.writeFileSync(CACHE_FILE, JSON.stringify(out, null, 2), 'utf-8');
-  } catch {
-    // ignore disk cache write failure
   }
+  safeWriteJson(WRITABLE_CACHE_FILE, out);
 }
 
 function getGeminiClient(): GoogleGenAI | null {

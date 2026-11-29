@@ -1,5 +1,3 @@
-import fs from 'node:fs';
-import path from 'node:path';
 import type {
   BookUserState,
   ContentClassification,
@@ -20,6 +18,13 @@ import type {
   ValidationReviewStatus,
 } from '../shared/types.ts';
 import { transitionEditorialStatus } from '../shared/logic.ts';
+import {
+  isServerlessRuntime,
+  readSeededJson,
+  resolveSeedDataFile,
+  resolveWritableCacheFile,
+  safeWriteJson,
+} from './storagePaths.ts';
 
 export interface RuntimeStoreData {
   bookmarks: UserBookmark[];
@@ -33,8 +38,9 @@ export interface RuntimeStoreData {
   validationReviews: Record<string, EditorialReview>;
 }
 
-const DATA_DIR = path.resolve(process.cwd(), 'data');
-const STORE_PATH = path.join(DATA_DIR, 'runtime-store.json');
+const SEED_STORE_PATH = resolveSeedDataFile('runtime-store.json');
+const WRITABLE_STORE_PATH = resolveWritableCacheFile('runtime-store.json');
+const KV_STORE_KEY = 'eternal-philosophy:runtime-store:v1';
 
 const DEFAULT_ROYAL_PROFILE: RoyalCourtUserProfile = {
   royalTitle: 'Sovereign Seeker',
@@ -170,43 +176,140 @@ const DEFAULT_STORE: RuntimeStoreData = {
   validationReviews: {},
 };
 
-function ensureStoreFile(): RuntimeStoreData {
-  if (!fs.existsSync(DATA_DIR)) {
-    fs.mkdirSync(DATA_DIR, { recursive: true });
-  }
-  if (!fs.existsSync(STORE_PATH)) {
-    fs.writeFileSync(STORE_PATH, JSON.stringify(DEFAULT_STORE, null, 2), 'utf-8');
+function mergeWithDefaultStore(parsed: Partial<RuntimeStoreData> | null | undefined): RuntimeStoreData {
+  if (!parsed || typeof parsed !== 'object') {
     return structuredClone(DEFAULT_STORE);
   }
+  return {
+    bookmarks: Array.isArray(parsed.bookmarks)
+      ? parsed.bookmarks
+      : structuredClone(DEFAULT_STORE.bookmarks),
+    notes: Array.isArray(parsed.notes)
+      ? parsed.notes
+      : structuredClone(DEFAULT_STORE.notes),
+    progress: Array.isArray(parsed.progress)
+      ? parsed.progress
+      : structuredClone(DEFAULT_STORE.progress),
+    contributions: Array.isArray(parsed.contributions)
+      ? parsed.contributions
+      : structuredClone(DEFAULT_STORE.contributions),
+    corrections: Array.isArray(parsed.corrections) ? parsed.corrections : [],
+    contentGaps: Array.isArray(parsed.contentGaps) ? parsed.contentGaps : [],
+    bookStates:
+      parsed.bookStates && typeof parsed.bookStates === 'object' ? parsed.bookStates : {},
+    royalProfile: {
+      ...structuredClone(DEFAULT_ROYAL_PROFILE),
+      ...(parsed.royalProfile ?? {}),
+    },
+    validationReviews:
+      parsed.validationReviews && typeof parsed.validationReviews === 'object'
+        ? parsed.validationReviews
+        : {},
+  };
+}
+
+function getKvConfig(): { url: string; token: string } | null {
+  const url = (
+    process.env.KV_REST_API_URL ||
+    process.env.UPSTASH_REDIS_REST_URL ||
+    ''
+  ).trim();
+  const token = (
+    process.env.KV_REST_API_TOKEN ||
+    process.env.UPSTASH_REDIS_REST_TOKEN ||
+    ''
+  ).trim();
+  if (!url || !token) return null;
+  return { url: url.replace(/\/+$/, ''), token };
+}
+
+export function getStorageMode(): 'upstash-kv' | 'serverless-tmp' | 'local-fs' {
+  if (getKvConfig()) return 'upstash-kv';
+  if (isServerlessRuntime() || WRITABLE_STORE_PATH !== SEED_STORE_PATH) {
+    return 'serverless-tmp';
+  }
+  return 'local-fs';
+}
+
+let storeCache: RuntimeStoreData = mergeWithDefaultStore(
+  readSeededJson<Partial<RuntimeStoreData>>(SEED_STORE_PATH, WRITABLE_STORE_PATH)
+);
+let kvDirty = false;
+let lastKvHydrateAt = 0;
+
+export function isKvDirty(): boolean {
+  return kvDirty && Boolean(getKvConfig());
+}
+
+export async function hydrateStore(): Promise<void> {
+  const kv = getKvConfig();
+  if (!kv) return;
+  const now = Date.now();
+  if (now - lastKvHydrateAt < 4000) return;
+
   try {
-    const raw = fs.readFileSync(STORE_PATH, 'utf-8');
-    const parsed = JSON.parse(raw) as Partial<RuntimeStoreData>;
-    return {
-      bookmarks: parsed.bookmarks ?? structuredClone(DEFAULT_STORE.bookmarks),
-      notes: parsed.notes ?? structuredClone(DEFAULT_STORE.notes),
-      progress: parsed.progress ?? structuredClone(DEFAULT_STORE.progress),
-      contributions: parsed.contributions ?? structuredClone(DEFAULT_STORE.contributions),
-      corrections: parsed.corrections ?? [],
-      contentGaps: parsed.contentGaps ?? [],
-      bookStates: parsed.bookStates ?? {},
-      royalProfile: {
-        ...structuredClone(DEFAULT_ROYAL_PROFILE),
-        ...(parsed.royalProfile ?? {}),
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 2500);
+    const res = await fetch(`${kv.url}/get/${encodeURIComponent(KV_STORE_KEY)}`, {
+      method: 'GET',
+      signal: controller.signal,
+      headers: {
+        Authorization: `Bearer ${kv.token}`,
       },
-      validationReviews: parsed.validationReviews ?? {},
-    };
+    });
+    clearTimeout(timer);
+
+    lastKvHydrateAt = Date.now();
+    if (!res.ok) return;
+
+    const payload = (await res.json()) as { result?: string | Partial<RuntimeStoreData> | null };
+    if (!payload?.result) return;
+
+    const parsed =
+      typeof payload.result === 'string'
+        ? (JSON.parse(payload.result) as Partial<RuntimeStoreData>)
+        : payload.result;
+    storeCache = mergeWithDefaultStore(parsed);
+    safeWriteJson(WRITABLE_STORE_PATH, storeCache);
   } catch {
-    return structuredClone(DEFAULT_STORE);
+    // Non-fatal: continue with bundled seed / /tmp runtime store
   }
 }
 
-let storeCache: RuntimeStoreData = ensureStoreFile();
+export async function flushStore(): Promise<void> {
+  if (!kvDirty) return;
+  const kv = getKvConfig();
+  if (!kv) {
+    kvDirty = false;
+    return;
+  }
+
+  try {
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 2500);
+    const res = await fetch(kv.url, {
+      method: 'POST',
+      signal: controller.signal,
+      headers: {
+        Authorization: `Bearer ${kv.token}`,
+        'Content-Type': 'application/json',
+      },
+      body: JSON.stringify(['SET', KV_STORE_KEY, JSON.stringify(storeCache)]),
+    });
+    clearTimeout(timer);
+    if (res.ok) {
+      kvDirty = false;
+    }
+  } catch {
+    // Non-fatal in case of transient KV outage; /tmp still holds current state
+  }
+}
 
 function saveStore() {
-  if (!fs.existsSync(DATA_DIR)) {
-    fs.mkdirSync(DATA_DIR, { recursive: true });
+  safeWriteJson(WRITABLE_STORE_PATH, storeCache);
+  if (getKvConfig()) {
+    kvDirty = true;
   }
-  fs.writeFileSync(STORE_PATH, JSON.stringify(storeCache, null, 2), 'utf-8');
 }
 
 export function getStore(): RuntimeStoreData {

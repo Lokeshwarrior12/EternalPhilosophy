@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { ArrowLeft, BookOpen, Bookmark, Check, Flag, GitCompare, Network, Sun, Moon } from 'lucide-react';
-import { api, type ProfilePayload, type ThinkerArchivePayload } from '../lib/api';
+import { api, ApiError, type ProfilePayload, type ThinkerArchivePayload } from '../lib/api';
 import {
   CitationPopover,
   EvidenceMetadataStrip,
@@ -37,16 +37,20 @@ export function ProfileView({
   const [dynamicThinker, setDynamicThinker] = useState<DynamicThinkerProfile | null>(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
+  const [isNotFoundError, setIsNotFoundError] = useState(false);
+  const [retryNonce, setRetryNonce] = useState(0);
   const [readingMode, setReadingMode] = useState(true);
 
   const [noteText, setNoteText] = useState(existingNote);
   const [noteSavedMsg, setNoteSavedMsg] = useState('');
+  const [noteErrorMsg, setNoteErrorMsg] = useState<string | null>(null);
 
   const [correctionOpen, setCorrectionOpen] = useState(false);
   const [issueType, setIssueType] = useState('citation');
   const [corrDesc, setCorrDesc] = useState('');
   const [corrSource, setCorrSource] = useState('');
   const [corrSubmitted, setCorrSubmitted] = useState(false);
+  const [corrError, setCorrError] = useState<string | null>(null);
 
   useEffect(() => {
     setNoteText(existingNote);
@@ -56,9 +60,15 @@ export function ProfileView({
     let active = true;
     setLoading(true);
     setError(null);
+    setIsNotFoundError(false);
     setData(null);
     setThinkerArchive(null);
     setDynamicThinker(null);
+
+    const isTrueNotFound = (err: unknown): boolean =>
+      err instanceof ApiError &&
+      err.status === 404 &&
+      err.code !== 'ENDPOINT_NOT_FOUND';
 
     const load = async () => {
       if (!isKnownObject) {
@@ -101,16 +111,21 @@ export function ProfileView({
           }
         }
       } catch (err) {
+        let dynErr: unknown = null;
         try {
           const dyn = await api.getDynamicThinkerProfile(slug);
           if (active && dyn) {
             setDynamicThinker(dyn);
             return;
           }
-        } catch {
-          // ignore
+        } catch (e2) {
+          dynErr = e2;
         }
-        if (active) setError(err instanceof Error ? err.message : 'Unable to load profile');
+        if (active) {
+          const primaryNotFound = isTrueNotFound(err) && isTrueNotFound(dynErr);
+          setIsNotFoundError(primaryNotFound);
+          setError(err instanceof Error ? err.message : 'Unable to load profile');
+        }
       }
     };
 
@@ -120,7 +135,7 @@ export function ProfileView({
     return () => {
       active = false;
     };
-  }, [slug, isKnownObject]);
+  }, [slug, isKnownObject, retryNonce]);
 
   if (loading) {
     return (
@@ -148,13 +163,30 @@ export function ProfileView({
   if (error || !data) {
     return (
       <div className="max-w-3xl mx-auto px-4 sm:px-6 py-16 text-center space-y-4">
-        <h1 className="font-serif-display text-3xl text-[#ECEBF4]">Entry Not Found</h1>
-        <p className="text-sm text-[#9DA2BE]">{error ?? 'The requested knowledge object could not be located.'}</p>
+        <h1 className="font-serif-display text-3xl text-[#ECEBF4]">
+          {isNotFoundError ? 'Entry Not Found' : 'Profile Service Unavailable'}
+        </h1>
+        <p className="text-sm text-[#9DA2BE]">
+          {error ?? 'The requested knowledge object could not be located.'}
+        </p>
         <div className="flex flex-wrap justify-center gap-3">
+          {!isNotFoundError && (
+            <button
+              type="button"
+              onClick={() => setRetryNonce((n) => n + 1)}
+              className="px-4 py-2 text-xs font-semibold bg-[#D4A359] text-[#080912] rounded-lg cursor-pointer"
+            >
+              Retry
+            </button>
+          )}
           <button
             type="button"
             onClick={() => onNavigate('/thinkers')}
-            className="px-4 py-2 text-xs font-semibold bg-[#D4A359] text-[#080912] rounded-lg cursor-pointer"
+            className={`px-4 py-2 text-xs font-semibold rounded-lg cursor-pointer ${
+              isNotFoundError
+                ? 'bg-[#D4A359] text-[#080912]'
+                : 'border border-white/15 text-[#ECEBF4]'
+            }`}
           >
             Browse 250+ Global Thinkers
           </button>
@@ -200,23 +232,33 @@ export function ProfileView({
   const handleSaveNote = async (e: React.FormEvent) => {
     e.preventDefault();
     if (!noteText.trim()) return;
-    await onSaveNote(object.slug, object.title, noteText.trim());
-    setNoteSavedMsg('Saved to your notes');
-    setTimeout(() => setNoteSavedMsg(''), 2500);
+    setNoteErrorMsg(null);
+    try {
+      await onSaveNote(object.slug, object.title, noteText.trim());
+      setNoteSavedMsg('Saved to your notes');
+      setTimeout(() => setNoteSavedMsg(''), 2500);
+    } catch (err) {
+      setNoteErrorMsg(err instanceof Error ? err.message : 'Unable to save note.');
+    }
   };
 
   const handleCorrectionSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     if (!corrDesc.trim()) return;
-    await api.submitCorrection({
-      objectSlug: object.slug,
-      issueType,
-      description: corrDesc.trim(),
-      suggestedSource: corrSource.trim() || undefined,
-    });
-    setCorrSubmitted(true);
-    setCorrDesc('');
-    setCorrSource('');
+    setCorrError(null);
+    try {
+      await api.submitCorrection({
+        objectSlug: object.slug,
+        issueType,
+        description: corrDesc.trim(),
+        suggestedSource: corrSource.trim() || undefined,
+      });
+      setCorrSubmitted(true);
+      setCorrDesc('');
+      setCorrSource('');
+    } catch (err) {
+      setCorrError(err instanceof Error ? err.message : 'Unable to submit correction report.');
+    }
   };
 
   return (
@@ -547,6 +589,11 @@ export function ProfileView({
                   </span>
                 )}
               </div>
+              {noteErrorMsg && (
+                <p role="alert" className="text-xs text-[#D97757]">
+                  {noteErrorMsg}
+                </p>
+              )}
             </form>
 
             {/* Report Citation / Correction */}
@@ -606,6 +653,11 @@ export function ProfileView({
                             : 'bg-[#080912] border-white/15'
                         }`}
                       />
+                      {corrError && (
+                        <p role="alert" className="text-xs text-[#D97757]">
+                          {corrError}
+                        </p>
+                      )}
                       <button
                         type="submit"
                         className="px-3 py-1.5 text-xs font-semibold bg-[#D4A359] text-[#080912] rounded-md cursor-pointer"

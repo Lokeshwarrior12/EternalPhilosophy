@@ -84,11 +84,13 @@ export function KnowledgeIntegrityDashboard({ onNavigate }: KnowledgeIntegrityDa
   const [reviewActor, setReviewActor] = useState('Senior Editorial Reviewer');
   const [reviewNote, setReviewNote] = useState('');
   const [savingReview, setSavingReview] = useState(false);
+  const [reviewError, setReviewError] = useState<string | null>(null);
 
   // Live External URL Check state
   const [urlInput, setUrlInput] = useState('https://whc.unesco.org/en/list/241/');
   const [urlResult, setUrlResult] = useState<UrlReachabilityResult | null>(null);
   const [checkingUrl, setCheckingUrl] = useState(false);
+  const [urlError, setUrlError] = useState<string | null>(null);
 
   const loadReport = async () => {
     setLoading(true);
@@ -148,6 +150,7 @@ export function KnowledgeIntegrityDashboard({ onNavigate }: KnowledgeIntegrityDa
     e.preventDefault();
     if (!selectedEntity) return;
     setSavingReview(true);
+    setReviewError(null);
     try {
       await api.saveValidationReview({
         entityKey: selectedEntity.entityKey,
@@ -158,6 +161,8 @@ export function KnowledgeIntegrityDashboard({ onNavigate }: KnowledgeIntegrityDa
         currentStatus: selectedEntity.reviewStatus,
       });
       await loadReport();
+    } catch (err) {
+      setReviewError(err instanceof Error ? err.message : 'Unable to save editorial review.');
     } finally {
       setSavingReview(false);
     }
@@ -168,9 +173,12 @@ export function KnowledgeIntegrityDashboard({ onNavigate }: KnowledgeIntegrityDa
     if (!clean) return;
     if (urlToCheck) setUrlInput(urlToCheck);
     setCheckingUrl(true);
+    setUrlError(null);
     try {
       const res = await api.checkExternalUrl(clean);
       setUrlResult(res);
+    } catch (err) {
+      setUrlError(err instanceof Error ? err.message : 'Unable to check URL reachability.');
     } finally {
       setCheckingUrl(false);
     }
@@ -576,6 +584,12 @@ export function KnowledgeIntegrityDashboard({ onNavigate }: KnowledgeIntegrityDa
                     />
                   </div>
 
+                  {reviewError && (
+                    <p role="alert" className="text-xs text-rose-400">
+                      {reviewError}
+                    </p>
+                  )}
+
                   <button
                     type="submit"
                     disabled={savingReview}
@@ -642,6 +656,12 @@ export function KnowledgeIntegrityDashboard({ onNavigate }: KnowledgeIntegrityDa
               {checkingUrl ? 'Checking HTTP Status...' : 'Check Reachability'}
             </button>
           </form>
+
+          {urlError && (
+            <div role="alert" className="p-3 border border-rose-500/40 bg-[var(--bg2)] text-xs text-rose-300">
+              {urlError}
+            </div>
+          )}
 
           {urlResult && (
             <div className="p-4 bg-[var(--bg2)] border border-[var(--rule)] space-y-2 text-xs">

@@ -79,6 +79,7 @@ export function IntellectualGamesHub({
     followUpQuestion: string;
   } | null>(null);
   const [beliefLoading, setBeliefLoading] = useState(false);
+  const [beliefError, setBeliefError] = useState<string | null>(null);
 
   // Game 03: Eight Ways to Explain
   const [eightConcept, setEightConcept] = useState('Consciousness');
@@ -119,6 +120,7 @@ export function IntellectualGamesHub({
     followUpQuestion: string;
   } | null>(null);
   const [verdictLoading, setVerdictLoading] = useState(false);
+  const [verdictError, setVerdictError] = useState<string | null>(null);
 
   const activeScenario =
     THOUGHT_EXPERIMENT_SCENARIOS.find((s) => s.id === expId) ?? THOUGHT_EXPERIMENT_SCENARIOS[0];
@@ -130,6 +132,7 @@ export function IntellectualGamesHub({
     e.preventDefault();
     if (!beliefDefense.trim()) return;
     setBeliefLoading(true);
+    setBeliefError(null);
     try {
       const res = await api.evaluateRoyalGame({
         gameType: 'defend_belief',
@@ -142,6 +145,8 @@ export function IntellectualGamesHub({
         prompt: beliefClaim,
         decisionSummary: beliefDefense.slice(0, 180),
       });
+    } catch (err) {
+      setBeliefError(err instanceof Error ? err.message : 'Unable to evaluate belief defense.');
     } finally {
       setBeliefLoading(false);
     }
@@ -151,6 +156,7 @@ export function IntellectualGamesHub({
     e.preventDefault();
     if (!userVerdict.trim()) return;
     setVerdictLoading(true);
+    setVerdictError(null);
     try {
       const res = await api.evaluateRoyalGame({
         gameType: 'final_judgment',
@@ -163,6 +169,8 @@ export function IntellectualGamesHub({
         prompt: judgmentQuestion,
         decisionSummary: userVerdict.slice(0, 180),
       });
+    } catch (err) {
+      setVerdictError(err instanceof Error ? err.message : 'Unable to evaluate Sovereign verdict.');
     } finally {
       setVerdictLoading(false);
     }
@@ -300,6 +308,12 @@ export function IntellectualGamesHub({
                 {beliefLoading ? 'Evaluating Defense...' : 'Submit Defense to Panel'}
               </button>
             </form>
+
+            {beliefError && (
+              <div role="alert" className="p-3 border border-rose-500/40 bg-[var(--bg2)] text-xs text-rose-300">
+                {beliefError}
+              </div>
+            )}
 
             {beliefEval && (
               <div className="p-4 bg-[var(--bg2)] border border-[var(--accent)]/40 space-y-2 text-sm">
@@ -757,6 +771,12 @@ export function IntellectualGamesHub({
                 {verdictLoading ? 'Synthesizer Reviewing...' : 'Deliver Verdict to Seat 08 (Synthesizer)'}
               </button>
             </form>
+
+            {verdictError && (
+              <div role="alert" className="p-3 border border-rose-500/40 bg-[var(--bg2)] text-xs text-rose-300">
+                {verdictError}
+              </div>
+            )}
 
             {verdictEval && (
               <div className="p-4 bg-[var(--bg2)] border border-[var(--accent)]/40 space-y-2 text-sm">

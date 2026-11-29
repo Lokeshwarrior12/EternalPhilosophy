@@ -12,18 +12,32 @@ export function AtlasView({ initialRegionSlug, onNavigate }: AtlasViewProps) {
   const [regions, setRegions] = useState<RegionWithCount[]>([]);
   const [selected, setSelected] = useState<RegionWithCount | null>(null);
   const [loading, setLoading] = useState(true);
+  const [error, setError] = useState<string | null>(null);
+  const [retryNonce, setRetryNonce] = useState(0);
 
   useEffect(() => {
+    let active = true;
+    setLoading(true);
+    setError(null);
     api
       .getAtlasRegions()
       .then((res) => {
+        if (!active) return;
         setRegions(res.regions);
         const match =
           res.regions.find((r) => r.slug === initialRegionSlug) ?? res.regions[0] ?? null;
         setSelected(match);
       })
-      .finally(() => setLoading(false));
-  }, [initialRegionSlug]);
+      .catch((err) => {
+        if (active) setError(err instanceof Error ? err.message : 'Unable to load atlas regions.');
+      })
+      .finally(() => {
+        if (active) setLoading(false);
+      });
+    return () => {
+      active = false;
+    };
+  }, [initialRegionSlug, retryNonce]);
 
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-8">
@@ -59,6 +73,20 @@ export function AtlasView({ initialRegionSlug, onNavigate }: AtlasViewProps) {
 
       {loading ? (
         <div className="h-[460px] rounded-xl border border-white/10 bg-[#0F1224]" />
+      ) : error ? (
+        <div
+          role="alert"
+          className="p-6 rounded-xl border border-[#D97757]/50 bg-[#0F1224] text-sm text-[#F4C4B6] flex flex-wrap items-center justify-between gap-3"
+        >
+          <span>{error}</span>
+          <button
+            type="button"
+            onClick={() => setRetryNonce((n) => n + 1)}
+            className="px-4 py-1.5 rounded bg-[#D4A359] text-[#080912] text-xs font-semibold cursor-pointer"
+          >
+            Retry Atlas
+          </button>
+        </div>
       ) : (
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
           <div className="lg:col-span-7">

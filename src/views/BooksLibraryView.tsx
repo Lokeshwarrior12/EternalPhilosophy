@@ -59,11 +59,14 @@ export function BooksLibraryView({ bookStates, onNavigate }: BooksLibraryViewPro
   const [curated, setCurated] = useState<BookSummaryCard[]>([]);
   const [discovered, setDiscovered] = useState<BookSummaryCard[]>([]);
   const [loading, setLoading] = useState(true);
+  const [error, setError] = useState<string | null>(null);
+  const [retryNonce, setRetryNonce] = useState(0);
   const [levelFilter, setLevelFilter] = useState<'all' | 'Beginner' | 'Intermediate' | 'Advanced'>('all');
 
   useEffect(() => {
     let active = true;
     setLoading(true);
+    setError(null);
     api
       .getBooks(activeQuery || undefined)
       .then((res) => {
@@ -71,13 +74,16 @@ export function BooksLibraryView({ bookStates, onNavigate }: BooksLibraryViewPro
         setCurated(res.curated);
         setDiscovered(res.discovered);
       })
+      .catch((err) => {
+        if (active) setError(err instanceof Error ? err.message : 'Unable to load book catalog.');
+      })
       .finally(() => {
         if (active) setLoading(false);
       });
     return () => {
       active = false;
     };
-  }, [activeQuery]);
+  }, [activeQuery, retryNonce]);
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
@@ -223,8 +229,25 @@ export function BooksLibraryView({ bookStates, onNavigate }: BooksLibraryViewPro
         </div>
       )}
 
+      {/* Error */}
+      {!loading && error && (
+        <div
+          role="alert"
+          className="p-6 rounded-2xl border border-[#D97757]/50 bg-[#0F1224] text-sm text-[#F4C4B6] flex flex-wrap items-center justify-between gap-3"
+        >
+          <span>{error}</span>
+          <button
+            type="button"
+            onClick={() => setRetryNonce((n) => n + 1)}
+            className="px-4 py-1.5 rounded-lg bg-[#E3B55B] text-[#05060B] text-xs font-semibold cursor-pointer"
+          >
+            Retry Books Library
+          </button>
+        </div>
+      )}
+
       {/* Curated Book Studios */}
-      {!loading && (
+      {!loading && !error && (
         <section className="space-y-4">
           <div className="flex items-baseline justify-between gap-2">
             <h2 className="font-serif-display text-2xl sm:text-3xl font-semibold text-[#ECEBF4]">

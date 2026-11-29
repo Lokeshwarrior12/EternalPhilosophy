@@ -171,8 +171,18 @@ export function IntegrityLabView({ onNavigate }: IntegrityLabViewProps) {
       </section>
 
       {error && (
-        <div className="p-5 rounded-none border border-rose-500/30 bg-[var(--card-bg)] text-sm text-rose-400">
-          {error}
+        <div
+          role="alert"
+          className="p-5 rounded-none border border-rose-500/30 bg-[var(--card-bg)] text-sm text-rose-400 flex flex-wrap items-center justify-between gap-3"
+        >
+          <span>{error}</span>
+          <button
+            type="button"
+            onClick={() => void runAnalysis(queryInput)}
+            className="px-3.5 py-1.5 rounded-[2px] bg-[var(--accent)] text-[var(--void)] text-xs font-semibold cursor-pointer"
+          >
+            Retry Audit
+          </button>
         </div>
       )}
 

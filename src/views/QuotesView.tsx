@@ -19,14 +19,20 @@ export function QuotesView({ onNavigate }: QuotesViewProps) {
   const [query, setQuery] = useState('');
   const [quotes, setQuotes] = useState<Quote[]>([]);
   const [loading, setLoading] = useState(true);
+  const [error, setError] = useState<string | null>(null);
+  const [retryNonce, setRetryNonce] = useState(0);
 
   useEffect(() => {
     let active = true;
     setLoading(true);
+    setError(null);
     api
       .getQuotes(confidence, query)
       .then((res) => {
         if (active) setQuotes(res.quotes);
+      })
+      .catch((err) => {
+        if (active) setError(err instanceof Error ? err.message : 'Unable to load quotes.');
       })
       .finally(() => {
         if (active) setLoading(false);
@@ -34,7 +40,7 @@ export function QuotesView({ onNavigate }: QuotesViewProps) {
     return () => {
       active = false;
     };
-  }, [confidence, query]);
+  }, [confidence, query, retryNonce]);
 
   return (
     <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-8">
@@ -80,6 +86,20 @@ export function QuotesView({ onNavigate }: QuotesViewProps) {
 
       {loading ? (
         <p className="text-sm text-[#9DA2BE]">Loading quotes...</p>
+      ) : error ? (
+        <div
+          role="alert"
+          className="p-5 rounded-xl border border-[#D97757]/50 bg-[#0F1224] text-sm text-[#F4C4B6] flex flex-wrap items-center justify-between gap-3"
+        >
+          <span>{error}</span>
+          <button
+            type="button"
+            onClick={() => setRetryNonce((n) => n + 1)}
+            className="px-4 py-1.5 rounded bg-[#D4A359] text-[#080912] text-xs font-semibold cursor-pointer"
+          >
+            Retry
+          </button>
+        </div>
       ) : (
         <div className="space-y-4">
           {quotes.map((q) => (

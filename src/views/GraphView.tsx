@@ -17,10 +17,13 @@ export function GraphView({ centerSlug, onNavigate }: GraphViewProps) {
     'disagreement',
   ]);
   const [loading, setLoading] = useState(true);
+  const [error, setError] = useState<string | null>(null);
+  const [retryNonce, setRetryNonce] = useState(0);
 
   useEffect(() => {
     let active = true;
     setLoading(true);
+    setError(null);
     api
       .getGraph({ center: centerSlug, depth: 2, classes: activeClasses })
       .then((res) => {
@@ -29,13 +32,16 @@ export function GraphView({ centerSlug, onNavigate }: GraphViewProps) {
           setEdges(res.edges);
         }
       })
+      .catch((err) => {
+        if (active) setError(err instanceof Error ? err.message : 'Unable to load knowledge graph.');
+      })
       .finally(() => {
         if (active) setLoading(false);
       });
     return () => {
       active = false;
     };
-  }, [centerSlug, activeClasses]);
+  }, [centerSlug, activeClasses, retryNonce]);
 
   const toggleClass = (cls: RelationshipClass) => {
     setActiveClasses((prev) => {
@@ -75,6 +81,20 @@ export function GraphView({ centerSlug, onNavigate }: GraphViewProps) {
       {loading ? (
         <div className="h-[540px] rounded-xl border border-white/10 bg-[#0F1224] flex items-center justify-center text-sm text-[#9DA2BE]">
           Computing 3D knowledge topology...
+        </div>
+      ) : error ? (
+        <div
+          role="alert"
+          className="p-6 rounded-xl border border-[#D97757]/50 bg-[#0F1224] text-sm text-[#F4C4B6] flex flex-wrap items-center justify-between gap-3"
+        >
+          <span>{error}</span>
+          <button
+            type="button"
+            onClick={() => setRetryNonce((n) => n + 1)}
+            className="px-4 py-1.5 rounded bg-[#D4A359] text-[#080912] text-xs font-semibold cursor-pointer"
+          >
+            Retry Graph
+          </button>
         </div>
       ) : (
         <GraphCanvas

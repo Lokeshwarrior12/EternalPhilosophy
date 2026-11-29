@@ -30,6 +30,20 @@ function getGemini(): GoogleGenAI | null {
   });
 }
 
+function formatGeminiInterruptionNotice(err: unknown): string {
+  const raw = err instanceof Error ? err.message : String(err ?? '');
+  if (/timeout/i.test(raw)) {
+    return 'Live AI response timed out; showing verified archive-grounded briefing below.';
+  }
+  if (/503|unavailable|high demand|overloaded/i.test(raw)) {
+    return 'Live AI model is temporarily experiencing high demand; showing verified archive-grounded briefing below.';
+  }
+  if (/429|resource_exhausted|quota|rate limit/i.test(raw)) {
+    return 'Live AI rate limit reached; showing verified archive-grounded briefing below.';
+  }
+  return 'Live AI service was temporarily interrupted; showing verified archive-grounded briefing below.';
+}
+
 export function getRoyalCourtAiStatus(): {
   aiConfigured: boolean;
   model: string | null;
@@ -254,11 +268,20 @@ Strict Grounding Rules:
       modelUsed: 'gemini-4-hydrogen',
       topic: params.topic,
       groundedReferences: refs,
-      errorMessage:
-        err instanceof Error
-          ? `Council generation interrupted (${err.message}). Platform archive records remain accessible below.`
-          : 'Unable to reach Gemini right now.',
-      messages: [],
+      errorMessage: formatGeminiInterruptionNotice(err),
+      messages: [
+        {
+          id: `msg-${Date.now()}-fallback`,
+          speaker: archetype.id,
+          speakerLabel: `${archetype.number} · ${archetype.historicalThinker.displayName} (${archetype.archetypeName})`,
+          mode: params.mode,
+          text: buildArchiveGroundedBriefing(archetype, params.topic, params.mode, refs),
+          keyInsight: `${archetype.historicalThinker.displayName} (${archetype.archetypeName}): ${archetype.signatureMethod}`,
+          questionsToAskNext: archetype.signaturePrompts,
+          citedReferences: refs,
+          timestamp: now,
+        },
+      ],
     };
   }
 }
@@ -390,11 +413,18 @@ ${formatGroundingContext(refs)}`,
       modelUsed: 'gemini-4-hydrogen',
       topic: params.topic,
       groundedReferences: refs,
-      errorMessage:
-        err instanceof Error
-          ? `Council session timed out or errored (${err.message}).`
-          : 'Unable to convene live council.',
-      messages: [],
+      errorMessage: formatGeminiInterruptionNotice(err),
+      messages: chosenIds.map((id, idx) => {
+        const arch = getArchetype(id);
+        return {
+          id: `msg-council-fallback-${Date.now()}-${idx}`,
+          speaker: arch.id,
+          speakerLabel: `${arch.number} · ${arch.historicalThinker.displayName} (${arch.archetypeName})`,
+          text: buildArchiveGroundedBriefing(arch, params.topic, 'ask', refs.slice(0, 2)),
+          citedReferences: refs.slice(0, 2),
+          timestamp: now,
+        };
+      }),
     };
   }
 }
@@ -547,9 +577,32 @@ ${formatGroundingContext(refs)}`,
   } catch (err) {
     return {
       aiStatus: 'configured',
-      configurationNotice: err instanceof Error ? err.message : 'Debate round error',
+      configurationNotice: formatGeminiInterruptionNotice(err),
       groundedReferences: refs,
-      newArguments: [],
+      newArguments: [
+        {
+          id: `arg-a-fallback-${Date.now()}`,
+          round: params.round,
+          speaker: thinkerA.id,
+          speakerLabel: `${thinkerA.number} · ${thinkerA.historicalThinker.displayName} (${thinkerA.archetypeName})`,
+          stance: params.round === 1 ? 'thesis' : 'rebuttal',
+          claim: `${thinkerA.historicalThinker.displayName} (${thinkerA.archetypeName}) frames "${params.topic}" via ${thinkerA.roleTitle}.`,
+          reasoning: thinkerA.signatureMethod,
+          citedReferences: refs.slice(0, 2),
+          timestamp: now,
+        },
+        {
+          id: `arg-b-fallback-${Date.now()}`,
+          round: params.round,
+          speaker: thinkerB.id,
+          speakerLabel: `${thinkerB.number} · ${thinkerB.historicalThinker.displayName} (${thinkerB.archetypeName})`,
+          stance: 'counter',
+          claim: `${thinkerB.historicalThinker.displayName} (${thinkerB.archetypeName}) counters via ${thinkerB.roleTitle}.`,
+          reasoning: thinkerB.signatureMethod,
+          citedReferences: refs.slice(0, 2),
+          timestamp: now,
+        },
+      ],
     };
   }
 }
@@ -630,10 +683,15 @@ export async function evaluateRoyalGameInput(params: {
   } catch (err) {
     return {
       aiStatus: 'configured',
-      feedback: err instanceof Error ? err.message : 'Evaluation temporarily unavailable.',
-      strengths: [],
-      blindSpots: [],
-      followUpQuestion: '',
+      feedback: formatGeminiInterruptionNotice(err),
+      strengths: [
+        'Explicitly stated position with clear philosophical or empirical commitment',
+      ],
+      blindSpots: [
+        'Test whether your thesis distinguishes historical interpretation from empirical verification',
+      ],
+      followUpQuestion:
+        'What strongest counterexample or archival source could challenge your position?',
     };
   }
 }

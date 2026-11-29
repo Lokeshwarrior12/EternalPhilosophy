@@ -30,12 +30,18 @@ export function ContributeView({ domains, regions }: ContributeViewProps) {
   const [sensitivity, setSensitivity] = useState<SensitivityLevel>('open');
   const [submittedBy, setSubmittedBy] = useState('');
   const [error, setError] = useState<string | null>(null);
+  const [queueError, setQueueError] = useState<string | null>(null);
   const [submitting, setSubmitting] = useState(false);
 
   const loadQueue = () => {
+    setLoading(true);
+    setQueueError(null);
     api
       .getContributions()
       .then((res) => setContributions(res.contributions))
+      .catch((err) => {
+        setQueueError(err instanceof Error ? err.message : 'Unable to load review queue.');
+      })
       .finally(() => setLoading(false));
   };
 
@@ -302,6 +308,20 @@ export function ContributeView({ domains, regions }: ContributeViewProps) {
 
           {loading ? (
             <p className="text-sm text-[#9DA2BE]">Loading review queue...</p>
+          ) : queueError ? (
+            <div
+              role="alert"
+              className="p-5 rounded-xl border border-[#D97757]/50 bg-[#0F1224] text-sm text-[#F4C4B6] flex flex-wrap items-center justify-between gap-3"
+            >
+              <span>{queueError}</span>
+              <button
+                type="button"
+                onClick={loadQueue}
+                className="px-4 py-1.5 rounded bg-[#D4A359] text-[#080912] text-xs font-semibold cursor-pointer"
+              >
+                Retry Queue
+              </button>
+            </div>
           ) : (
             <div className="space-y-4">
               {contributions.map((item) => (

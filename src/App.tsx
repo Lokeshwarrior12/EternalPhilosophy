@@ -82,6 +82,7 @@ export default function App() {
   const [progress, setProgress] = useState<UserProgress[]>([]);
   const [bookStates, setBookStates] = useState<Record<string, BookUserState>>({});
   const [bootLoading, setBootLoading] = useState(true);
+  const [bootError, setBootError] = useState<string | null>(null);
 
   const reducedMotion = useReducedMotion();
   const { scrollY } = useScrollProgress();
@@ -203,21 +204,51 @@ export default function App() {
     return () => window.removeEventListener('keydown', onKeyDown);
   }, []);
 
-  useEffect(() => {
-    Promise.all([api.getTaxonomy(), api.getObjects(), api.getMe()])
-      .then(([tax, objs, me]) => {
-        setDomains(tax.domains);
-        setLibraries(tax.libraries);
-        setRegions(tax.regions);
-        setSources(tax.sources);
-        setAllObjects(objs.items);
-        setBookmarks(me.bookmarks);
-        setNotes(me.notes);
-        setProgress(me.progress);
-        setBookStates(me.bookStates ?? {});
-      })
-      .finally(() => setBootLoading(false));
+  const loadCatalog = useCallback(async () => {
+    setBootLoading(true);
+    setBootError(null);
+    const [taxRes, objRes, meRes] = await Promise.allSettled([
+      api.getTaxonomy(),
+      api.getObjects(),
+      api.getMe(),
+    ]);
+
+    let fatalError: string | null = null;
+    if (taxRes.status === 'fulfilled') {
+      setDomains(taxRes.value.domains);
+      setLibraries(taxRes.value.libraries);
+      setRegions(taxRes.value.regions);
+      setSources(taxRes.value.sources);
+    } else {
+      fatalError =
+        taxRes.reason instanceof Error
+          ? taxRes.reason.message
+          : 'Unable to load archive taxonomy.';
+    }
+
+    if (objRes.status === 'fulfilled') {
+      setAllObjects(objRes.value.items);
+    } else if (!fatalError) {
+      fatalError =
+        objRes.reason instanceof Error
+          ? objRes.reason.message
+          : 'Unable to load archive catalog.';
+    }
+
+    if (meRes.status === 'fulfilled') {
+      setBookmarks(meRes.value.bookmarks);
+      setNotes(meRes.value.notes);
+      setProgress(meRes.value.progress);
+      setBookStates(meRes.value.bookStates ?? {});
+    }
+
+    setBootError(fatalError);
+    setBootLoading(false);
   }, []);
+
+  useEffect(() => {
+    void loadCatalog();
+  }, [loadCatalog]);
 
   const handleToggleBookmark = async (slug: string, title: string, type: string) => {
     const res = await api.toggleBookmark({ objectSlug: slug, title, type });
@@ -562,6 +593,23 @@ export default function App() {
         id="main-content"
         className={`flex-1 ${isFullBleedHeroRoute ? '' : 'pt-20'}`}
       >
+        {bootError && !isFullBleedHeroRoute && (
+          <div
+            role="alert"
+            className="max-w-7xl mx-auto px-5 sm:px-8 pt-4"
+          >
+            <div className="p-3.5 rounded-xl border border-[#D97757]/50 bg-[#D97757]/10 flex flex-wrap items-center justify-between gap-3 text-xs text-[#F4C4B6]">
+              <span>Catalog sync issue: {bootError}</span>
+              <button
+                type="button"
+                onClick={() => void loadCatalog()}
+                className="px-3 py-1.5 rounded bg-[#E3B55B] text-[#05060B] font-semibold cursor-pointer"
+              >
+                Retry Sync
+              </button>
+            </div>
+          </div>
+        )}
         {renderMain()}
       </main>
 

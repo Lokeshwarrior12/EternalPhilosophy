@@ -126,6 +126,7 @@ export function ThinkersEncyclopediaView({
   const [featuredThinkers, setFeaturedThinkers] = useState<GlobalThinkerSeed[]>([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
+  const [retryNonce, setRetryNonce] = useState(0);
 
   useEffect(() => {
     setQuery(initialQuery);
@@ -166,7 +167,7 @@ export function ThinkersEncyclopediaView({
     return () => {
       active = false;
     };
-  }, [query, collection, region, era, role, page]);
+  }, [query, collection, region, era, role, page, retryNonce]);
 
   const openThinker = (t: GlobalThinkerSeed) => {
     const targetSlug = t.archiveSlug || t.slug;
@@ -461,8 +462,18 @@ export function ThinkersEncyclopediaView({
         )}
 
         {!loading && error && (
-          <div className="p-6 rounded-none border border-rose-500/30 bg-[var(--card-bg)] text-sm text-rose-400">
-            {error}
+          <div
+            role="alert"
+            className="p-6 rounded-none border border-rose-500/30 bg-[var(--card-bg)] text-sm text-rose-400 flex flex-wrap items-center justify-between gap-3"
+          >
+            <span>{error}</span>
+            <button
+              type="button"
+              onClick={() => setRetryNonce((n) => n + 1)}
+              className="px-4 py-1.5 rounded-[2px] bg-[var(--accent)] text-[var(--void)] text-xs font-semibold cursor-pointer"
+            >
+              Retry
+            </button>
           </div>
         )}
 

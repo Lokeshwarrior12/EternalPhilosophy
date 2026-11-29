@@ -50,6 +50,7 @@ export function BookStudioView({
   const [noteSavedMsg, setNoteSavedMsg] = useState('');
   const [coverFailed, setCoverFailed] = useState(false);
   const [portraitFailed, setPortraitFailed] = useState(false);
+  const [retryNonce, setRetryNonce] = useState(0);
 
   useEffect(() => {
     setNoteText(savedState?.notes ?? '');
@@ -88,7 +89,7 @@ export function BookStudioView({
       active = false;
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [slug, titleHint, authorHint]);
+  }, [slug, titleHint, authorHint, retryNonce]);
 
   const pageShell = lightMode ? 'bg-[#FBF9F5] text-[#1C1917]' : 'bg-[#080912] text-[#ECEBF4]';
   const mutedCol = lightMode ? 'text-[#57534E]' : 'text-[#9DA2BE]';
@@ -117,13 +118,22 @@ export function BookStudioView({
       <div className="max-w-3xl mx-auto px-5 py-28 text-center space-y-4">
         <h1 className="font-display text-3xl text-[#ECEBF4]">Book Studio Unavailable</h1>
         <p className="text-sm text-[#9DA2BE]">{error || 'Unable to load this book.'}</p>
-        <button
-          type="button"
-          onClick={() => onNavigate('/books')}
-          className="px-5 py-2.5 rounded-xl text-xs font-semibold bg-[#E3B55B] text-[#05060B] cursor-pointer"
-        >
-          Return to Books Library
-        </button>
+        <div className="flex flex-wrap justify-center gap-3">
+          <button
+            type="button"
+            onClick={() => setRetryNonce((n) => n + 1)}
+            className="px-5 py-2.5 rounded-xl text-xs font-semibold bg-[#E3B55B] text-[#05060B] cursor-pointer"
+          >
+            Retry
+          </button>
+          <button
+            type="button"
+            onClick={() => onNavigate('/books')}
+            className="px-5 py-2.5 rounded-xl text-xs font-semibold border border-white/15 text-[#ECEBF4] cursor-pointer"
+          >
+            Return to Books Library
+          </button>
+        </div>
       </div>
     );
   }

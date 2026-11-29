@@ -1,5 +1,3 @@
-import fs from 'node:fs';
-import path from 'node:path';
 import type {
   DiscoveredImageItem,
   ImageDiscoveryResult,
@@ -12,9 +10,15 @@ import {
   stripHtmlTags,
 } from '../shared/bookStudioLogic.ts';
 import { isSafePublicHttpUrl } from '../shared/explorerLogic.ts';
+import {
+  readSeededJson,
+  resolveSeedDataFile,
+  resolveWritableCacheFile,
+  safeWriteJson,
+} from './storagePaths.ts';
 
-const CACHE_DIR = path.resolve(process.cwd(), 'data');
-const MEDIA_CACHE_PATH = path.join(CACHE_DIR, 'media-cache.json');
+const SEED_MEDIA_CACHE_PATH = resolveSeedDataFile('media-cache.json');
+const WRITABLE_MEDIA_CACHE_PATH = resolveWritableCacheFile('media-cache.json');
 const CACHE_TTL_MS = 1000 * 60 * 60 * 24;
 const USER_AGENT = 'EternalPhilosophyArchive/1.0 (https://github.com/eternal-philosophy; scholarly educational platform)';
 
@@ -26,36 +30,27 @@ interface CachedMediaEntry {
 const memoryMediaCache = new Map<string, CachedMediaEntry>();
 
 function loadDiskCache() {
-  try {
-    if (!fs.existsSync(MEDIA_CACHE_PATH)) return;
-    const raw = fs.readFileSync(MEDIA_CACHE_PATH, 'utf-8');
-    const parsed = JSON.parse(raw) as Record<string, CachedMediaEntry>;
-    for (const [k, v] of Object.entries(parsed)) {
-      if (v && v.result && typeof v.timestamp === 'number') {
-        memoryMediaCache.set(k, v);
-      }
+  const parsed = readSeededJson<Record<string, CachedMediaEntry>>(
+    SEED_MEDIA_CACHE_PATH,
+    WRITABLE_MEDIA_CACHE_PATH
+  );
+  if (!parsed) return;
+  for (const [k, v] of Object.entries(parsed)) {
+    if (v && v.result && typeof v.timestamp === 'number') {
+      memoryMediaCache.set(k, v);
     }
-  } catch {
-    // ignore corrupt disk cache
   }
 }
 
 loadDiskCache();
 
 function persistDiskCache() {
-  try {
-    if (!fs.existsSync(CACHE_DIR)) {
-      fs.mkdirSync(CACHE_DIR, { recursive: true });
-    }
-    const entries = Array.from(memoryMediaCache.entries()).slice(-150);
-    const obj: Record<string, CachedMediaEntry> = {};
-    for (const [k, v] of entries) {
-      obj[k] = v;
-    }
-    fs.writeFileSync(MEDIA_CACHE_PATH, JSON.stringify(obj, null, 2), 'utf-8');
-  } catch {
-    // ignore disk cache write failure
+  const entries = Array.from(memoryMediaCache.entries()).slice(-150);
+  const obj: Record<string, CachedMediaEntry> = {};
+  for (const [k, v] of entries) {
+    obj[k] = v;
   }
+  safeWriteJson(WRITABLE_MEDIA_CACHE_PATH, obj);
 }
 
 async function fetchJsonWithTimeout<T>(url: string, timeoutMs = 4500): Promise<T | null> {

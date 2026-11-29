@@ -71,6 +71,8 @@ export function ExploreView({
   const [query, setQuery] = useState<string>(initialQuery);
   const [items, setItems] = useState<KnowledgeObject[]>([]);
   const [loading, setLoading] = useState(true);
+  const [error, setError] = useState<string | null>(null);
+  const [retryNonce, setRetryNonce] = useState(0);
   const [showAllLibraries, setShowAllLibraries] = useState(false);
   const [showEncyclopedia, setShowEncyclopedia] = useState(false);
 
@@ -93,10 +95,17 @@ export function ExploreView({
   useEffect(() => {
     let active = true;
     setLoading(true);
+    setError(null);
     api
       .getObjects({ type, domain, region, library, era, q: query })
       .then((res) => {
         if (active) setItems(res.items);
+      })
+      .catch((err) => {
+        if (active) {
+          setItems([]);
+          setError(err instanceof Error ? err.message : 'Unable to load knowledge entries.');
+        }
       })
       .finally(() => {
         if (active) setLoading(false);
@@ -104,7 +113,7 @@ export function ExploreView({
     return () => {
       active = false;
     };
-  }, [type, domain, region, library, era, query]);
+  }, [type, domain, region, library, era, query, retryNonce]);
 
   const resetFilters = () => {
     setType('all');
@@ -128,7 +137,11 @@ export function ExploreView({
           </p>
         </div>
         <div className="font-mono-tabular text-xs text-[#E3B55B]">
-          {loading ? 'Loading...' : `${items.length} verified entries`}
+          {loading
+            ? 'Loading...'
+            : error
+            ? 'Archive unavailable'
+            : `${items.length} verified entries`}
         </div>
       </div>
 
@@ -366,6 +379,21 @@ export function ExploreView({
           {[1, 2, 3, 4, 5, 6].map((n) => (
             <div key={n} className="h-44 rounded-[22px] border border-white/10 bg-[#0F1224]/60" />
           ))}
+        </div>
+      ) : error ? (
+        <div
+          role="alert"
+          className="glass rounded-[24px] p-10 text-center space-y-4 border border-[#D97757]/50"
+        >
+          <p className="font-display text-2xl text-[#ECEBF4]">Unable to Load Knowledge Archive</p>
+          <p className="text-sm text-[#F4C4B6] max-w-xl mx-auto">{error}</p>
+          <button
+            type="button"
+            onClick={() => setRetryNonce((n) => n + 1)}
+            className="px-5 py-2 text-xs font-semibold bg-[#E3B55B] text-[#05060B] rounded-full cursor-pointer"
+          >
+            Retry
+          </button>
         </div>
       ) : items.length === 0 ? (
         <div className="glass rounded-[24px] p-10 text-center space-y-3">

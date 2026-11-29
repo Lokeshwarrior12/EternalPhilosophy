@@ -45,6 +45,7 @@ export function CouncilAndDebatePanel({
   );
   const [councilMessages, setCouncilMessages] = useState<ConversationMessage[]>([]);
   const [councilLoading, setCouncilLoading] = useState(false);
+  const [councilError, setCouncilError] = useState<string | null>(null);
   const [councilAiStatus, setCouncilAiStatus] = useState<'configured' | 'unconfigured' | null>(null);
 
   // Debate state
@@ -54,6 +55,7 @@ export function CouncilAndDebatePanel({
   const [debateArgs, setDebateArgs] = useState<DebateArgument[]>([]);
   const [interruptInput, setInterruptInput] = useState('');
   const [debateLoading, setDebateLoading] = useState(false);
+  const [debateError, setDebateError] = useState<string | null>(null);
   const [debateAiStatus, setDebateAiStatus] = useState<'configured' | 'unconfigured' | null>(null);
   const [judgmentNote, setJudgmentNote] = useState('');
   const [judgmentChoice, setJudgmentChoice] = useState<ThinkerArchetypeId | 'tie'>('tie');
@@ -73,6 +75,7 @@ export function CouncilAndDebatePanel({
     e.preventDefault();
     if (!councilQuestion.trim()) return;
     setCouncilLoading(true);
+    setCouncilError(null);
     onHighlightSpeakers(selectedSeats);
 
     try {
@@ -91,6 +94,8 @@ export function CouncilAndDebatePanel({
         timestamp: new Date().toISOString(),
       };
       setCouncilMessages((prev) => [...prev, userTurn, ...res.messages]);
+    } catch (err) {
+      setCouncilError(err instanceof Error ? err.message : 'Unable to convene Royal Council.');
     } finally {
       setCouncilLoading(false);
     }
@@ -98,6 +103,7 @@ export function CouncilAndDebatePanel({
 
   const handleRunDebateRound = async (withInterrupt = false) => {
     setDebateLoading(true);
+    setDebateError(null);
     setDebateSavedNotice(null);
     onHighlightSpeakers([thinkerA, thinkerB]);
 
@@ -130,6 +136,8 @@ export function CouncilAndDebatePanel({
       setDebateArgs([...baseArgs, ...res.newArguments]);
       setDebateRound(nextRound);
       if (withInterrupt) setInterruptInput('');
+    } catch (err) {
+      setDebateError(err instanceof Error ? err.message : 'Unable to advance debate round.');
     } finally {
       setDebateLoading(false);
     }
@@ -268,6 +276,12 @@ export function CouncilAndDebatePanel({
             </div>
           </form>
 
+          {councilError && (
+            <div role="alert" className="p-4 border border-rose-500/40 bg-[var(--bg2)] text-xs text-rose-300">
+              {councilError}
+            </div>
+          )}
+
           {councilAiStatus === 'unconfigured' && (
             <div className="p-4 border border-amber-500/40 bg-[var(--bg2)] flex items-start gap-3 text-xs text-amber-200">
               <AlertCircle className="w-4 h-4 text-amber-400 shrink-0 mt-0.5" aria-hidden="true" />
@@ -395,6 +409,12 @@ export function CouncilAndDebatePanel({
 
           {thinkerA === thinkerB && (
             <p className="text-xs text-amber-400">Select two different seats to convene a clash.</p>
+          )}
+
+          {debateError && (
+            <div role="alert" className="p-3 border border-rose-500/40 bg-[var(--bg2)] text-xs text-rose-300">
+              {debateError}
+            </div>
           )}
 
           {debateAiStatus === 'unconfigured' && (

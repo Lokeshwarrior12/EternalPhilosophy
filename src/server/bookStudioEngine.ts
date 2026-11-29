@@ -1,5 +1,3 @@
-import fs from 'node:fs';
-import path from 'node:path';
 import { GoogleGenAI, Type } from '@google/genai';
 import { BOOK_CATALOG, toBookSummaryCard } from '../data/bookCatalog.ts';
 import { KNOWLEDGE_OBJECTS } from '../data/knowledgeObjects.ts';
@@ -10,44 +8,41 @@ import {
 } from '../shared/bookStudioLogic.ts';
 import type { BookOverviewRecord, BookSummaryCard } from '../shared/types.ts';
 import { discoverVisualArchive } from './imageDiscovery.ts';
+import {
+  readSeededJson,
+  resolveSeedDataFile,
+  resolveWritableCacheFile,
+  safeWriteJson,
+} from './storagePaths.ts';
 
-const CACHE_DIR = path.resolve(process.cwd(), 'data');
-const BOOK_CACHE_PATH = path.join(CACHE_DIR, 'book-cache.json');
+const SEED_BOOK_CACHE_PATH = resolveSeedDataFile('book-cache.json');
+const WRITABLE_BOOK_CACHE_PATH = resolveWritableCacheFile('book-cache.json');
 const USER_AGENT = 'EternalPhilosophyArchive/1.0 (https://github.com/eternal-philosophy; scholarly book studio)';
 
 const bookCache = new Map<string, BookOverviewRecord>();
 
 function loadBookCache() {
-  try {
-    if (!fs.existsSync(BOOK_CACHE_PATH)) return;
-    const raw = fs.readFileSync(BOOK_CACHE_PATH, 'utf-8');
-    const parsed = JSON.parse(raw) as Record<string, BookOverviewRecord>;
-    for (const [k, v] of Object.entries(parsed)) {
-      if (v && v.slug && Array.isArray(v.chapters)) {
-        bookCache.set(k, v);
-      }
+  const parsed = readSeededJson<Record<string, BookOverviewRecord>>(
+    SEED_BOOK_CACHE_PATH,
+    WRITABLE_BOOK_CACHE_PATH
+  );
+  if (!parsed) return;
+  for (const [k, v] of Object.entries(parsed)) {
+    if (v && v.slug && Array.isArray(v.chapters)) {
+      bookCache.set(k, v);
     }
-  } catch {
-    // ignore corrupt disk cache
   }
 }
 
 loadBookCache();
 
 function persistBookCache() {
-  try {
-    if (!fs.existsSync(CACHE_DIR)) {
-      fs.mkdirSync(CACHE_DIR, { recursive: true });
-    }
-    const entries = Array.from(bookCache.entries()).slice(-80);
-    const out: Record<string, BookOverviewRecord> = {};
-    for (const [k, v] of entries) {
-      out[k] = v;
-    }
-    fs.writeFileSync(BOOK_CACHE_PATH, JSON.stringify(out, null, 2), 'utf-8');
-  } catch {
-    // ignore write errors
+  const entries = Array.from(bookCache.entries()).slice(-80);
+  const out: Record<string, BookOverviewRecord> = {};
+  for (const [k, v] of entries) {
+    out[k] = v;
   }
+  safeWriteJson(WRITABLE_BOOK_CACHE_PATH, out);
 }
 
 function getGeminiClient(): GoogleGenAI | null {

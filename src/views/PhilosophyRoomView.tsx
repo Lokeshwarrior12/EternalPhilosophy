@@ -79,6 +79,7 @@ export function PhilosophyRoomView({ onNavigate }: PhilosophyRoomViewProps) {
   const [royalProfile, setRoyalProfile] = useState<RoyalCourtUserProfile>(INITIAL_PROFILE);
   const [aiConfigured, setAiConfigured] = useState<boolean>(true);
   const [aiNotice, setAiNotice] = useState<string | null>(null);
+  const [roomError, setRoomError] = useState<string | null>(null);
   const [activeThinkerId, setActiveThinkerId] = useState<ThinkerArchetypeId>('architect');
   const [speakingThinkerIds, setSpeakingThinkerIds] = useState<ThinkerArchetypeId[]>([]);
   const [chamberTopic, setChamberTopic] = useState<string>('Consciousness & Reality');
@@ -107,10 +108,17 @@ export function PhilosophyRoomView({ onNavigate }: PhilosophyRoomViewProps) {
         setRoyalProfile(res.royalProfile);
         setPalaceTheme(res.royalProfile.preferredPalaceTheme || 'vijayanagara');
         setAiConfigured(res.aiStatus.aiConfigured);
+        setRoomError(null);
         if (!res.aiStatus.aiConfigured) setAiNotice(res.aiStatus.notice);
       })
-      .catch(() => {
-        // stay resilient with default initial state
+      .catch((err) => {
+        if (active) {
+          setRoomError(
+            err instanceof Error
+              ? err.message
+              : 'Royal Court chamber sync is unavailable right now.'
+          );
+        }
       });
     return () => {
       active = false;
@@ -554,6 +562,19 @@ export function PhilosophyRoomView({ onNavigate }: PhilosophyRoomViewProps) {
         aria-label="Royal Court Interactive Workspace"
         className="max-w-7xl mx-auto px-5 sm:px-8 py-10 space-y-8"
       >
+        {roomError && (
+          <div role="alert" className="p-4 border border-rose-500/40 bg-[var(--card-bg)] text-xs text-rose-300 flex items-center justify-between gap-4">
+            <span>Chamber notice: {roomError}</span>
+            <button
+              type="button"
+              onClick={() => setRoomError(null)}
+              className="px-3 py-1 border border-rose-500/40 text-xs cursor-pointer"
+            >
+              Dismiss
+            </button>
+          </div>
+        )}
+
         {!aiConfigured && aiNotice && (
           <div className="p-4 border border-amber-500/40 bg-[var(--card-bg)] text-xs text-amber-200 flex items-center justify-between gap-4">
             <span>{aiNotice}</span>

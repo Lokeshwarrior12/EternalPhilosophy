@@ -115,8 +115,18 @@ export function QuestionExplorerView({
       </form>
 
       {error && (
-        <div role="alert" className="p-4 rounded-xl border border-[#D97757]/50 bg-[#D97757]/10 text-sm text-[#F4C4B6]">
-          {error}
+        <div
+          role="alert"
+          className="p-4 rounded-xl border border-[#D97757]/50 bg-[#D97757]/10 text-sm text-[#F4C4B6] flex flex-wrap items-center justify-between gap-3"
+        >
+          <span>{error}</span>
+          <button
+            type="button"
+            onClick={() => void runQuestion(question)}
+            className="px-3.5 py-1.5 rounded bg-[#D4A359] text-[#080912] text-xs font-semibold cursor-pointer"
+          >
+            Retry Query
+          </button>
         </div>
       )}
 

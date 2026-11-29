@@ -25,16 +25,45 @@ export function CompareView({
   onNavigate,
 }: CompareViewProps) {
   const [selectedSlugs, setSelectedSlugs] = useState<string[]>(initialSlugs);
+  const [catalogObjects, setCatalogObjects] = useState<KnowledgeObject[]>(allObjects);
   const [matrix, setMatrix] = useState<ComparisonMatrixResult | null>(null);
   const [loading, setLoading] = useState(true);
+  const [error, setError] = useState<string | null>(null);
+  const [retryNonce, setRetryNonce] = useState(0);
+
+  useEffect(() => {
+    if (allObjects.length > 0) {
+      setCatalogObjects(allObjects);
+      return;
+    }
+    let active = true;
+    api
+      .getObjects()
+      .then((res) => {
+        if (active && res.items.length > 0) setCatalogObjects(res.items);
+      })
+      .catch(() => {
+        // matrix error handler surfaces connectivity problems cleanly
+      });
+    return () => {
+      active = false;
+    };
+  }, [allObjects, retryNonce]);
 
   useEffect(() => {
     let active = true;
     setLoading(true);
+    setError(null);
     api
       .compare(selectedSlugs)
       .then((res) => {
         if (active) setMatrix(res);
+      })
+      .catch((err) => {
+        if (active) {
+          setMatrix(null);
+          setError(err instanceof Error ? err.message : 'Unable to build comparison matrix.');
+        }
       })
       .finally(() => {
         if (active) setLoading(false);
@@ -42,7 +71,7 @@ export function CompareView({
     return () => {
       active = false;
     };
-  }, [selectedSlugs]);
+  }, [selectedSlugs, retryNonce]);
 
   const updateSlot = (index: number, newSlug: string) => {
     setSelectedSlugs((prev) => {
@@ -105,7 +134,7 @@ export function CompareView({
                 className="w-full bg-[#080912] border border-white/15 rounded-lg px-3 py-2 text-sm text-[#ECEBF4]"
               >
                 {idx === 2 && <option value="">— None —</option>}
-                {allObjects.map((o) => (
+                {catalogObjects.map((o) => (
                   <option key={o.slug} value={o.slug}>
                     {o.title}
                   </option>
@@ -116,8 +145,25 @@ export function CompareView({
         </div>
       </div>
 
-      {loading || !matrix ? (
+      {loading ? (
         <p className="text-sm text-[#9DA2BE]">Building comparison matrix...</p>
+      ) : error || !matrix ? (
+        <div
+          role="alert"
+          className="p-6 rounded-xl border border-[#D97757]/50 bg-[#0F1224] space-y-3"
+        >
+          <p className="font-serif-display text-xl text-[#ECEBF4]">Comparison Matrix Unavailable</p>
+          <p className="text-sm text-[#F4C4B6]">
+            {error || 'Unable to load comparison entries right now.'}
+          </p>
+          <button
+            type="button"
+            onClick={() => setRetryNonce((n) => n + 1)}
+            className="px-4 py-2 text-xs font-semibold bg-[#D4A359] text-[#080912] rounded-lg cursor-pointer"
+          >
+            Retry Comparison
+          </button>
+        </div>
       ) : (
         <div className="space-y-8">
           {/* Shared Direct Relationships */}

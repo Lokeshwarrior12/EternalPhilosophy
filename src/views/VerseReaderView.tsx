@@ -17,21 +17,12 @@ export function VerseReaderView({ selectedSlug, onNavigate }: VerseReaderViewPro
   const [readingIvory, setReadingIvory] = useState(true);
   const [selectedSchoolByVerse, setSelectedSchoolByVerse] = useState<Record<string, number>>({});
   const [loading, setLoading] = useState(true);
-
-  useEffect(() => {
-    api.getTexts().then((res) => {
-      setCollections(res.collections);
-      const target = selectedSlug || res.collections[0]?.slug;
-      if (target) {
-        loadCollection(target);
-      } else {
-        setLoading(false);
-      }
-    });
-  }, [selectedSlug]);
+  const [error, setError] = useState<string | null>(null);
+  const [retryNonce, setRetryNonce] = useState(0);
 
   const loadCollection = (slug: string) => {
     setLoading(true);
+    setError(null);
     api
       .getTextVerses(slug)
       .then((res) => {
@@ -39,8 +30,38 @@ export function VerseReaderView({ selectedSlug, onNavigate }: VerseReaderViewPro
         setVerses(res.verses);
         setSource(res.source);
       })
+      .catch((err) => {
+        setError(err instanceof Error ? err.message : 'Unable to load text passages.');
+      })
       .finally(() => setLoading(false));
   };
+
+  useEffect(() => {
+    let active = true;
+    setLoading(true);
+    setError(null);
+    api
+      .getTexts()
+      .then((res) => {
+        if (!active) return;
+        setCollections(res.collections);
+        const target = selectedSlug || res.collections[0]?.slug;
+        if (target) {
+          loadCollection(target);
+        } else {
+          setLoading(false);
+        }
+      })
+      .catch((err) => {
+        if (active) {
+          setError(err instanceof Error ? err.message : 'Unable to load sacred texts.');
+          setLoading(false);
+        }
+      });
+    return () => {
+      active = false;
+    };
+  }, [selectedSlug, retryNonce]);
 
   const shell = readingIvory ? 'bg-[#FBF9F5] text-[#1C1917]' : 'bg-[#080912] text-[#ECEBF4]';
   const card = readingIvory ? 'bg-[#F3EFE6] border-[#DFD8CA]' : 'bg-[#0F1224] border-white/10';
@@ -94,6 +115,22 @@ export function VerseReaderView({ selectedSlug, onNavigate }: VerseReaderViewPro
             </button>
           </div>
         </div>
+
+        {error && (
+          <div
+            role="alert"
+            className="p-4 rounded-xl border border-[#D97757]/50 bg-[#D97757]/10 text-sm text-[#D97757] flex flex-wrap items-center justify-between gap-3"
+          >
+            <span>{error}</span>
+            <button
+              type="button"
+              onClick={() => setRetryNonce((n) => n + 1)}
+              className="px-3.5 py-1.5 rounded bg-[#D4A359] text-[#080912] text-xs font-semibold cursor-pointer"
+            >
+              Retry
+            </button>
+          </div>
+        )}
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
           {/* Text Collection Sidebar */}

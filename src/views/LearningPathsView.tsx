@@ -22,17 +22,31 @@ export function LearningPathsView({
   const [quizAnswers, setQuizAnswers] = useState<Record<string, number>>({});
   const [quizSubmitted, setQuizSubmitted] = useState(false);
   const [loading, setLoading] = useState(true);
+  const [error, setError] = useState<string | null>(null);
+  const [retryNonce, setRetryNonce] = useState(0);
 
   useEffect(() => {
+    let active = true;
+    setLoading(true);
+    setError(null);
     api
       .getPaths()
       .then((res) => {
+        if (!active) return;
         setPaths(res.paths);
         const match = res.paths.find((p) => p.slug === selectedSlug) ?? res.paths[0] ?? null;
         setActivePath(match);
       })
-      .finally(() => setLoading(false));
-  }, [selectedSlug]);
+      .catch((err) => {
+        if (active) setError(err instanceof Error ? err.message : 'Unable to load learning paths.');
+      })
+      .finally(() => {
+        if (active) setLoading(false);
+      });
+    return () => {
+      active = false;
+    };
+  }, [selectedSlug, retryNonce]);
 
   const currentProgress = activePath
     ? progressList.find((p) => p.pathSlug === activePath.slug)
@@ -67,6 +81,20 @@ export function LearningPathsView({
 
       {loading ? (
         <p className="text-sm text-[#9DA2BE]">Loading learning paths...</p>
+      ) : error ? (
+        <div
+          role="alert"
+          className="p-5 rounded-xl border border-[#D97757]/50 bg-[#0F1224] text-sm text-[#F4C4B6] flex flex-wrap items-center justify-between gap-3"
+        >
+          <span>{error}</span>
+          <button
+            type="button"
+            onClick={() => setRetryNonce((n) => n + 1)}
+            className="px-4 py-1.5 rounded bg-[#D4A359] text-[#080912] text-xs font-semibold cursor-pointer"
+          >
+            Retry
+          </button>
+        </div>
       ) : (
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
           <aside className="lg:col-span-4 space-y-3">

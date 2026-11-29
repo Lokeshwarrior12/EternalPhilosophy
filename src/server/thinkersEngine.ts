@@ -1,8 +1,12 @@
-import fs from 'node:fs';
-import path from 'node:path';
 import { GoogleGenAI, Type } from '@google/genai';
 import { GLOBAL_THINKERS_SEED, GLOBAL_THINKER_COLLECTIONS } from '../data/globalThinkersSeed.ts';
 import { filterAndPaginateThinkers } from '../shared/universeUpgradeLogic.ts';
+import {
+  readSeededJson,
+  resolveSeedDataFile,
+  resolveWritableCacheFile,
+  safeWriteJson,
+} from './storagePaths.ts';
 import type {
   DynamicThinkerProfile,
   GlobalThinkerSeed,
@@ -10,33 +14,29 @@ import type {
   ThinkerRoleLabel,
 } from '../shared/types.ts';
 
-const CACHE_FILE = path.resolve(process.cwd(), 'data', 'thinkers-cache.json');
+const SEED_CACHE_FILE = resolveSeedDataFile('thinkers-cache.json');
+const WRITABLE_CACHE_FILE = resolveWritableCacheFile('thinkers-cache.json');
 const profileCache = new Map<string, DynamicThinkerProfile>();
 
 function loadCacheFromDisk() {
-  try {
-    if (fs.existsSync(CACHE_FILE)) {
-      const raw = JSON.parse(fs.readFileSync(CACHE_FILE, 'utf-8')) as Record<string, DynamicThinkerProfile>;
-      for (const [k, v] of Object.entries(raw)) {
-        profileCache.set(k, v);
-      }
+  const raw = readSeededJson<Record<string, DynamicThinkerProfile>>(
+    SEED_CACHE_FILE,
+    WRITABLE_CACHE_FILE
+  );
+  if (!raw) return;
+  for (const [k, v] of Object.entries(raw)) {
+    if (v && v.seed) {
+      profileCache.set(k, v);
     }
-  } catch {
-    // ignore corrupted cache
   }
 }
 
 function saveCacheToDisk() {
-  try {
-    fs.mkdirSync(path.dirname(CACHE_FILE), { recursive: true });
-    const obj: Record<string, DynamicThinkerProfile> = {};
-    for (const [k, v] of profileCache.entries()) {
-      obj[k] = v;
-    }
-    fs.writeFileSync(CACHE_FILE, JSON.stringify(obj, null, 2), 'utf-8');
-  } catch {
-    // non-fatal
+  const obj: Record<string, DynamicThinkerProfile> = {};
+  for (const [k, v] of profileCache.entries()) {
+    obj[k] = v;
   }
+  safeWriteJson(WRITABLE_CACHE_FILE, obj);
 }
 
 loadCacheFromDisk();

@@ -1,486 +1,4 @@
 {
-  "custom|albert einstein|intermediate|default": {
-    "expiresAt": 1795907289249,
-    "payload": {
-      "topic": "Albert Einstein",
-      "objectType": "concept",
-      "depth": "intermediate",
-      "variant": "default",
-      "adaptiveSections": {
-        "introduction": "Albert Einstein is a major subject of human inquiry spanning philosophical analysis, historical context, and interdisciplinary research.",
-        "simpleExplanation": "Think of Albert Einstein as a structured way of making sense of complex patterns in experience, thought, or nature—breaking a big mystery into clearer questions you can test and compare.",
-        "detailedExplanation": "Exploring Albert Einstein at the intermediate level involves distinguishing foundational definitions from historical developments and contemporary debates. Scholars examine both its internal logical structure and its empirical or ethical consequences.",
-        "originAndHistory": "Historical development of Albert Einstein spans multiple intellectual eras and textual traditions.",
-        "keyThinkers": [
-          {
-            "name": "Baruch Spinoza",
-            "role": "1632–1677 CE",
-            "slug": "baruch-spinoza"
-          }
-        ],
-        "corePrinciples": [
-          "Foundational framing of Albert Einstein within its historical and conceptual context.",
-          "Distinction between primary definitions, interpretive schools, and empirical evidence.",
-          "Critical examination of counter-arguments and open questions."
-        ],
-        "realWorldExamples": [
-          "Everyday decision-making: Examining how hidden assumptions shape perception and judgment in Albert Einstein.",
-          "Interdisciplinary dialogue: Comparing classical philosophical insight with contemporary cognitive, scientific, or civic inquiry."
-        ],
-        "relatedTheories": [
-          {
-            "title": "Baruch Spinoza",
-            "relation": "complementary",
-            "summary": "17th-century Dutch-Jewish philosopher whose Ethics argued that God and Nature (Deus sive Natura) are one infinite substance.",
-            "slug": "baruch-spinoza"
-          }
-        ],
-        "whyItMatters": "Understanding Albert Einstein illuminates enduring debates across philosophy, science, ethics, and human culture.",
-        "furtherExploration": [
-          {
-            "title": "Baruch Spinoza",
-            "reason": "Explore how Baruch Spinoza complements Albert Einstein.",
-            "slug": "baruch-spinoza"
-          },
-          {
-            "title": "Primary texts & verified quotes on Albert Einstein",
-            "reason": "Read original-language passages alongside scholarly translations."
-          }
-        ]
-      },
-      "conceptualDiagram": {
-        "title": "Albert Einstein: Conceptual Architecture",
-        "caption": "Structural overview linking historical origin, core claim, critical debate, and connected traditions.",
-        "nodes": [
-          {
-            "id": "center",
-            "label": "Albert Einstein",
-            "role": "concept"
-          },
-          {
-            "id": "origin",
-            "label": "Historical Roots",
-            "role": "origin"
-          },
-          {
-            "id": "principle",
-            "label": "Foundational framing of Albert Einstein wi",
-            "role": "principle"
-          },
-          {
-            "id": "debate",
-            "label": "Key Debate",
-            "role": "tension"
-          },
-          {
-            "id": "bridge",
-            "label": "Baruch Spinoza",
-            "role": "connection"
-          }
-        ],
-        "edges": [
-          {
-            "from": "origin",
-            "to": "center",
-            "label": "shaped"
-          },
-          {
-            "from": "center",
-            "to": "principle",
-            "label": "proposes"
-          },
-          {
-            "from": "center",
-            "to": "debate",
-            "label": "contested on"
-          },
-          {
-            "from": "center",
-            "to": "bridge",
-            "label": "connects with"
-          }
-        ]
-      },
-      "epistemicNote": "Epistemic framing: Distinguishes established historical facts and scientific consensus from philosophical interpretations and open hypotheses.",
-      "scholarlyDisagreements": [
-        "Scholars debate primary textual interpretations and modern cross-disciplinary applications."
-      ],
-      "googleSearch": {
-        "primaryQuery": "Albert Einstein",
-        "primaryUrl": "https://www.google.com/search?q=Albert%20Einstein",
-        "variations": [
-          {
-            "label": "Beginner Explanations",
-            "query": "Albert Einstein simple explanation overview",
-            "url": "https://www.google.com/search?q=Albert%20Einstein%20simple%20explanation%20overview",
-            "intent": "beginner"
-          },
-          {
-            "label": "Advanced Research",
-            "query": "Albert Einstein Stanford Encyclopedia OR peer reviewed journal",
-            "url": "https://www.google.com/search?q=Albert%20Einstein%20Stanford%20Encyclopedia%20OR%20peer%20reviewed%20journal",
-            "intent": "advanced"
-          },
-          {
-            "label": "Historical Background",
-            "query": "Albert Einstein historical origin development primary sources",
-            "url": "https://www.google.com/search?q=Albert%20Einstein%20historical%20origin%20development%20primary%20sources",
-            "intent": "history"
-          },
-          {
-            "label": "Scholarly Interpretations",
-            "query": "Albert Einstein scholarly debate contemporary interpretation",
-            "url": "https://www.google.com/search?q=Albert%20Einstein%20scholarly%20debate%20contemporary%20interpretation",
-            "intent": "scholarly"
-          }
-        ]
-      },
-      "youtubeResources": [
-        {
-          "id": "yt-search-beginner",
-          "category": "youtube",
-          "title": "YouTube Search: Albert Einstein (Beginner Lectures & Explanations)",
-          "url": "https://www.youtube.com/results?search_query=Albert%20Einstein%20explained%20clearly%20introduction",
-          "sourceName": "YouTube Search",
-          "channelName": "University & Educational Channels Query",
-          "description": "Search curated beginner lectures, documentaries, and visual explainers on \"Albert Einstein\".",
-          "level": "Beginner",
-          "verificationStatus": "search_fallback",
-          "verificationNote": "Direct search link (only verified live video IDs are displayed as direct video cards)."
-        },
-        {
-          "id": "yt-search-advanced",
-          "category": "youtube",
-          "title": "YouTube Search: Albert Einstein (Advanced Lectures & Explanations)",
-          "url": "https://www.youtube.com/results?search_query=Albert%20Einstein%20university%20lecture%20philosophy",
-          "sourceName": "YouTube Search",
-          "channelName": "University & Educational Channels Query",
-          "description": "Search curated advanced lectures, documentaries, and visual explainers on \"Albert Einstein\".",
-          "level": "Advanced",
-          "verificationStatus": "search_fallback",
-          "verificationNote": "Direct search link (only verified live video IDs are displayed as direct video cards)."
-        }
-      ],
-      "webResources": [
-        {
-          "id": "seed-sep-search",
-          "category": "webpage",
-          "title": "Stanford Encyclopedia of Philosophy: \"Albert Einstein\"",
-          "url": "https://plato.stanford.edu/search/searcher.py?query=Albert%20Einstein",
-          "sourceName": "Stanford Encyclopedia of Philosophy",
-          "description": "Search peer-reviewed philosophy encyclopedia articles and cross-references.",
-          "level": "Advanced",
-          "verificationStatus": "search_fallback"
-        },
-        {
-          "id": "seed-iep-search",
-          "category": "webpage",
-          "title": "Internet Encyclopedia of Philosophy: \"Albert Einstein\"",
-          "url": "https://iep.utm.edu/?s=Albert%20Einstein",
-          "sourceName": "Internet Encyclopedia of Philosophy",
-          "description": "Accessible yet scholarly peer-reviewed introductions.",
-          "level": "Intermediate",
-          "verificationStatus": "search_fallback"
-        },
-        {
-          "id": "seed-britannica-search",
-          "category": "webpage",
-          "title": "Encyclopædia Britannica: \"Albert Einstein\"",
-          "url": "https://www.britannica.com/search?query=Albert%20Einstein",
-          "sourceName": "Encyclopædia Britannica",
-          "description": "Clear historical and introductory encyclopedia background.",
-          "level": "Beginner",
-          "verificationStatus": "search_fallback"
-        }
-      ],
-      "bookResources": [
-        {
-          "id": "seed-gutenberg-books",
-          "category": "book",
-          "title": "Project Gutenberg Public-Domain Works: \"Albert Einstein\"",
-          "url": "https://www.gutenberg.org/ebooks/search/?query=Albert%20Einstein",
-          "sourceName": "Project Gutenberg",
-          "description": "Legitimate free public-domain primary texts and classic translations.",
-          "whyWorthReading": "Allows direct reading of foundational primary texts without abridgement.",
-          "level": "Intermediate",
-          "isPrimarySource": true,
-          "verificationStatus": "search_fallback"
-        },
-        {
-          "id": "seed-archive-books",
-          "category": "book",
-          "title": "Internet Archive Open Library Texts: \"Albert Einstein\"",
-          "url": "https://archive.org/search?query=Albert%20Einstein&and[]=mediatype%3A%22texts%22",
-          "sourceName": "Internet Archive",
-          "description": "Historical editions, scholarly monographs, and multilingual translations.",
-          "whyWorthReading": "Rich archival coverage of comparative commentaries and historical editions.",
-          "level": "Advanced",
-          "verificationStatus": "search_fallback"
-        }
-      ],
-      "academicResources": [
-        {
-          "id": "seed-google-scholar",
-          "category": "academic",
-          "title": "Google Scholar Peer-Reviewed Papers: \"Albert Einstein\"",
-          "url": "https://scholar.google.com/scholar?q=Albert%20Einstein",
-          "sourceName": "Google Scholar",
-          "description": "Academic journal articles, citations, and systematic reviews.",
-          "level": "Research",
-          "verificationStatus": "search_fallback"
-        },
-        {
-          "id": "seed-philpapers",
-          "category": "academic",
-          "title": "PhilPapers Philosophy Research Index: \"Albert Einstein\"",
-          "url": "https://philpapers.org/s/Albert%20Einstein",
-          "sourceName": "PhilPapers",
-          "description": "Comprehensive bibliographic archive of philosophical papers and monographs.",
-          "level": "Research",
-          "verificationStatus": "search_fallback"
-        }
-      ],
-      "connectedTopics": [
-        {
-          "title": "Baruch Spinoza",
-          "slug": "baruch-spinoza",
-          "relation": "complements"
-        }
-      ],
-      "mode": "verified-archive",
-      "cacheHit": false,
-      "generatedAt": "2026-11-27T23:08:09.140Z"
-    }
-  },
-  "custom|yājñavalkya|intermediate|default": {
-    "expiresAt": 1795973683890,
-    "payload": {
-      "topic": "Yājñavalkya",
-      "objectType": "concept",
-      "depth": "intermediate",
-      "variant": "default",
-      "adaptiveSections": {
-        "introduction": "Yājñavalkya is a major subject of human inquiry spanning philosophical analysis, historical context, and interdisciplinary research.",
-        "simpleExplanation": "Think of Yājñavalkya as a structured way of making sense of complex patterns in experience, thought, or nature—breaking a big mystery into clearer questions you can test and compare.",
-        "detailedExplanation": "Exploring Yājñavalkya at the intermediate level involves distinguishing foundational definitions from historical developments and contemporary debates. Scholars examine both its internal logical structure and its empirical or ethical consequences.",
-        "originAndHistory": "Historical development of Yājñavalkya spans multiple intellectual eras and textual traditions.",
-        "keyThinkers": [],
-        "corePrinciples": [
-          "Foundational framing of Yājñavalkya within its historical and conceptual context.",
-          "Distinction between primary definitions, interpretive schools, and empirical evidence.",
-          "Critical examination of counter-arguments and open questions."
-        ],
-        "realWorldExamples": [
-          "Everyday decision-making: Examining how hidden assumptions shape perception and judgment in Yājñavalkya.",
-          "Interdisciplinary dialogue: Comparing classical philosophical insight with contemporary cognitive, scientific, or civic inquiry."
-        ],
-        "relatedTheories": [],
-        "whyItMatters": "Understanding Yājñavalkya illuminates enduring debates across philosophy, science, ethics, and human culture.",
-        "furtherExploration": [
-          {
-            "title": "Primary texts & verified quotes on Yājñavalkya",
-            "reason": "Read original-language passages alongside scholarly translations."
-          }
-        ]
-      },
-      "conceptualDiagram": {
-        "title": "Yājñavalkya: Conceptual Architecture",
-        "caption": "Structural overview linking historical origin, core claim, critical debate, and connected traditions.",
-        "nodes": [
-          {
-            "id": "center",
-            "label": "Yājñavalkya",
-            "role": "concept"
-          },
-          {
-            "id": "origin",
-            "label": "Historical Roots",
-            "role": "origin"
-          },
-          {
-            "id": "principle",
-            "label": "Foundational framing of Yājñavalkya within",
-            "role": "principle"
-          },
-          {
-            "id": "debate",
-            "label": "Key Debate",
-            "role": "tension"
-          },
-          {
-            "id": "bridge",
-            "label": "Modern Inquiry",
-            "role": "connection"
-          }
-        ],
-        "edges": [
-          {
-            "from": "origin",
-            "to": "center",
-            "label": "shaped"
-          },
-          {
-            "from": "center",
-            "to": "principle",
-            "label": "proposes"
-          },
-          {
-            "from": "center",
-            "to": "debate",
-            "label": "contested on"
-          },
-          {
-            "from": "center",
-            "to": "bridge",
-            "label": "connects with"
-          }
-        ]
-      },
-      "epistemicNote": "Epistemic framing: Distinguishes established historical facts and scientific consensus from philosophical interpretations and open hypotheses.",
-      "scholarlyDisagreements": [
-        "Scholars debate primary textual interpretations and modern cross-disciplinary applications."
-      ],
-      "googleSearch": {
-        "primaryQuery": "Yājñavalkya",
-        "primaryUrl": "https://www.google.com/search?q=Y%C4%81j%C3%B1avalkya",
-        "variations": [
-          {
-            "label": "Beginner Explanations",
-            "query": "Yājñavalkya simple explanation overview",
-            "url": "https://www.google.com/search?q=Y%C4%81j%C3%B1avalkya%20simple%20explanation%20overview",
-            "intent": "beginner"
-          },
-          {
-            "label": "Advanced Research",
-            "query": "Yājñavalkya Stanford Encyclopedia OR peer reviewed journal",
-            "url": "https://www.google.com/search?q=Y%C4%81j%C3%B1avalkya%20Stanford%20Encyclopedia%20OR%20peer%20reviewed%20journal",
-            "intent": "advanced"
-          },
-          {
-            "label": "Historical Background",
-            "query": "Yājñavalkya historical origin development primary sources",
-            "url": "https://www.google.com/search?q=Y%C4%81j%C3%B1avalkya%20historical%20origin%20development%20primary%20sources",
-            "intent": "history"
-          },
-          {
-            "label": "Scholarly Interpretations",
-            "query": "Yājñavalkya scholarly debate contemporary interpretation",
-            "url": "https://www.google.com/search?q=Y%C4%81j%C3%B1avalkya%20scholarly%20debate%20contemporary%20interpretation",
-            "intent": "scholarly"
-          }
-        ]
-      },
-      "youtubeResources": [
-        {
-          "id": "yt-search-beginner",
-          "category": "youtube",
-          "title": "YouTube Search: Yājñavalkya (Beginner Lectures & Explanations)",
-          "url": "https://www.youtube.com/results?search_query=Y%C4%81j%C3%B1avalkya%20explained%20clearly%20introduction",
-          "sourceName": "YouTube Search",
-          "channelName": "University & Educational Channels Query",
-          "description": "Search curated beginner lectures, documentaries, and visual explainers on \"Yājñavalkya\".",
-          "level": "Beginner",
-          "verificationStatus": "search_fallback",
-          "verificationNote": "Direct search link (only verified live video IDs are displayed as direct video cards)."
-        },
-        {
-          "id": "yt-search-advanced",
-          "category": "youtube",
-          "title": "YouTube Search: Yājñavalkya (Advanced Lectures & Explanations)",
-          "url": "https://www.youtube.com/results?search_query=Y%C4%81j%C3%B1avalkya%20university%20lecture%20philosophy",
-          "sourceName": "YouTube Search",
-          "channelName": "University & Educational Channels Query",
-          "description": "Search curated advanced lectures, documentaries, and visual explainers on \"Yājñavalkya\".",
-          "level": "Advanced",
-          "verificationStatus": "search_fallback",
-          "verificationNote": "Direct search link (only verified live video IDs are displayed as direct video cards)."
-        }
-      ],
-      "webResources": [
-        {
-          "id": "seed-sep-search",
-          "category": "webpage",
-          "title": "Stanford Encyclopedia of Philosophy: \"Yājñavalkya\"",
-          "url": "https://plato.stanford.edu/search/searcher.py?query=Y%C4%81j%C3%B1avalkya",
-          "sourceName": "Stanford Encyclopedia of Philosophy",
-          "description": "Search peer-reviewed philosophy encyclopedia articles and cross-references.",
-          "level": "Advanced",
-          "verificationStatus": "search_fallback"
-        },
-        {
-          "id": "seed-iep-search",
-          "category": "webpage",
-          "title": "Internet Encyclopedia of Philosophy: \"Yājñavalkya\"",
-          "url": "https://iep.utm.edu/?s=Y%C4%81j%C3%B1avalkya",
-          "sourceName": "Internet Encyclopedia of Philosophy",
-          "description": "Accessible yet scholarly peer-reviewed introductions.",
-          "level": "Intermediate",
-          "verificationStatus": "search_fallback"
-        },
-        {
-          "id": "seed-britannica-search",
-          "category": "webpage",
-          "title": "Encyclopædia Britannica: \"Yājñavalkya\"",
-          "url": "https://www.britannica.com/search?query=Y%C4%81j%C3%B1avalkya",
-          "sourceName": "Encyclopædia Britannica",
-          "description": "Clear historical and introductory encyclopedia background.",
-          "level": "Beginner",
-          "verificationStatus": "search_fallback"
-        }
-      ],
-      "bookResources": [
-        {
-          "id": "seed-gutenberg-books",
-          "category": "book",
-          "title": "Project Gutenberg Public-Domain Works: \"Yājñavalkya\"",
-          "url": "https://www.gutenberg.org/ebooks/search/?query=Y%C4%81j%C3%B1avalkya",
-          "sourceName": "Project Gutenberg",
-          "description": "Legitimate free public-domain primary texts and classic translations.",
-          "whyWorthReading": "Allows direct reading of foundational primary texts without abridgement.",
-          "level": "Intermediate",
-          "isPrimarySource": true,
-          "verificationStatus": "search_fallback"
-        },
-        {
-          "id": "seed-archive-books",
-          "category": "book",
-          "title": "Internet Archive Open Library Texts: \"Yājñavalkya\"",
-          "url": "https://archive.org/search?query=Y%C4%81j%C3%B1avalkya&and[]=mediatype%3A%22texts%22",
-          "sourceName": "Internet Archive",
-          "description": "Historical editions, scholarly monographs, and multilingual translations.",
-          "whyWorthReading": "Rich archival coverage of comparative commentaries and historical editions.",
-          "level": "Advanced",
-          "verificationStatus": "search_fallback"
-        }
-      ],
-      "academicResources": [
-        {
-          "id": "seed-google-scholar",
-          "category": "academic",
-          "title": "Google Scholar Peer-Reviewed Papers: \"Yājñavalkya\"",
-          "url": "https://scholar.google.com/scholar?q=Y%C4%81j%C3%B1avalkya",
-          "sourceName": "Google Scholar",
-          "description": "Academic journal articles, citations, and systematic reviews.",
-          "level": "Research",
-          "verificationStatus": "search_fallback"
-        },
-        {
-          "id": "seed-philpapers",
-          "category": "academic",
-          "title": "PhilPapers Philosophy Research Index: \"Yājñavalkya\"",
-          "url": "https://philpapers.org/s/Y%C4%81j%C3%B1avalkya",
-          "sourceName": "PhilPapers",
-          "description": "Comprehensive bibliographic archive of philosophical papers and monographs.",
-          "level": "Research",
-          "verificationStatus": "search_fallback"
-        }
-      ],
-      "connectedTopics": [],
-      "mode": "verified-archive",
-      "cacheHit": false,
-      "generatedAt": "2026-11-28T17:34:43.782Z"
-    }
-  },
   "confucianism|confucianism (ruism — confucius, mencius & zhu xi)|intermediate|default": {
     "expiresAt": 1795991924192,
     "payload": {
@@ -748,6 +266,857 @@
       "mode": "verified-archive",
       "cacheHit": false,
       "generatedAt": "2026-11-28T22:38:44.052Z"
+    }
+  },
+  "plato|plato|intermediate|default": {
+    "expiresAt": 1796075500733,
+    "payload": {
+      "topic": "Plato",
+      "slug": "plato",
+      "objectType": "thinker",
+      "depth": "intermediate",
+      "variant": "default",
+      "adaptiveSections": {
+        "introduction": "Plato (Plátōn) is a thinker originating in Athens, Greece. (c. 428–348 BCE). Athenian philosopher who founded the Academy and articulated the Theory of Forms, philosophical dialectic, and justice in the Republic.",
+        "simpleExplanation": "At its core, Plato asks how reality, mind, or human values fit together: Allegory of the Cave: education turns the soul from shadow-opinions toward the Form of the Good. Rather than remaining abstract theory, it offers a lens for examining lived experience and critical thought.",
+        "detailedExplanation": "Writing in dramatic dialogues featuring Socrates, Plato examined whether enduring truth, mathematical order, and justice exist beyond shifting sensory appearances. Eidos / Idea (Forms): timeless, intelligible archetypes that particulars imperfectly participate in. ",
+        "originAndHistory": "c. 428–348 BCE in Classical Athens. Active across Athens, Greece..",
+        "keyThinkers": [
+          {
+            "name": "Socrates (teacher)",
+            "role": "c. 428–348 BCE · Ancient Greek",
+            "slug": "socrates"
+          },
+          {
+            "name": "Aristotle (student)",
+            "role": "c. 428–348 BCE · Ancient Greek",
+            "slug": "aristotle"
+          },
+          {
+            "name": "Plotinus (Neoplatonic heir)",
+            "role": "c. 428–348 BCE · Ancient Greek"
+          }
+        ],
+        "corePrinciples": [
+          "Allegory of the Cave: education turns the soul from shadow-opinions toward the Form of the Good",
+          "Tripartite soul: reason (logos), spirit (thymos), and appetite (epithumia)",
+          "Mathematical realism in geometry and cosmology (Timaeus)"
+        ],
+        "realWorldExamples": [
+          "Everyday reflection: Applying Plato's key principle—\"Allegory of the Cave: education turns the soul from shadow-opinions toward the Form of the Good\"—when evaluating assumptions in daily decisions.",
+          "Cross-disciplinary bridge: Vibrant in mathematical Platonism (Kurt Gödel, Roger Penrose) and political philosophy."
+        ],
+        "relatedTheories": [
+          {
+            "title": "Aristotle & Eudaimonia",
+            "relation": "opposing",
+            "summary": "Aristotle criticizes separated Platonic Forms in favor of form immanent in concrete living substances.",
+            "slug": "aristotle"
+          }
+        ],
+        "whyItMatters": "Vibrant in mathematical Platonism (Kurt Gödel, Roger Penrose) and political philosophy.",
+        "furtherExploration": [
+          {
+            "title": "Aristotle & Eudaimonia",
+            "reason": "Explore how Aristotle & Eudaimonia opposes Plato.",
+            "slug": "aristotle"
+          },
+          {
+            "title": "Primary texts & verified quotes on Plato",
+            "reason": "Read original-language passages alongside scholarly translations."
+          }
+        ]
+      },
+      "conceptualDiagram": {
+        "title": "Plato: Conceptual Architecture",
+        "caption": "Structural overview linking historical origin, core claim, critical debate, and connected traditions.",
+        "nodes": [
+          {
+            "id": "center",
+            "label": "Plato",
+            "role": "thinker"
+          },
+          {
+            "id": "origin",
+            "label": "c. 428–348 BCE",
+            "role": "origin"
+          },
+          {
+            "id": "principle",
+            "label": "Allegory of the Cave: education turns the ",
+            "role": "principle"
+          },
+          {
+            "id": "debate",
+            "label": "Aristotle’s \"Third Man\" critique of separa",
+            "role": "tension"
+          },
+          {
+            "id": "bridge",
+            "label": "Aristotle & Eudaimonia",
+            "role": "connection"
+          }
+        ],
+        "edges": [
+          {
+            "from": "origin",
+            "to": "center",
+            "label": "shaped"
+          },
+          {
+            "from": "center",
+            "to": "principle",
+            "label": "proposes"
+          },
+          {
+            "from": "center",
+            "to": "debate",
+            "label": "contested on"
+          },
+          {
+            "from": "center",
+            "to": "bridge",
+            "label": "connects with"
+          }
+        ]
+      },
+      "epistemicNote": "Epistemic framing: Classified as \"historical record\" based on primary sources (directly preserved). Tradition teachings, historical records, and scientific hypotheses are separated rather than conflated.",
+      "scholarlyDisagreements": [
+        "Aristotle’s \"Third Man\" critique of separated Forms",
+        "Political debates over philosopher-rulers in The Republic"
+      ],
+      "googleSearch": {
+        "primaryQuery": "Plato",
+        "primaryUrl": "https://www.google.com/search?q=Plato",
+        "variations": [
+          {
+            "label": "Beginner Explanations",
+            "query": "Plato simple explanation overview",
+            "url": "https://www.google.com/search?q=Plato%20simple%20explanation%20overview",
+            "intent": "beginner"
+          },
+          {
+            "label": "Advanced Research",
+            "query": "Plato Stanford Encyclopedia OR peer reviewed journal",
+            "url": "https://www.google.com/search?q=Plato%20Stanford%20Encyclopedia%20OR%20peer%20reviewed%20journal",
+            "intent": "advanced"
+          },
+          {
+            "label": "Historical Background",
+            "query": "Plato historical origin development primary sources",
+            "url": "https://www.google.com/search?q=Plato%20historical%20origin%20development%20primary%20sources",
+            "intent": "history"
+          },
+          {
+            "label": "Scholarly Interpretations",
+            "query": "Plato scholarly debate contemporary interpretation",
+            "url": "https://www.google.com/search?q=Plato%20scholarly%20debate%20contemporary%20interpretation",
+            "intent": "scholarly"
+          }
+        ]
+      },
+      "youtubeResources": [
+        {
+          "id": "yt-search-beginner",
+          "category": "youtube",
+          "title": "YouTube Search: Plato (Beginner Lectures & Explanations)",
+          "url": "https://www.youtube.com/results?search_query=Plato%20explained%20clearly%20introduction",
+          "sourceName": "YouTube Search",
+          "channelName": "University & Educational Channels Query",
+          "description": "Search curated beginner lectures, documentaries, and visual explainers on \"Plato\".",
+          "level": "Beginner",
+          "verificationStatus": "search_fallback",
+          "verificationNote": "Direct search link (only verified live video IDs are displayed as direct video cards)."
+        },
+        {
+          "id": "yt-search-advanced",
+          "category": "youtube",
+          "title": "YouTube Search: Plato (Advanced Lectures & Explanations)",
+          "url": "https://www.youtube.com/results?search_query=Plato%20university%20lecture%20philosophy",
+          "sourceName": "YouTube Search",
+          "channelName": "University & Educational Channels Query",
+          "description": "Search curated advanced lectures, documentaries, and visual explainers on \"Plato\".",
+          "level": "Advanced",
+          "verificationStatus": "search_fallback",
+          "verificationNote": "Direct search link (only verified live video IDs are displayed as direct video cards)."
+        }
+      ],
+      "webResources": [
+        {
+          "id": "seed-sep-plato",
+          "category": "webpage",
+          "title": "Plato — Stanford Encyclopedia of Philosophy",
+          "url": "https://plato.stanford.edu/entries/plato/",
+          "sourceName": "Stanford Encyclopedia of Philosophy",
+          "description": "Peer-reviewed academic reference article on Plato.",
+          "level": "Advanced",
+          "verificationStatus": "reference_verified"
+        },
+        {
+          "id": "seed-sep-search",
+          "category": "webpage",
+          "title": "Stanford Encyclopedia of Philosophy: \"Plato\"",
+          "url": "https://plato.stanford.edu/search/searcher.py?query=Plato",
+          "sourceName": "Stanford Encyclopedia of Philosophy",
+          "description": "Search peer-reviewed philosophy encyclopedia articles and cross-references.",
+          "level": "Advanced",
+          "verificationStatus": "search_fallback"
+        },
+        {
+          "id": "seed-iep-search",
+          "category": "webpage",
+          "title": "Internet Encyclopedia of Philosophy: \"Plato\"",
+          "url": "https://iep.utm.edu/?s=Plato",
+          "sourceName": "Internet Encyclopedia of Philosophy",
+          "description": "Accessible yet scholarly peer-reviewed introductions.",
+          "level": "Intermediate",
+          "verificationStatus": "search_fallback"
+        },
+        {
+          "id": "seed-britannica-search",
+          "category": "webpage",
+          "title": "Encyclopædia Britannica: \"Plato\"",
+          "url": "https://www.britannica.com/search?query=Plato",
+          "sourceName": "Encyclopædia Britannica",
+          "description": "Clear historical and introductory encyclopedia background.",
+          "level": "Beginner",
+          "verificationStatus": "search_fallback"
+        }
+      ],
+      "bookResources": [
+        {
+          "id": "seed-gutenberg-books",
+          "category": "book",
+          "title": "Project Gutenberg Public-Domain Works: \"Plato\"",
+          "url": "https://www.gutenberg.org/ebooks/search/?query=Plato",
+          "sourceName": "Project Gutenberg",
+          "description": "Legitimate free public-domain primary texts and classic translations.",
+          "whyWorthReading": "Allows direct reading of foundational primary texts without abridgement.",
+          "level": "Intermediate",
+          "isPrimarySource": true,
+          "verificationStatus": "search_fallback"
+        },
+        {
+          "id": "seed-archive-books",
+          "category": "book",
+          "title": "Internet Archive Open Library Texts: \"Plato\"",
+          "url": "https://archive.org/search?query=Plato&and[]=mediatype%3A%22texts%22",
+          "sourceName": "Internet Archive",
+          "description": "Historical editions, scholarly monographs, and multilingual translations.",
+          "whyWorthReading": "Rich archival coverage of comparative commentaries and historical editions.",
+          "level": "Advanced",
+          "verificationStatus": "search_fallback"
+        }
+      ],
+      "academicResources": [
+        {
+          "id": "seed-google-scholar",
+          "category": "academic",
+          "title": "Google Scholar Peer-Reviewed Papers: \"Plato\"",
+          "url": "https://scholar.google.com/scholar?q=Plato",
+          "sourceName": "Google Scholar",
+          "description": "Academic journal articles, citations, and systematic reviews.",
+          "level": "Research",
+          "verificationStatus": "search_fallback"
+        },
+        {
+          "id": "seed-philpapers",
+          "category": "academic",
+          "title": "PhilPapers Philosophy Research Index: \"Plato\"",
+          "url": "https://philpapers.org/s/Plato",
+          "sourceName": "PhilPapers",
+          "description": "Comprehensive bibliographic archive of philosophical papers and monographs.",
+          "level": "Research",
+          "verificationStatus": "search_fallback"
+        }
+      ],
+      "connectedTopics": [
+        {
+          "title": "Aristotle & Eudaimonia",
+          "slug": "aristotle",
+          "relation": "opposes"
+        }
+      ],
+      "mode": "verified-archive",
+      "cacheHit": false,
+      "generatedAt": "2026-11-29T21:51:40.642Z"
+    }
+  },
+  "custom|yājñavalkya|intermediate|default": {
+    "expiresAt": 1796075508314,
+    "payload": {
+      "topic": "Yājñavalkya",
+      "objectType": "concept",
+      "depth": "intermediate",
+      "variant": "default",
+      "adaptiveSections": {
+        "introduction": "Yājñavalkya is a major subject of human inquiry spanning philosophical analysis, historical context, and interdisciplinary research.",
+        "simpleExplanation": "Think of Yājñavalkya as a structured way of making sense of complex patterns in experience, thought, or nature—breaking a big mystery into clearer questions you can test and compare.",
+        "detailedExplanation": "Exploring Yājñavalkya at the intermediate level involves distinguishing foundational definitions from historical developments and contemporary debates. Scholars examine both its internal logical structure and its empirical or ethical consequences.",
+        "originAndHistory": "Historical development of Yājñavalkya spans multiple intellectual eras and textual traditions.",
+        "keyThinkers": [],
+        "corePrinciples": [
+          "Foundational framing of Yājñavalkya within its historical and conceptual context.",
+          "Distinction between primary definitions, interpretive schools, and empirical evidence.",
+          "Critical examination of counter-arguments and open questions."
+        ],
+        "realWorldExamples": [
+          "Everyday decision-making: Examining how hidden assumptions shape perception and judgment in Yājñavalkya.",
+          "Interdisciplinary dialogue: Comparing classical philosophical insight with contemporary cognitive, scientific, or civic inquiry."
+        ],
+        "relatedTheories": [],
+        "whyItMatters": "Understanding Yājñavalkya illuminates enduring debates across philosophy, science, ethics, and human culture.",
+        "furtherExploration": [
+          {
+            "title": "Primary texts & verified quotes on Yājñavalkya",
+            "reason": "Read original-language passages alongside scholarly translations."
+          }
+        ]
+      },
+      "conceptualDiagram": {
+        "title": "Yājñavalkya: Conceptual Architecture",
+        "caption": "Structural overview linking historical origin, core claim, critical debate, and connected traditions.",
+        "nodes": [
+          {
+            "id": "center",
+            "label": "Yājñavalkya",
+            "role": "concept"
+          },
+          {
+            "id": "origin",
+            "label": "Historical Roots",
+            "role": "origin"
+          },
+          {
+            "id": "principle",
+            "label": "Foundational framing of Yājñavalkya within",
+            "role": "principle"
+          },
+          {
+            "id": "debate",
+            "label": "Key Debate",
+            "role": "tension"
+          },
+          {
+            "id": "bridge",
+            "label": "Modern Inquiry",
+            "role": "connection"
+          }
+        ],
+        "edges": [
+          {
+            "from": "origin",
+            "to": "center",
+            "label": "shaped"
+          },
+          {
+            "from": "center",
+            "to": "principle",
+            "label": "proposes"
+          },
+          {
+            "from": "center",
+            "to": "debate",
+            "label": "contested on"
+          },
+          {
+            "from": "center",
+            "to": "bridge",
+            "label": "connects with"
+          }
+        ]
+      },
+      "epistemicNote": "Epistemic framing: Distinguishes established historical facts and scientific consensus from philosophical interpretations and open hypotheses.",
+      "scholarlyDisagreements": [
+        "Scholars debate primary textual interpretations and modern cross-disciplinary applications."
+      ],
+      "googleSearch": {
+        "primaryQuery": "Yājñavalkya",
+        "primaryUrl": "https://www.google.com/search?q=Y%C4%81j%C3%B1avalkya",
+        "variations": [
+          {
+            "label": "Beginner Explanations",
+            "query": "Yājñavalkya simple explanation overview",
+            "url": "https://www.google.com/search?q=Y%C4%81j%C3%B1avalkya%20simple%20explanation%20overview",
+            "intent": "beginner"
+          },
+          {
+            "label": "Advanced Research",
+            "query": "Yājñavalkya Stanford Encyclopedia OR peer reviewed journal",
+            "url": "https://www.google.com/search?q=Y%C4%81j%C3%B1avalkya%20Stanford%20Encyclopedia%20OR%20peer%20reviewed%20journal",
+            "intent": "advanced"
+          },
+          {
+            "label": "Historical Background",
+            "query": "Yājñavalkya historical origin development primary sources",
+            "url": "https://www.google.com/search?q=Y%C4%81j%C3%B1avalkya%20historical%20origin%20development%20primary%20sources",
+            "intent": "history"
+          },
+          {
+            "label": "Scholarly Interpretations",
+            "query": "Yājñavalkya scholarly debate contemporary interpretation",
+            "url": "https://www.google.com/search?q=Y%C4%81j%C3%B1avalkya%20scholarly%20debate%20contemporary%20interpretation",
+            "intent": "scholarly"
+          }
+        ]
+      },
+      "youtubeResources": [
+        {
+          "id": "yt-search-beginner",
+          "category": "youtube",
+          "title": "YouTube Search: Yājñavalkya (Beginner Lectures & Explanations)",
+          "url": "https://www.youtube.com/results?search_query=Y%C4%81j%C3%B1avalkya%20explained%20clearly%20introduction",
+          "sourceName": "YouTube Search",
+          "channelName": "University & Educational Channels Query",
+          "description": "Search curated beginner lectures, documentaries, and visual explainers on \"Yājñavalkya\".",
+          "level": "Beginner",
+          "verificationStatus": "search_fallback",
+          "verificationNote": "Direct search link (only verified live video IDs are displayed as direct video cards)."
+        },
+        {
+          "id": "yt-search-advanced",
+          "category": "youtube",
+          "title": "YouTube Search: Yājñavalkya (Advanced Lectures & Explanations)",
+          "url": "https://www.youtube.com/results?search_query=Y%C4%81j%C3%B1avalkya%20university%20lecture%20philosophy",
+          "sourceName": "YouTube Search",
+          "channelName": "University & Educational Channels Query",
+          "description": "Search curated advanced lectures, documentaries, and visual explainers on \"Yājñavalkya\".",
+          "level": "Advanced",
+          "verificationStatus": "search_fallback",
+          "verificationNote": "Direct search link (only verified live video IDs are displayed as direct video cards)."
+        }
+      ],
+      "webResources": [
+        {
+          "id": "seed-sep-search",
+          "category": "webpage",
+          "title": "Stanford Encyclopedia of Philosophy: \"Yājñavalkya\"",
+          "url": "https://plato.stanford.edu/search/searcher.py?query=Y%C4%81j%C3%B1avalkya",
+          "sourceName": "Stanford Encyclopedia of Philosophy",
+          "description": "Search peer-reviewed philosophy encyclopedia articles and cross-references.",
+          "level": "Advanced",
+          "verificationStatus": "search_fallback"
+        },
+        {
+          "id": "seed-iep-search",
+          "category": "webpage",
+          "title": "Internet Encyclopedia of Philosophy: \"Yājñavalkya\"",
+          "url": "https://iep.utm.edu/?s=Y%C4%81j%C3%B1avalkya",
+          "sourceName": "Internet Encyclopedia of Philosophy",
+          "description": "Accessible yet scholarly peer-reviewed introductions.",
+          "level": "Intermediate",
+          "verificationStatus": "search_fallback"
+        },
+        {
+          "id": "seed-britannica-search",
+          "category": "webpage",
+          "title": "Encyclopædia Britannica: \"Yājñavalkya\"",
+          "url": "https://www.britannica.com/search?query=Y%C4%81j%C3%B1avalkya",
+          "sourceName": "Encyclopædia Britannica",
+          "description": "Clear historical and introductory encyclopedia background.",
+          "level": "Beginner",
+          "verificationStatus": "search_fallback"
+        }
+      ],
+      "bookResources": [
+        {
+          "id": "seed-gutenberg-books",
+          "category": "book",
+          "title": "Project Gutenberg Public-Domain Works: \"Yājñavalkya\"",
+          "url": "https://www.gutenberg.org/ebooks/search/?query=Y%C4%81j%C3%B1avalkya",
+          "sourceName": "Project Gutenberg",
+          "description": "Legitimate free public-domain primary texts and classic translations.",
+          "whyWorthReading": "Allows direct reading of foundational primary texts without abridgement.",
+          "level": "Intermediate",
+          "isPrimarySource": true,
+          "verificationStatus": "search_fallback"
+        },
+        {
+          "id": "seed-archive-books",
+          "category": "book",
+          "title": "Internet Archive Open Library Texts: \"Yājñavalkya\"",
+          "url": "https://archive.org/search?query=Y%C4%81j%C3%B1avalkya&and[]=mediatype%3A%22texts%22",
+          "sourceName": "Internet Archive",
+          "description": "Historical editions, scholarly monographs, and multilingual translations.",
+          "whyWorthReading": "Rich archival coverage of comparative commentaries and historical editions.",
+          "level": "Advanced",
+          "verificationStatus": "search_fallback"
+        }
+      ],
+      "academicResources": [
+        {
+          "id": "seed-google-scholar",
+          "category": "academic",
+          "title": "Google Scholar Peer-Reviewed Papers: \"Yājñavalkya\"",
+          "url": "https://scholar.google.com/scholar?q=Y%C4%81j%C3%B1avalkya",
+          "sourceName": "Google Scholar",
+          "description": "Academic journal articles, citations, and systematic reviews.",
+          "level": "Research",
+          "verificationStatus": "search_fallback"
+        },
+        {
+          "id": "seed-philpapers",
+          "category": "academic",
+          "title": "PhilPapers Philosophy Research Index: \"Yājñavalkya\"",
+          "url": "https://philpapers.org/s/Y%C4%81j%C3%B1avalkya",
+          "sourceName": "PhilPapers",
+          "description": "Comprehensive bibliographic archive of philosophical papers and monographs.",
+          "level": "Research",
+          "verificationStatus": "search_fallback"
+        }
+      ],
+      "connectedTopics": [],
+      "mode": "verified-archive",
+      "cacheHit": false,
+      "generatedAt": "2026-11-29T21:51:48.220Z"
+    }
+  },
+  "advaita-vedanta|advaita vedānta|intermediate|default": {
+    "expiresAt": 1796075575541,
+    "payload": {
+      "topic": "Advaita Vedānta",
+      "slug": "advaita-vedanta",
+      "objectType": "school",
+      "depth": "intermediate",
+      "variant": "default",
+      "adaptiveSections": {
+        "introduction": "Advaita Vedānta (Advaita Vedānta) is a school originating in Originated across India (Kerala, Varanasi, Sringeri, Kanchipuram); global scholarly presence today. (c. 7th–16th century CE). Non-dual Vedanta philosophy teaching that absolute reality (Brahman) and the innermost witness-self (Atman) are undivided.",
+        "simpleExplanation": "At its core, Advaita Vedānta asks how reality, mind, or human values fit together: Brahman alone is unchanging, absolute reality (sat-cit-ānanda: being-consciousness-bliss). Rather than remaining abstract theory, it offers a lens for examining lived experience and critical thought.",
+        "detailedExplanation": "Advaita Vedānta is the most influential non-dualistic philosophical school of the Vedanta tradition, interpreting the Upanishads, Bhagavad Gita, and Brahma Sutras as pointing to one non-dual consciousness. Advaita literally means \"not-two\" (na dvaita)—avoiding both pluralistic dualism and simple reductive monism by treating phenomenal multiplicity as empirically transactional (vyāvahārika) rather than ultimately independent (pāramārthika). ",
+        "originAndHistory": "Rooted in the Upanishads, articulated philosophically by Gauḍapāda (Māṇḍūkya Kārikā) and consolidated by Ādi Śaṅkara (c. 8th century CE) and later commentators like Sureśvara, Vācaspati Miśra, and Madhusūdana Sarasvatī. Active across Originated across India (Kerala, Varanasi, Sringeri, Kanchipuram); global scholarly presence today..",
+        "keyThinkers": [
+          {
+            "name": "Gauḍapāda",
+            "role": "c. 7th–16th century CE · Sanskrit"
+          },
+          {
+            "name": "Ādi Śaṅkara",
+            "role": "c. 7th–16th century CE · Sanskrit",
+            "slug": "adi-shankara"
+          },
+          {
+            "name": "Sureśvara",
+            "role": "c. 7th–16th century CE · Sanskrit"
+          },
+          {
+            "name": "Vācaspati Miśra",
+            "role": "c. 7th–16th century CE · Sanskrit"
+          },
+          {
+            "name": "Swami Vivekananda",
+            "role": "c. 7th–16th century CE · Sanskrit"
+          }
+        ],
+        "corePrinciples": [
+          "Brahman alone is unchanging, absolute reality (sat-cit-ānanda: being-consciousness-bliss)",
+          "Ātman (innermost self) is identical with Brahman",
+          "Three orders of reality: pāramārthika (absolute), vyāvahārika (empirical), prātibhāsika (illusory/dream)",
+          "Ignorance (avidyā) is superimposition (adhyāsa), dispelled through discriminative inquiry and Upanishadic insight"
+        ],
+        "realWorldExamples": [
+          "Everyday reflection: Applying Advaita Vedānta's key principle—\"Brahman alone is unchanging, absolute reality (sat-cit-ānanda: being-consciousness-bliss)\"—when evaluating assumptions in daily decisions.",
+          "Cross-disciplinary bridge: Engaged in contemporary philosophy of mind (analytic idealism, panpsychism, and Erwin Schrödinger’s writings on the unity of consciousness)."
+        ],
+        "relatedTheories": [
+          {
+            "title": "Viśiṣṭādvaita Vedānta",
+            "relation": "opposing",
+            "summary": "Rāmānuja critiques Advaita’s attributeless Brahman and illusionism, defending qualified non-duality.",
+            "slug": "vishishtadvaita"
+          },
+          {
+            "title": "Dvaita Vedānta",
+            "relation": "opposing",
+            "summary": "Madhvācārya rejects non-dual identity in favor of five eternal ontological distinctions (pañca-bheda).",
+            "slug": "dvaita-vedanta"
+          },
+          {
+            "title": "Kashmir Śaivism (Trika)",
+            "relation": "opposing",
+            "summary": "Trika affirms the cosmos as a real expression of dynamic Consciousness (Śakti) rather than inexplicable avidyā.",
+            "slug": "kashmir-shaivism"
+          },
+          {
+            "title": "Anekāntavāda (Jain Pluralism)",
+            "relation": "opposing",
+            "summary": "Jain pluralism insists reality is irreducibly many-sided and rejects absolute unqualified monism.",
+            "slug": "anekantavada"
+          },
+          {
+            "title": "Ādi Śaṅkara",
+            "relation": "foundational",
+            "summary": "Ādi Śaṅkara’s Prasthānatrayī commentaries stand as the foundational synthesis of Advaita Vedānta.",
+            "slug": "adi-shankara"
+          },
+          {
+            "title": "Īśa Upaniṣad",
+            "relation": "foundational",
+            "summary": "Shankara’s Īśopaniṣad Bhāṣya interprets verse 1 as pointing to non-dual Self-awareness.",
+            "slug": "isha-upanishad"
+          }
+        ],
+        "whyItMatters": "Engaged in contemporary philosophy of mind (analytic idealism, panpsychism, and Erwin Schrödinger’s writings on the unity of consciousness).",
+        "furtherExploration": [
+          {
+            "title": "Viśiṣṭādvaita Vedānta",
+            "reason": "Explore how Viśiṣṭādvaita Vedānta opposes Advaita Vedānta.",
+            "slug": "vishishtadvaita"
+          },
+          {
+            "title": "Dvaita Vedānta",
+            "reason": "Explore how Dvaita Vedānta opposes Advaita Vedānta.",
+            "slug": "dvaita-vedanta"
+          },
+          {
+            "title": "Kashmir Śaivism (Trika)",
+            "reason": "Explore how Kashmir Śaivism (Trika) opposes Advaita Vedānta.",
+            "slug": "kashmir-shaivism"
+          },
+          {
+            "title": "Primary texts & verified quotes on Advaita Vedānta",
+            "reason": "Read original-language passages alongside scholarly translations."
+          }
+        ]
+      },
+      "conceptualDiagram": {
+        "title": "Advaita Vedānta: Conceptual Architecture",
+        "caption": "Structural overview linking historical origin, core claim, critical debate, and connected traditions.",
+        "nodes": [
+          {
+            "id": "center",
+            "label": "Advaita Vedānta",
+            "role": "school"
+          },
+          {
+            "id": "origin",
+            "label": "c. 7th–16th century CE",
+            "role": "origin"
+          },
+          {
+            "id": "principle",
+            "label": "Brahman alone is unchanging, absolute real",
+            "role": "principle"
+          },
+          {
+            "id": "debate",
+            "label": "Rāmānuja (Viśiṣṭādvaita) argues that consc",
+            "role": "tension"
+          },
+          {
+            "id": "bridge",
+            "label": "Viśiṣṭādvaita Vedānta",
+            "role": "connection"
+          }
+        ],
+        "edges": [
+          {
+            "from": "origin",
+            "to": "center",
+            "label": "shaped"
+          },
+          {
+            "from": "center",
+            "to": "principle",
+            "label": "proposes"
+          },
+          {
+            "from": "center",
+            "to": "debate",
+            "label": "contested on"
+          },
+          {
+            "from": "center",
+            "to": "bridge",
+            "label": "connects with"
+          }
+        ]
+      },
+      "epistemicNote": "Epistemic framing: Classified as \"tradition teaches\" based on primary sources (directly preserved). Tradition teachings, historical records, and scientific hypotheses are separated rather than conflated.",
+      "scholarlyDisagreements": [
+        "Rāmānuja (Viśiṣṭādvaita) argues that consciousness always requires a subject-object relation and rejects attributeless Brahman",
+        "Madhvācārya (Dvaita) defends eternal distinction between soul, matter, and God",
+        "Buddhist Madhyamaka debates Advaita on whether an unchanging Self exists beyond emptiness"
+      ],
+      "googleSearch": {
+        "primaryQuery": "Advaita Vedānta",
+        "primaryUrl": "https://www.google.com/search?q=Advaita%20Ved%C4%81nta",
+        "variations": [
+          {
+            "label": "Beginner Explanations",
+            "query": "Advaita Vedānta simple explanation overview",
+            "url": "https://www.google.com/search?q=Advaita%20Ved%C4%81nta%20simple%20explanation%20overview",
+            "intent": "beginner"
+          },
+          {
+            "label": "Advanced Research",
+            "query": "Advaita Vedānta Stanford Encyclopedia OR peer reviewed journal",
+            "url": "https://www.google.com/search?q=Advaita%20Ved%C4%81nta%20Stanford%20Encyclopedia%20OR%20peer%20reviewed%20journal",
+            "intent": "advanced"
+          },
+          {
+            "label": "Historical Background",
+            "query": "Advaita Vedānta historical origin development primary sources",
+            "url": "https://www.google.com/search?q=Advaita%20Ved%C4%81nta%20historical%20origin%20development%20primary%20sources",
+            "intent": "history"
+          },
+          {
+            "label": "Scholarly Interpretations",
+            "query": "Advaita Vedānta scholarly debate contemporary interpretation",
+            "url": "https://www.google.com/search?q=Advaita%20Ved%C4%81nta%20scholarly%20debate%20contemporary%20interpretation",
+            "intent": "scholarly"
+          }
+        ]
+      },
+      "youtubeResources": [
+        {
+          "id": "yt-search-beginner",
+          "category": "youtube",
+          "title": "YouTube Search: Advaita Vedānta (Beginner Lectures & Explanations)",
+          "url": "https://www.youtube.com/results?search_query=Advaita%20Ved%C4%81nta%20explained%20clearly%20introduction",
+          "sourceName": "YouTube Search",
+          "channelName": "University & Educational Channels Query",
+          "description": "Search curated beginner lectures, documentaries, and visual explainers on \"Advaita Vedānta\".",
+          "level": "Beginner",
+          "verificationStatus": "search_fallback",
+          "verificationNote": "Direct search link (only verified live video IDs are displayed as direct video cards)."
+        },
+        {
+          "id": "yt-search-advanced",
+          "category": "youtube",
+          "title": "YouTube Search: Advaita Vedānta (Advanced Lectures & Explanations)",
+          "url": "https://www.youtube.com/results?search_query=Advaita%20Ved%C4%81nta%20university%20lecture%20philosophy",
+          "sourceName": "YouTube Search",
+          "channelName": "University & Educational Channels Query",
+          "description": "Search curated advanced lectures, documentaries, and visual explainers on \"Advaita Vedānta\".",
+          "level": "Advanced",
+          "verificationStatus": "search_fallback",
+          "verificationNote": "Direct search link (only verified live video IDs are displayed as direct video cards)."
+        }
+      ],
+      "webResources": [
+        {
+          "id": "seed-sep-advaita-vedanta",
+          "category": "webpage",
+          "title": "Shankara & Advaita Vedanta — Stanford Encyclopedia of Philosophy",
+          "url": "https://plato.stanford.edu/entries/shankara/",
+          "sourceName": "Stanford Encyclopedia of Philosophy",
+          "description": "Peer-reviewed academic reference article on Advaita Vedānta.",
+          "level": "Advanced",
+          "verificationStatus": "reference_verified"
+        },
+        {
+          "id": "seed-sep-search",
+          "category": "webpage",
+          "title": "Stanford Encyclopedia of Philosophy: \"Advaita Vedānta\"",
+          "url": "https://plato.stanford.edu/search/searcher.py?query=Advaita%20Ved%C4%81nta",
+          "sourceName": "Stanford Encyclopedia of Philosophy",
+          "description": "Search peer-reviewed philosophy encyclopedia articles and cross-references.",
+          "level": "Advanced",
+          "verificationStatus": "search_fallback"
+        },
+        {
+          "id": "seed-iep-search",
+          "category": "webpage",
+          "title": "Internet Encyclopedia of Philosophy: \"Advaita Vedānta\"",
+          "url": "https://iep.utm.edu/?s=Advaita%20Ved%C4%81nta",
+          "sourceName": "Internet Encyclopedia of Philosophy",
+          "description": "Accessible yet scholarly peer-reviewed introductions.",
+          "level": "Intermediate",
+          "verificationStatus": "search_fallback"
+        },
+        {
+          "id": "seed-britannica-search",
+          "category": "webpage",
+          "title": "Encyclopædia Britannica: \"Advaita Vedānta\"",
+          "url": "https://www.britannica.com/search?query=Advaita%20Ved%C4%81nta",
+          "sourceName": "Encyclopædia Britannica",
+          "description": "Clear historical and introductory encyclopedia background.",
+          "level": "Beginner",
+          "verificationStatus": "search_fallback"
+        }
+      ],
+      "bookResources": [
+        {
+          "id": "seed-gutenberg-books",
+          "category": "book",
+          "title": "Project Gutenberg Public-Domain Works: \"Advaita Vedānta\"",
+          "url": "https://www.gutenberg.org/ebooks/search/?query=Advaita%20Ved%C4%81nta",
+          "sourceName": "Project Gutenberg",
+          "description": "Legitimate free public-domain primary texts and classic translations.",
+          "whyWorthReading": "Allows direct reading of foundational primary texts without abridgement.",
+          "level": "Intermediate",
+          "isPrimarySource": true,
+          "verificationStatus": "search_fallback"
+        },
+        {
+          "id": "seed-archive-books",
+          "category": "book",
+          "title": "Internet Archive Open Library Texts: \"Advaita Vedānta\"",
+          "url": "https://archive.org/search?query=Advaita%20Ved%C4%81nta&and[]=mediatype%3A%22texts%22",
+          "sourceName": "Internet Archive",
+          "description": "Historical editions, scholarly monographs, and multilingual translations.",
+          "whyWorthReading": "Rich archival coverage of comparative commentaries and historical editions.",
+          "level": "Advanced",
+          "verificationStatus": "search_fallback"
+        }
+      ],
+      "academicResources": [
+        {
+          "id": "seed-google-scholar",
+          "category": "academic",
+          "title": "Google Scholar Peer-Reviewed Papers: \"Advaita Vedānta\"",
+          "url": "https://scholar.google.com/scholar?q=Advaita%20Ved%C4%81nta",
+          "sourceName": "Google Scholar",
+          "description": "Academic journal articles, citations, and systematic reviews.",
+          "level": "Research",
+          "verificationStatus": "search_fallback"
+        },
+        {
+          "id": "seed-philpapers",
+          "category": "academic",
+          "title": "PhilPapers Philosophy Research Index: \"Advaita Vedānta\"",
+          "url": "https://philpapers.org/s/Advaita%20Ved%C4%81nta",
+          "sourceName": "PhilPapers",
+          "description": "Comprehensive bibliographic archive of philosophical papers and monographs.",
+          "level": "Research",
+          "verificationStatus": "search_fallback"
+        }
+      ],
+      "connectedTopics": [
+        {
+          "title": "Viśiṣṭādvaita Vedānta",
+          "slug": "vishishtadvaita",
+          "relation": "opposes"
+        },
+        {
+          "title": "Dvaita Vedānta",
+          "slug": "dvaita-vedanta",
+          "relation": "opposes"
+        },
+        {
+          "title": "Kashmir Śaivism (Trika)",
+          "slug": "kashmir-shaivism",
+          "relation": "opposes"
+        },
+        {
+          "title": "Anekāntavāda (Jain Pluralism)",
+          "slug": "anekantavada",
+          "relation": "opposes"
+        },
+        {
+          "title": "Ādi Śaṅkara",
+          "slug": "adi-shankara",
+          "relation": "influences"
+        },
+        {
+          "title": "Īśa Upaniṣad",
+          "slug": "isha-upanishad",
+          "relation": "influences"
+        }
+      ],
+      "mode": "verified-archive",
+      "cacheHit": false,
+      "generatedAt": "2026-11-29T21:52:55.460Z"
     }
   }
 }

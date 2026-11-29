@@ -57,24 +57,90 @@ import type {
 } from '../shared/types';
 import type { ComparisonMatrixResult, SearchHit } from '../shared/logic';
 
-async function requestJson<T>(url: string, init?: RequestInit): Promise<T> {
-  const res = await fetch(url, {
-    headers: {
-      'Content-Type': 'application/json',
-      ...(init?.headers ?? {}),
-    },
-    ...init,
-  });
-  if (!res.ok) {
-    let message = `Request failed (${res.status})`;
-    try {
-      const errBody = (await res.json()) as { message?: string };
-      if (errBody?.message) message = errBody.message;
-    } catch {
-      // ignore json parse failure
-    }
-    throw new Error(message);
+export class ApiError extends Error {
+  status: number;
+  code?: string;
+
+  constructor(message: string, status: number, code?: string) {
+    super(message);
+    this.name = 'ApiError';
+    this.status = status;
+    this.code = code;
   }
+}
+
+function sanitizeErrorMessage(status: number, rawMessage?: string): string {
+  const trimmed = (rawMessage ?? '').trim();
+  const looksLikeHtmlOrTrace =
+    !trimmed ||
+    trimmed.startsWith('<') ||
+    trimmed.includes('<!DOCTYPE') ||
+    trimmed.includes('\n    at ');
+
+  if (!looksLikeHtmlOrTrace && trimmed.length <= 240) {
+    return trimmed;
+  }
+  if (status === 404) {
+    return 'The requested archive resource or endpoint could not be found.';
+  }
+  if (status >= 500) {
+    return 'The archive service encountered an internal error. Please try again.';
+  }
+  return `Request failed (${status}). Please try again.`;
+}
+
+async function requestJson<T>(url: string, init?: RequestInit): Promise<T> {
+  let res: Response;
+  try {
+    res = await fetch(url, {
+      headers: {
+        'Content-Type': 'application/json',
+        ...(init?.headers ?? {}),
+      },
+      ...init,
+    });
+  } catch {
+    throw new ApiError(
+      'Unable to connect to the archive service. Please check your connection and try again.',
+      0,
+      'NETWORK_ERROR'
+    );
+  }
+
+  const contentType = (res.headers.get('content-type') || '').toLowerCase();
+  const isJson = contentType.includes('application/json');
+
+  if (!res.ok) {
+    let rawMessage: string | undefined;
+    let code: string | undefined;
+    if (isJson) {
+      try {
+        const errBody = (await res.json()) as { message?: string; code?: string };
+        rawMessage = errBody?.message;
+        code = errBody?.code;
+      } catch {
+        // ignore invalid json body
+      }
+    } else if (res.status === 404) {
+      code = 'ENDPOINT_NOT_FOUND';
+      rawMessage = 'Archive API endpoint is unreachable right now. Please try again shortly.';
+    }
+
+    throw new ApiError(
+      sanitizeErrorMessage(res.status, rawMessage),
+      res.status,
+      code ?? (res.status === 404 ? 'NOT_FOUND' : 'API_ERROR')
+    );
+  }
+
+  if (!isJson) {
+    throw new ApiError(
+      'Archive service returned an unexpected non-JSON response. Please retry.',
+      res.status || 502,
+      'INVALID_RESPONSE'
+    );
+  }
+
   return res.json() as Promise<T>;
 }
 
