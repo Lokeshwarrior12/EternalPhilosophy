@@ -1,0 +1,936 @@
+# MASTER WEBSITE UPGRADE — BUILD A WORLD-CLASS, IMMERSIVE KNOWLEDGE UNIVERSE
+
+## PROJECT OBJECTIVE
+
+I want you to significantly upgrade my existing website and transform it into a visually extraordinary, intelligent, interactive, and deeply interconnected global knowledge platform.
+
+Use the existing project and its source code as the foundation.
+
+This is an actual implementation task, NOT a brainstorming exercise, NOT a design proposal, and NOT a request to generate a separate demo.
+
+**You must implement the changes directly into the existing project.**
+
+Do not simply explain what could be added. Inspect the existing codebase, understand its architecture, identify the existing features, and implement the complete upgrade.
+
+The inspiration comes from the depth of UpaSārathi's interconnected knowledge architecture, original-source approach, guided learning experiences, interactive explanations, and comparative philosophy.
+
+However, our platform has a much broader vision.
+
+We are building a global knowledge universe that connects the entire spectrum of human knowledge:
+
+- Philosophy and schools of thought
+- Science, physics, mathematics, and astronomy
+- Religions, spiritual traditions, and sacred texts
+- History, civilizations, and cultures
+- Psychology, neuroscience, and human consciousness
+- Literature, books, poetry, and intellectual movements
+- Technology, artificial intelligence, and engineering
+- Economics, politics, and society
+- Indigenous knowledge and traditional wisdom
+- Thought experiments, theories, discoveries, and unanswered questions
+
+The objective is to make learning, exploration, research, and discovery feel like entering an extraordinary universe of ideas.
+
+---
+
+# PART 1 — FIRST INSPECT THE EXISTING PROJECT
+
+Before changing anything:
+
+1. Inspect the complete project structure.
+2. Identify the framework, programming languages, dependencies, routing, backend, database, and existing design system.
+3. Understand the current homepage, navigation, sections, pages, and interactive features.
+4. Identify existing 3D objects, animations, visual assets, and transitions.
+5. Identify existing APIs, authentication, database connections, and content-management functionality.
+6. Understand which components can be reused and which need improvement.
+7. Identify existing bugs or incomplete functionality that could be affected by the upgrade.
+
+### CRITICAL PRESERVATION REQUIREMENTS
+
+- Do not rebuild the website from scratch.
+- Do not replace the existing homepage with a generic template.
+- Do not remove existing sections or content.
+- Do not delete working functionality.
+- Do not break existing routes, authentication, APIs, database connections, or user data.
+- Do not replace existing 3D experiences with static illustrations.
+- Do not introduce unnecessary dependencies.
+- Maintain existing branding where appropriate.
+- Reuse existing components and architecture whenever possible.
+
+All new features must integrate naturally into the existing website.
+
+If a feature already exists, improve it instead of creating a duplicate.
+
+---
+
+# PART 2 — VISUAL TRANSFORMATION: MAKE THE WEBSITE IRRESISTIBLE
+
+This is one of the highest priorities.
+
+The website should immediately impress a first-time visitor.
+
+I want someone to open the homepage and feel that they have entered an entirely different kind of digital experience.
+
+The website must look sophisticated, cinematic, immersive, intellectual, futuristic, and visually rich.
+
+Do not make it look like an ordinary educational website, generic SaaS dashboard, blog, or encyclopedia.
+
+## Visual direction
+
+Use a carefully designed combination of:
+
+- Cinematic 3D environments
+- Deep spatial backgrounds
+- Floating knowledge objects
+- Beautiful typography
+- Atmospheric lighting
+- Glassmorphism
+- Liquid chrome materials
+- Translucent glass structures
+- Subtle particles and volumetric effects
+- Elegant interactive panels
+- High-quality editorial layouts
+- Smooth cinematic transitions
+- Carefully composed visual storytelling
+
+The design should feel like a combination of a futuristic knowledge museum, a premium digital library, an interactive scientific exhibition, and an immersive exploration environment.
+
+### Homepage
+
+Upgrade the existing homepage to include:
+
+1. An impressive full-screen opening experience.
+2. A powerful central visual representing the universe of human knowledge.
+3. Beautiful 3D elements representing different knowledge domains.
+4. A compelling headline explaining the platform.
+5. A clear primary Explore action.
+6. Visually attractive discovery sections.
+7. Featured knowledge collections.
+8. Popular questions and thought experiments.
+9. Featured thinkers and books.
+10. Interactive knowledge connections.
+11. Recently added discoveries and learning journeys.
+
+The first screen must communicate the purpose of the platform immediately.
+
+Avoid excessive text. Use visual storytelling and carefully selected content.
+
+### Interactive 3D experience
+
+Enhance the existing 3D experience using the technologies already present in the project.
+
+Where suitable, use Three.js, React Three Fiber, shaders, and GPU-accelerated effects.
+
+Implement:
+
+- Objects responding naturally to mouse movement.
+- Subtle depth and parallax.
+- Scroll-controlled camera movement.
+- Smooth camera transitions between sections.
+- Hover-responsive 3D objects.
+- Interactive knowledge spheres.
+- Floating books, manuscripts, scientific structures, and abstract intellectual objects.
+- Realistic materials, lighting, reflections, and shadows.
+- Carefully designed particle effects.
+- Smooth loading and transition effects.
+
+Do not add 3D effects everywhere simply for decoration.
+
+Every visual object should have a purpose and help the user discover or understand something.
+
+### Important design principle
+
+The website must be visually impressive without sacrificing readability, navigation, accessibility, or performance.
+
+Use 3D for discovery and storytelling. Use elegant 2D editorial interfaces for reading, research, and detailed learning.
+
+Provide appropriate mobile and reduced-motion experiences.
+
+---
+
+# PART 3 — UNIVERSAL KNOWLEDGE GRAPH
+
+This is a foundational feature.
+
+Build a global, interconnected knowledge graph that connects every important entity in the platform.
+
+The graph should not be a decorative network of random dots.
+
+It must represent real relationships between knowledge entities.
+
+### Knowledge entities
+
+Support:
+
+- Thinkers
+- Philosophers
+- Scientists
+- Authors
+- Books
+- Chapters
+- Theories
+- Concepts
+- Experiments
+- Discoveries
+- Historical events
+- Civilizations
+- Religions
+- Philosophical schools
+- Scientific disciplines
+- Original documents
+- Quotes
+- Research papers
+- Learning journeys
+
+### Relationship types
+
+Examples:
+
+- Influenced by
+- Influenced
+- Criticized
+- Responded to
+- Authored
+- Studied
+- Developed
+- Expanded
+- Contradicted
+- Related to
+- Part of
+- Published in
+- Inspired by
+
+### Example
+
+When a user explores consciousness, they should discover connections to:
+
+- Upanishadic philosophy
+- Buddhist philosophy
+- Plato
+- Aristotle
+- Descartes
+- Kant
+- William James
+- Neuroscience
+- Cognitive science
+- Psychology
+- Philosophy of mind
+- Contemporary consciousness research
+
+Clicking any node should open its corresponding topic, thinker, book, or research page.
+
+### Interface requirements
+
+Build:
+
+- Interactive graph visualization.
+- Zoom and pan.
+- Search within the graph.
+- Filter by knowledge domain, region, period, and relationship.
+- Expand and collapse connections.
+- Highlight related entities.
+- Display relationship descriptions.
+- Navigate between connected topics.
+- Open detailed entity pages.
+- Show a clear legend.
+- Provide a clean list-based alternative.
+
+Every connection must have a meaningful relationship and, wherever possible, a source supporting it.
+
+Avoid invented connections and disconnected decorative nodes.
+
+---
+
+# PART 4 — GUIDED KNOWLEDGE JOURNEYS
+
+Build a dedicated learning experience inspired by guided learning paths.
+
+The purpose is to help people understand complex ideas through structured, manageable steps.
+
+### Example journeys
+
+- Understanding Consciousness
+- Introduction to Existentialism
+- The Philosophy of Death
+- How the Universe Began
+- The Evolution of Human Thought
+- Understanding Ancient Indian Philosophy
+- Introduction to Quantum Mechanics
+- The History of Mathematics
+- The Meaning of Reality
+- How Human Civilization Developed
+
+Each journey should include:
+
+1. Introduction and learning objectives.
+2. A sequence of structured learning steps.
+3. Important original sources.
+4. Simple explanations.
+5. Detailed explanations.
+6. Visual illustrations.
+7. Relevant thinkers and books.
+8. Questions for reflection.
+9. Interactive knowledge checks.
+10. Summary and key takeaways.
+11. Related topics for further exploration.
+
+### User experience
+
+Implement:
+
+- Progress tracking.
+- Completed and incomplete steps.
+- Resume where the user stopped.
+- Estimated learning duration.
+- Beginner, intermediate, and advanced levels.
+- Bookmarks and notes.
+- Optional quizzes.
+- Recommendations for the next journey.
+
+Do not make every journey follow an identical rigid structure. Adapt the experience to the subject.
+
+---
+
+# PART 5 — LIVING KNOWLEDGE ILLUSTRATIONS
+
+Build a dedicated system for interactive visual explanations.
+
+This feature should make difficult intellectual ideas easier to understand.
+
+Do not restrict explanations to static infographics.
+
+Create appropriate interactive experiences using:
+
+- 2D illustrations.
+- 3D models.
+- Interactive diagrams.
+- Mind maps.
+- Flowcharts.
+- Timelines.
+- Simulations.
+- Visual comparisons.
+- Annotated images.
+- Step-by-step animations.
+
+### Examples
+
+**Plato's Allegory of the Cave**
+
+Create an interactive cave where users can explore the prisoners, shadows, fire, objects, and journey toward the outside world.
+
+**Schrödinger's Cat**
+
+Build an interactive conceptual explanation showing the thought experiment and its connection to quantum measurement. Explain the limitations of the analogy.
+
+**Theory of Evolution**
+
+Build an interactive branching evolutionary tree.
+
+**The Five Sheaths**
+
+Create a layered visual explanation of the Pancha Kosha concept.
+
+**Theory of Relativity**
+
+Build an interactive spacetime explanation.
+
+**Human Consciousness**
+
+Create a visual concept map connecting different philosophical and scientific perspectives.
+
+**The Chariot Analogy**
+
+Create an interactive explanation where individual elements can be selected to reveal their associated meanings, source passages, and interpretations.
+
+Every illustration must be educationally meaningful, not merely decorative.
+
+---
+
+# PART 6 — COMPARATIVE KNOWLEDGE ENGINE
+
+Build a feature that allows users to compare different ideas, thinkers, traditions, theories, and interpretations.
+
+Examples:
+
+- Plato vs Aristotle.
+- Advaita vs Dvaita vs Viśiṣṭādvaita.
+- Buddhism vs Hindu philosophical traditions.
+- Rationalism vs Empiricism.
+- Nietzsche vs Schopenhauer.
+- Newtonian mechanics vs Einstein's relativity.
+- Different theories of consciousness.
+- Different explanations of the origin of the universe.
+
+### Each comparison should include
+
+- Central question.
+- Historical context.
+- Main arguments.
+- Fundamental assumptions.
+- Important similarities.
+- Key differences.
+- Supporting sources.
+- Criticism and counterarguments.
+- Historical influence.
+- Modern relevance.
+
+Allow users to compare two or more perspectives.
+
+Do not artificially create equal agreement or disagreement where none exists.
+
+Do not misrepresent scientific findings as philosophical opinions or religious interpretations as scientific evidence.
+
+Present disagreements fairly and accurately.
+
+---
+
+# PART 7 — ORIGINAL SOURCES AND KNOWLEDGE ARCHIVE
+
+Build a structured research archive.
+
+The platform should help users discover original documents rather than relying exclusively on secondary summaries.
+
+### Supported resources
+
+- Original books.
+- Historical manuscripts.
+- Sacred texts.
+- Philosophical works.
+- Scientific papers.
+- Research publications.
+- Historical documents.
+- Letters and speeches.
+- Translations.
+- Commentaries.
+- Archival photographs.
+- Museum collections.
+- University publications.
+
+### Each source record should contain
+
+- Title.
+- Original author or creator.
+- Publication or composition date, where known.
+- Original language.
+- Edition and translator.
+- Publisher or repository.
+- Source category.
+- Historical context.
+- Verified external link.
+- Access and copyright information.
+- Related thinkers, topics, and works.
+
+Where applicable, distinguish original works, later editions, translations, attributed works, disputed authorship, and incomplete fragments.
+
+### Image discovery
+
+Automatically discover relevant images for thinkers, books, topics, manuscripts, historical events, and scientific concepts.
+
+Use suitable authorized sources and APIs such as:
+
+- Wikimedia Commons.
+- Europeana.
+- Library of Congress.
+- Internet Archive.
+- Open Library.
+- Google Books.
+- Museum collections.
+- University archives.
+- Other legitimate open-access repositories.
+
+Do not scrape websites or assume that an image found through Google Images is free to use.
+
+Store image attribution, creator, source, license, and usage restrictions.
+
+Never present an AI-generated image as an authentic historical photograph.
+
+---
+
+# PART 8 — THINKER AND AUTHOR ENCYCLOPEDIA
+
+Upgrade the existing thinker database or implement it if not already present.
+
+Every thinker, philosopher, scientist, author, or intellectual figure should have a detailed profile.
+
+### Profile structure
+
+1. Full name and alternative names.
+2. Birth and death dates, where known.
+3. Place of origin.
+4. Historical period.
+5. Biography.
+6. Education and intellectual background.
+7. Major ideas and contributions.
+8. Philosophy and beliefs.
+9. Major theories.
+10. Books and publications.
+11. Original writings and primary sources.
+12. Important quotations with verified attribution.
+13. Influences and intellectual relationships.
+14. People influenced.
+15. Similar and opposing perspectives.
+16. Criticism and controversies.
+17. Historical legacy.
+18. Related learning journeys.
+19. Related concepts and topics.
+20. Images and archival materials.
+21. Further reading and research resources.
+
+### Complete bibliography
+
+Support different work types:
+
+- Books.
+- Essays.
+- Academic papers.
+- Articles.
+- Speeches.
+- Letters.
+- Poems.
+- Manuscripts.
+- Fragments.
+- Commentaries.
+- Translations.
+- Posthumous publications.
+
+Never fabricate a complete bibliography.
+
+Clearly identify uncertain, disputed, attributed, and lost works.
+
+The system must support the same thinker appearing across multiple categories and knowledge domains without creating duplicate identities.
+
+---
+
+# PART 9 — VISUAL BOOK LEARNING STUDIO
+
+Build or upgrade the book-learning experience.
+
+I want every suitable book to have a visually engaging learning experience.
+
+Do not produce ordinary text summaries alone.
+
+Use a creative combination of:
+
+- Presentation-style slides.
+- Concept diagrams.
+- Mind maps.
+- Process flowcharts.
+- 2D and 3D illustrations.
+- Visual storytelling.
+- Real-world scenarios.
+- Comparison charts.
+- Timelines.
+- Equations and annotated diagrams.
+- Interactive quizzes.
+- Knowledge checks.
+
+### Book learning structure
+
+For every supported book:
+
+1. Book overview.
+2. Author introduction.
+3. Historical and intellectual context.
+4. Chapter-by-chapter learning.
+5. Main argument of each chapter.
+6. Important concepts.
+7. Visual explanation.
+8. Real-world examples.
+9. Connections to other thinkers and books.
+10. Critical perspectives.
+11. Chapter takeaways.
+12. Interactive questions.
+13. Further resources.
+
+Include:
+
+- Next and previous slide.
+- Fullscreen presentation.
+- Progress indicator.
+- Interactive diagrams.
+- Adjustable learning difficulty.
+- Notes and bookmarks.
+- Resume learning.
+- Chapter navigation.
+
+Adapt visual explanations to the book's subject.
+
+Do not force mathematical equations into philosophy chapters or irrelevant illustrations into technical books.
+
+Preserve the original author's meaning and distinguish the author's claims from AI-generated explanations.
+
+Respect copyright. Do not reproduce entire copyrighted books or chapters without authorization.
+
+---
+
+# PART 10 — EVIDENCE-GROUNDED AI AND KNOWLEDGE INTEGRITY LAB
+
+Build an AI-powered research and explanation system.
+
+Users should be able to ask questions about any subject and receive useful, source-supported explanations.
+
+### AI capabilities
+
+- Explain complex concepts.
+- Explain in simple language.
+- Provide detailed academic explanations.
+- Compare different interpretations.
+- Find related thinkers and books.
+- Recommend research papers.
+- Suggest learning journeys.
+- Identify conflicting perspectives.
+- Answer questions using original sources.
+- Recommend further exploration.
+
+### Evidence requirements
+
+The system must distinguish:
+
+- Established facts.
+- Well-supported scientific theories.
+- Historical interpretations.
+- Philosophical arguments.
+- Religious beliefs.
+- Hypotheses.
+- Speculation.
+- Disputed claims.
+
+Where possible, each important factual claim should link to its supporting source.
+
+Do not fabricate citations, quotations, papers, or links.
+
+If reliable information is unavailable, state that clearly.
+
+### Knowledge Integrity Lab
+
+Create an experimental environment where users can:
+
+- Compare answers from different AI models, where integrations are available.
+- Compare baseline and source-grounded answers.
+- Inspect supporting evidence.
+- Check whether citations actually support claims.
+- Identify unsupported assertions.
+- Review contradictory sources.
+- Understand uncertainty and limitations.
+
+Use independent verification where technically feasible.
+
+Do not display a claim as verified simply because an AI model says it is correct.
+
+---
+
+# PART 11 — EXPLORE MORE ACROSS THE INTERNET
+
+Every topic page should provide an intelligent external discovery section.
+
+For each topic, dynamically retrieve relevant resources.
+
+### Resource categories
+
+**Videos**
+- Best educational YouTube videos.
+- University lectures.
+- Expert explanations.
+- Documentaries.
+- Relevant discussions.
+
+**Articles**
+- Scholarly articles.
+- Encyclopedias.
+- University publications.
+- Reputable educational resources.
+- Historical and primary-source materials.
+
+**Books**
+- Foundational books.
+- Modern research books.
+- Original works.
+- Introductory reading.
+
+**Academic research**
+- Google Scholar.
+- Relevant academic papers.
+- Research repositories.
+- Subject-specific databases.
+
+For every result, provide a title, source or creator, direct verified link, short description, and difficulty level where known.
+
+Prioritize credibility, relevance, and educational quality rather than popularity alone.
+
+Implement real search and retrieval integrations where available. Do not pretend that a static list is dynamically verified.
+
+Cache results responsibly and validate URLs.
+
+---
+
+# PART 12 — KNOWLEDGE DISCOVERY EXPERIENCE
+
+Create an intelligent discovery environment.
+
+Users should be able to explore knowledge in several ways.
+
+### Discovery categories
+
+- Explore by subject.
+- Explore by geography.
+- Explore by historical period.
+- Explore by civilization.
+- Explore by thinker.
+- Explore by book.
+- Explore by question.
+- Explore by theory.
+- Explore by school of thought.
+- Explore by original source.
+
+### Interesting discovery experiences
+
+**Random Discovery**
+
+Introduce a surprising concept, experiment, thinker, book, or historical event.
+
+**One Question, Many Perspectives**
+
+Explore one important question through multiple cultures and disciplines.
+
+**Explore a Civilization**
+
+Discover its thinkers, literature, scientific achievements, religions, philosophy, history, and cultural contributions.
+
+**Connections You Didn't Know Existed**
+
+Recommend meaningful connections between seemingly unrelated ideas.
+
+**Unanswered Questions**
+
+Explore open scientific questions, unresolved historical debates, philosophical problems, and unsolved mathematical problems.
+
+**Continue Exploring**
+
+Recommend relevant content based on a user's current topic and learning progress.
+
+---
+
+# PART 13 — USER EXPERIENCE AND INTERACTION
+
+The website must feel alive and responsive.
+
+Implement:
+
+- Smooth page transitions.
+- Thoughtful hover animations.
+- Interactive cards.
+- Animated loading states.
+- Search suggestions.
+- Contextual recommendations.
+- Persistent bookmarks.
+- Personal learning history.
+- Reading progress.
+- Responsive navigation.
+- Keyboard accessibility.
+- Touch-friendly mobile interactions.
+- Clear empty, loading, and error states.
+
+Make the experience feel premium without overwhelming the user.
+
+Use clear hierarchy, consistent spacing, elegant typography, and excellent readability.
+
+---
+
+# PART 14 — TECHNICAL ARCHITECTURE
+
+Implement these features using the existing architecture wherever practical.
+
+Create a reusable, structured knowledge system rather than hardcoding individual pages.
+
+### Suggested entities
+
+- Thinker
+- Topic
+- Concept
+- Book
+- Chapter
+- Source
+- Theory
+- Experiment
+- HistoricalEvent
+- Civilization
+- LearningJourney
+- Lesson
+- Illustration
+- Quote
+- Resource
+- Relationship
+- UserProgress
+- Bookmark
+- Annotation
+
+### Technical requirements
+
+1. Reuse the existing database if suitable.
+2. Create normalized or appropriately structured data models.
+3. Support many-to-many relationships.
+4. Support multiple classifications for the same entity.
+5. Support source provenance and citations.
+6. Avoid duplicate records.
+7. Implement pagination for large collections.
+8. Implement search and filters.
+9. Add caching for expensive operations.
+10. Optimize images and 3D assets.
+11. Implement lazy loading.
+12. Use appropriate code splitting.
+13. Protect API keys and secrets on the server.
+14. Implement error handling.
+15. Keep all routes functional.
+16. Ensure accessibility and mobile responsiveness.
+
+Use a graph database only if the existing architecture and actual graph requirements justify it. A relational database with relationship tables may be sufficient initially.
+
+Do not create unnecessary infrastructure or rewrite the backend without a clear technical reason.
+
+---
+
+# PART 15 — CONTENT QUALITY AND EDITORIAL STANDARDS
+
+This platform must be intellectually trustworthy.
+
+Follow these rules throughout the project:
+
+- Do not generate fake historical facts.
+- Do not invent quotes.
+- Do not fabricate books or academic papers.
+- Do not invent external links.
+- Do not misattribute ideas to thinkers.
+- Do not oversimplify philosophical positions.
+- Do not present hypotheses as established scientific facts.
+- Preserve differences between cultural and philosophical traditions.
+- Identify disputed interpretations.
+- Cite original sources wherever possible.
+- Display source limitations transparently.
+- Respect cultural context and Indigenous knowledge protocols.
+
+AI-generated content must be identifiable as editorial or explanatory content rather than an original historical source.
+
+---
+
+# PART 16 — IMPLEMENTATION ORDER
+
+Do not attempt to create everything as disconnected prototypes.
+
+Implement the upgrade in a coherent order.
+
+### Phase 1 — Foundation and visual upgrade
+
+- Inspect and preserve the existing website.
+- Upgrade the homepage and global visual design.
+- Improve navigation and discovery.
+- Establish reusable design components.
+- Improve existing 3D experiences.
+
+### Phase 2 — Knowledge architecture
+
+- Implement universal entity relationships.
+- Build the knowledge graph.
+- Upgrade thinker and topic pages.
+- Implement source attribution and classification.
+
+### Phase 3 — Learning experiences
+
+- Guided learning journeys.
+- Living knowledge illustrations.
+- Comparative knowledge engine.
+- Visual Book Learning Studio.
+
+### Phase 4 — Research and AI
+
+- Original sources archive.
+- External resource discovery.
+- Evidence-grounded AI.
+- Knowledge Integrity Lab.
+
+### Phase 5 — Polish and optimization
+
+- Responsive design.
+- Animation refinement.
+- Performance optimization.
+- Accessibility.
+- Testing.
+- Bug fixing.
+
+You may adjust this sequence based on the existing project architecture, but do not silently omit any of the requested features.
+
+---
+
+# PART 17 — NON-NEGOTIABLE DESIGN AND IMPLEMENTATION RULES
+
+These instructions are especially important.
+
+1. The final website must look substantially more impressive than the current version.
+2. Do not produce a generic template.
+3. Do not turn the website into a collection of ordinary cards and tables.
+4. Do not use excessive gradients as a substitute for real design.
+5. Do not create random 3D objects without purpose.
+6. Do not use placeholder content to represent completed features.
+7. Do not create buttons that do nothing.
+8. Do not create graph connections that lead nowhere.
+9. Do not fabricate search results or research citations.
+10. Do not break existing functionality.
+11. Do not stop after presenting a plan.
+12. Do not merely create a homepage mockup.
+13. Implement working navigation, pages, interactions, and data connections.
+14. Every new feature must be integrated into the actual website.
+15. Ensure that the visual design is consistent across all sections.
+16. Do not make the site unnecessarily slow or difficult to use.
+
+If an external API, credential, or service is required but unavailable, implement the appropriate integration interface, explain exactly what configuration is missing, and provide a graceful fallback. Never pretend that an unconnected service is working.
+
+---
+
+# PART 18 — FINAL QUALITY CHECK
+
+Before considering the task complete, test the actual implementation.
+
+Verify:
+
+- Homepage renders correctly.
+- Existing pages still work.
+- Navigation works.
+- Existing authentication still works.
+- Search works.
+- Knowledge graph nodes open real content.
+- Relationships are meaningful.
+- Learning journeys track progress.
+- Interactive illustrations work.
+- Comparisons display relevant sources.
+- Thinker profiles load correctly.
+- Books and chapters navigate correctly.
+- External resources link to real destinations.
+- AI responses show appropriate evidence.
+- Mobile layouts work.
+- 3D experiences do not create major performance problems.
+- No major console errors remain.
+- No broken routes or dead buttons remain.
+
+Do not claim that a feature is complete if it is only a visual mockup.
+
+At the end, provide a concise implementation report containing:
+
+1. Features actually implemented.
+2. Existing features preserved.
+3. New pages and components created.
+4. Database and API changes.
+5. External services requiring configuration.
+6. Known limitations.
+7. Testing performed.
+8. Any remaining incomplete functionality.
+
+# FINAL INSTRUCTION
+
+Think like a world-class product designer, creative director, software architect, educational researcher, and knowledge-system engineer.
+
+I do not want an ordinary educational website.
+
+I want a beautiful, immersive, intelligent, interconnected universe of human knowledge.
+
+A visitor should be fascinated by the design, curious about what they can discover, and encouraged to stay because every idea opens the door to another.
+
+**Inspect the existing project, then start implementing the complete upgrade directly in it. Preserve what already works. Improve what exists. Add the new experiences. Make the finished website exceptional.**

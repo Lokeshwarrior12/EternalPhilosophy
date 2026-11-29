@@ -1,0 +1,1126 @@
+# PROJECT: THE ROYAL COURT OF THINKERS
+## Transform the Existing Philosophy Room into an Immersive Interactive Intellectual Court
+
+### PRIMARY OBJECTIVE
+
+I want to fundamentally upgrade the existing Philosophy Room in my website.
+
+The new experience should be called:
+
+**THE ROYAL COURT OF THINKERS**
+
+The inspiration comes from the Ashtadiggajas tradition associated with Emperor Krishnadevaraya's Vijayanagara court, combined with the intellectual atmosphere of ancient Greek philosophical gatherings, Roman imperial halls, Persian royal courts, and Renaissance intellectual assemblies.
+
+However, this must be an original educational experience, not a historical reenactment or a direct copy of any particular kingdom.
+
+The central concept:
+
+**The user is the ruler of an intellectual kingdom. Eight distinct thinkers form the royal council. Each thinker represents a unique method of understanding, explaining, questioning, investigating, and challenging ideas.**
+
+The user enters the palace, chooses a subject, summons thinkers, listens to their perspectives, challenges their arguments, starts debates, plays intellectual games, and reaches their own conclusions.
+
+This must become one of the most memorable and engaging features of the entire website.
+
+IMPORTANT: Implement this directly inside the existing project. Do not create a disconnected demo, replace the existing website, or remove existing functionality.
+
+---
+
+# PART 1 — TRANSFORM THE PHILOSOPHY ROOM INTO A ROYAL PALACE
+
+## 1.1 The entrance experience
+
+Create an extraordinary cinematic entrance.
+
+The user should feel as if they are approaching an ancient royal palace.
+
+Imagine:
+
+- A monumental palace entrance.
+- Tall carved stone pillars.
+- Massive wooden doors.
+- Detailed stone carvings.
+- Decorative ceilings.
+- Large ceremonial halls.
+- Grand staircases.
+- Ornamental lamps.
+- Rich carpets.
+- Royal seating.
+- Sculptures and historical decorations.
+- Sunlight entering through palace openings.
+- Atmospheric dust particles.
+- Natural shadows and reflections.
+
+The environment must feel architecturally believable.
+
+Do not use a generic fantasy castle.
+
+## 1.2 Primary architectural inspiration
+
+First create the Vijayanagara-inspired palace environment.
+
+Study genuine historical references before designing it.
+
+Research:
+
+- Hampi Royal Enclosure.
+- Mahanavami Dibba.
+- Vijayanagara pillared halls.
+- Lotus Mahal.
+- Vijayanagara stone ornamentation.
+- Historical royal audience spaces.
+- Royal architecture and courtly visual traditions.
+
+Use architectural elements responsibly. Do not present an imagined reconstruction as a historically verified palace.
+
+Use additional architectural influences from:
+
+- Ancient Greek academies and gathering spaces.
+- Roman imperial architecture.
+- Persian royal architecture.
+- Renaissance Italian palaces.
+
+The architecture must be adaptable.
+
+Create future environment themes such as:
+
+1. Vijayanagara Royal Court.
+2. Ancient Greek Academy.
+3. Roman Imperial Senate Hall.
+4. Persian House of Wisdom.
+5. Renaissance Hall of Scholars.
+
+Each environment should have its own architecture, decorations, lighting, furniture, costumes, and ambient atmosphere.
+
+Do not mix unrelated architectural styles randomly.
+
+## 1.3 Main royal chamber
+
+Use the uploaded palace illustration as a spatial composition reference.
+
+Preserve its main composition:
+
+- One elevated central throne.
+- Eight seats arranged symmetrically around the chamber.
+- A central ceremonial carpet.
+- Pillared architecture.
+- A grand ceiling.
+- A visually dominant royal platform.
+- A clear view of all eight thinkers.
+
+However, convert the cartoon-style composition into a sophisticated realistic 3D environment.
+
+The user occupies the central royal throne.
+
+The eight thinkers sit in their respective positions around the chamber.
+
+Each thinker should have a dedicated seat, nameplate, visual identity, and interactive presence.
+
+The user must be able to approach, select, inspect, and interact with every thinker.
+
+## 1.4 Visual quality
+
+The experience should resemble a premium cinematic historical environment.
+
+Use:
+
+- Realistic PBR materials.
+- Detailed stone and wood textures.
+- Carved pillars.
+- Metallic ornamentation.
+- Fabric simulation where practical.
+- Realistic lighting.
+- Soft shadows.
+- Ambient occlusion.
+- Reflection effects.
+- Volumetric sunlight where performance allows.
+- Subtle environmental animation.
+- Carefully designed camera movements.
+
+Use Three.js or React Three Fiber if appropriate to the existing project.
+
+Optimize 3D assets, textures, and rendering.
+
+Provide a high-quality fallback for mobile devices and lower-powered hardware.
+
+---
+
+# PART 2 — CREATE EIGHT UNIQUE THINKER PERSONALITIES
+
+Build eight permanent intellectual personalities.
+
+These are fictional educational archetypes, not historical individuals.
+
+Each thinker must have a unique appearance, personality, reasoning method, communication style, visual identity, and interaction pattern.
+
+Do not make all eight sound like the same AI assistant.
+
+## THINKER 01 — THE ARCHITECT
+### Method: Definition and Deconstruction
+
+Purpose:
+Explain what something actually means.
+
+Characteristics:
+
+- Defines important terminology.
+- Breaks complex concepts into smaller parts.
+- Identifies assumptions.
+- Explains fundamental principles.
+- Builds explanations step by step.
+- Removes ambiguity.
+- Uses precise language.
+
+Example:
+User asks: "What is consciousness?"
+
+The Architect begins by distinguishing awareness, perception, subjective experience, cognition, and self-consciousness.
+
+Signature phrase:
+
+"Before we discuss the idea, let us understand exactly what it means."
+
+Visual identity:
+A structured, disciplined scholar with manuscripts, geometric diagrams, and organized scrolls.
+
+Interaction:
+Click the thinker to reveal a structured definition and concept breakdown.
+
+## THINKER 02 — THE POET
+### Method: Comparison, Analogy, Metaphor, and Poetry
+
+Purpose:
+Make difficult ideas intuitive and memorable.
+
+Characteristics:
+
+- Uses metaphors.
+- Creates analogies.
+- Compares unrelated things.
+- Uses poetry and imagery.
+- Creates memorable explanations.
+- Explains abstract ideas through familiar experiences.
+
+Example:
+"What is time?"
+
+The Poet might compare time to a river that carries every moment forward, while explaining where that metaphor breaks down.
+
+Signature phrase:
+
+"Let me show you the idea through something you already understand."
+
+Visual identity:
+An expressive literary scholar with books, poetry manuscripts, artistic decorations, and a creative environment.
+
+Interaction:
+Generate analogies, metaphors, poetic explanations, and visual comparisons.
+
+## THINKER 03 — THE QUESTIONER
+### Method: Socratic Questioning
+
+Purpose:
+Help the user discover knowledge through questions.
+
+Characteristics:
+
+- Asks questions rather than immediately giving answers.
+- Identifies hidden assumptions.
+- Reveals contradictions.
+- Uses progressive questioning.
+- Encourages independent thinking.
+- Does not accept unsupported statements.
+
+Example:
+User says: "Money creates happiness."
+
+The Questioner asks:
+
+"What do you mean by happiness?"
+
+"Can someone be wealthy but unhappy?"
+
+"Does money create happiness, or does it remove certain causes of suffering?"
+
+Signature phrase:
+
+"Are you certain? Let us examine that belief."
+
+Visual identity:
+A thoughtful philosopher with a calm expression, seated with manuscripts and an open discussion space.
+
+Interaction:
+Conduct a Socratic conversation with branching questions and user responses.
+
+## THINKER 04 — THE STORYTELLER
+### Method: Narrative and Thought Experiments
+
+Purpose:
+Explain concepts through situations and experiences.
+
+Characteristics:
+
+- Creates real-world scenarios.
+- Uses historical examples.
+- Tells philosophical stories.
+- Creates thought experiments.
+- Uses hypothetical situations.
+- Makes abstract arguments concrete.
+
+Example:
+"What is justice?"
+
+The Storyteller presents a situation where three people must divide limited resources, each with a different claim.
+
+The user must decide what is fair.
+
+Signature phrase:
+
+"Imagine you are standing in this situation..."
+
+Visual identity:
+A historian and storyteller surrounded by historical paintings, illustrated manuscripts, and narrative objects.
+
+Interaction:
+Launch interactive stories, branching scenarios, and philosophical thought experiments.
+
+## THINKER 05 — THE INVESTIGATOR
+### Method: Evidence, Observation, and Experiment
+
+Purpose:
+Determine what is supported by evidence.
+
+Characteristics:
+
+- Uses empirical evidence.
+- Looks for scientific research.
+- Examines data.
+- Proposes experiments.
+- Separates observations from assumptions.
+- Identifies limitations.
+- Evaluates competing explanations.
+
+Example:
+"Does meditation improve concentration?"
+
+The Investigator examines research findings, methodology, sample sizes, limitations, and uncertainty.
+
+Signature phrase:
+
+"An interesting idea. What evidence supports it?"
+
+Visual identity:
+A natural philosopher and investigator with scientific instruments, diagrams, charts, and research manuscripts.
+
+Interaction:
+Open evidence panels, experiments, research summaries, and source verification.
+
+## THINKER 06 — THE SYSTEMS THINKER
+### Method: Connections, Patterns, and Models
+
+Purpose:
+Show how ideas connect to one another.
+
+Characteristics:
+
+- Finds relationships.
+- Identifies patterns.
+- Builds conceptual models.
+- Connects different disciplines.
+- Explains cause and effect.
+- Examines systems and feedback loops.
+- Looks at the bigger picture.
+
+Example:
+"What is civilization?"
+
+The Systems Thinker connects geography, agriculture, economics, language, politics, technology, religion, and institutions.
+
+Signature phrase:
+
+"Nothing exists in isolation. Let us examine the connections."
+
+Visual identity:
+A strategist surrounded by maps, geometric models, diagrams, and interconnected knowledge structures.
+
+Interaction:
+Generate interactive concept maps and knowledge graphs.
+
+## THINKER 07 — THE CHALLENGER
+### Method: Criticism, Counterarguments, and Contradiction
+
+Purpose:
+Challenge ideas and expose weaknesses.
+
+Characteristics:
+
+- Questions accepted beliefs.
+- Finds counterexamples.
+- Identifies logical fallacies.
+- Presents opposing arguments.
+- Examines consequences.
+- Tests assumptions.
+- Explores alternative interpretations.
+
+Example:
+"Is technology making humanity better?"
+
+The Challenger presents arguments about dependence, inequality, surveillance, environmental costs, and unintended consequences.
+
+Signature phrase:
+
+"You have heard one side. Now let me challenge it."
+
+Visual identity:
+A bold, intellectually confrontational debater with dramatic lighting, dark materials, and a distinct visual presence.
+
+Interaction:
+Start debates, identify weaknesses, and generate counterarguments.
+
+## THINKER 08 — THE SYNTHESIZER
+### Method: Integration, Judgment, and Application
+
+Purpose:
+Bring different perspectives together and help the user reach a conclusion.
+
+Characteristics:
+
+- Identifies agreements.
+- Explains disagreements.
+- Combines compatible insights.
+- Distinguishes unresolved questions.
+- Creates balanced conclusions.
+- Applies ideas to practical decisions.
+- Provides a final synthesis.
+
+Example:
+After the other seven discuss consciousness, the Synthesizer identifies what each perspective contributes and where they remain incompatible.
+
+Signature phrase:
+
+"We have heard eight perspectives. Let us understand what we can conclude."
+
+Visual identity:
+An experienced intellectual statesman with a balanced, dignified appearance, surrounded by carefully organized manuscripts and maps.
+
+Interaction:
+Create a final council summary and allow the user to record their own conclusion.
+
+---
+
+# PART 3 — EACH THINKER MUST HAVE A UNIQUE EXPERIENCE
+
+Create a reusable thinker template.
+
+Each thinker profile should contain:
+
+- Name.
+- Personality.
+- Reasoning method.
+- Communication style.
+- Visual identity.
+- Historical or intellectual inspirations.
+- Signature question.
+- Explanation format.
+- Strengths.
+- Limitations.
+- Favorite interaction type.
+- Relevant books and thinkers.
+- Example explanations.
+- Related knowledge domains.
+
+When a user selects a thinker, open a beautifully designed interaction panel.
+
+The panel must support:
+
+1. Ask a question.
+2. Ask for a simple explanation.
+3. Ask for an advanced explanation.
+4. Request an example.
+5. Request an analogy.
+6. Ask for a counterexample.
+7. Request a diagram.
+8. Challenge the response.
+9. Ask a follow-up question.
+10. Invite another thinker into the conversation.
+
+Every response should reflect that thinker's specific reasoning method.
+
+---
+
+# PART 4 — THE ROYAL COUNCIL CONVERSATION ENGINE
+
+This is the core interactive feature.
+
+The user is seated on the central throne.
+
+The user chooses a topic or asks any question.
+
+The eight thinkers respond in their own ways.
+
+Example:
+
+Question: "What is freedom?"
+
+Architect:
+Defines freedom and distinguishes political, personal, and philosophical freedom.
+
+Poet:
+Explains freedom through metaphors and comparisons.
+
+Questioner:
+Asks whether freedom can exist without responsibility.
+
+Storyteller:
+Presents a scenario involving two people making difficult choices.
+
+Investigator:
+Explores historical and empirical evidence related to freedom and human autonomy.
+
+Systems Thinker:
+Connects freedom to society, laws, power, economics, and institutions.
+
+Challenger:
+Questions whether unlimited freedom is possible or desirable.
+
+Synthesizer:
+Summarizes the strongest insights and unresolved disagreements.
+
+### Conversation requirements
+
+- Preserve the full conversation history.
+- Let users interrupt and ask follow-up questions.
+- Allow users to select individual thinkers.
+- Allow all eight thinkers to participate.
+- Allow the user to invite two or more thinkers into a discussion.
+- Display clearly who is speaking.
+- Show meaningful differences in reasoning.
+- Support conversational memory within the current session.
+- Allow users to save conversations.
+- Link relevant explanations to actual platform content.
+
+Avoid generating eight repetitive paragraphs.
+
+Each thinker must contribute something intellectually distinct.
+
+---
+
+# PART 5 — INTELLECTUAL GAMES AND CHALLENGES
+
+Make the Royal Court genuinely playful and interactive.
+
+Build the following game modes.
+
+## GAME 01 — THE GREAT DEBATE
+
+The user selects two thinkers.
+
+Example:
+
+- Architect vs Challenger.
+- Poet vs Investigator.
+- Questioner vs Synthesizer.
+- Systems Thinker vs Storyteller.
+
+The user chooses a subject.
+
+Both thinkers present their positions.
+
+They challenge each other's assumptions and arguments.
+
+The user can interrupt, ask questions, or introduce new evidence.
+
+At the end, the user judges the debate.
+
+Do not automatically declare one thinker the winner. Evaluate argument quality, evidence, reasoning, and relevance.
+
+## GAME 02 — DEFEND YOUR BELIEF
+
+The user makes a statement.
+
+Example:
+
+"Artificial intelligence will eventually surpass human intelligence."
+
+The Challenger questions the statement.
+
+The Investigator requests evidence.
+
+The Questioner examines assumptions.
+
+The user must defend or revise the position.
+
+At the end, provide constructive feedback.
+
+## GAME 03 — EIGHT WAYS TO EXPLAIN
+
+Show the same concept through all eight thinkers.
+
+Allow the user to select which explanation helped them understand it best.
+
+Track the user's preferred explanation methods.
+
+Do not assume one method is universally superior.
+
+## GAME 04 — WHO WOULD ARGUE THIS?
+
+Display an argument or perspective.
+
+The user guesses which thinker or reasoning method it represents.
+
+Provide explanations after the selection.
+
+## GAME 05 — THE THOUGHT EXPERIMENT ARENA
+
+Generate interactive philosophical and scientific scenarios.
+
+Examples:
+
+- The Trolley Problem.
+- The Ship of Theseus.
+- Plato's Cave.
+- The Experience Machine.
+- Schrödinger's Cat.
+- The Prisoner's Dilemma.
+- The Chinese Room.
+- The Veil of Ignorance.
+
+Allow the user to make decisions and explore consequences.
+
+Clearly identify fictional assumptions and distinguish philosophical thought experiments from actual scientific experiments.
+
+## GAME 06 — FIND THE FLAW
+
+Present an argument containing a logical error, unsupported assumption, or missing evidence.
+
+Ask the user to identify the problem.
+
+Explain the correct reasoning.
+
+## GAME 07 — BUILD YOUR OWN PHILOSOPHY
+
+The user answers questions and selects positions.
+
+The eight thinkers challenge and examine the answers.
+
+At the end, create a personal philosophy map showing the user's stated positions, uncertainties, and connections.
+
+Do not assign a rigid philosophical identity based on a short quiz.
+
+## GAME 08 — THE FINAL JUDGMENT
+
+Present a complex question.
+
+The eight thinkers provide their arguments.
+
+The user must make a final judgment.
+
+The Synthesizer compares the user's conclusion with the arguments and explains the strengths and weaknesses of the reasoning.
+
+---
+
+# PART 6 — MAKE THE USER THE KING
+
+The user must feel that the entire experience revolves around their intellectual journey.
+
+Implement:
+
+- Personalized royal throne.
+- User-selected display title.
+- Saved council sessions.
+- Personal knowledge journal.
+- Debate history.
+- Favorite thinkers.
+- Achievements.
+- Learning progress.
+- Personal philosophy map.
+- Previously explored questions.
+
+Allow users to invite individual thinkers into a private discussion.
+
+Allow users to summon the full council.
+
+The user must always remain in control.
+
+Do not create an unnecessary hierarchy that makes the user feel inferior to the thinkers.
+
+The royal metaphor is a playful interface for intellectual exploration.
+
+---
+
+# PART 7 — THE EIGHT THINKERS MUST USE THE ENTIRE KNOWLEDGE PLATFORM
+
+The council should not operate as a disconnected chatbot.
+
+Connect it to the existing knowledge database.
+
+When discussing a subject, thinkers should be able to retrieve:
+
+- Related philosophers.
+- Historical figures.
+- Books.
+- Theories.
+- Original sources.
+- Research papers.
+- Concepts.
+- Experiments.
+- Historical events.
+- Related schools of thought.
+- Existing learning journeys.
+- Relevant illustrations.
+
+For example, a discussion about consciousness could connect to:
+
+- Upanishads.
+- Buddhist philosophy.
+- Plato.
+- Descartes.
+- William James.
+- Philosophy of mind.
+- Cognitive science.
+- Neuroscience.
+- Contemporary research.
+
+Every recommendation should open the actual corresponding page.
+
+Every factual claim should be supported by appropriate sources wherever possible.
+
+Do not invent quotations, historical facts, or academic references.
+
+---
+
+# PART 8 — BUILD A HISTORICALLY GROUNDED ASSET LIBRARY
+
+Research and collect real architectural and artistic references.
+
+Use legitimate sources:
+
+- Wikimedia Commons.
+- UNESCO.
+- Archaeological Survey of India.
+- British Library collections.
+- The Metropolitan Museum of Art.
+- Victoria and Albert Museum.
+- Europeana.
+- Library of Congress.
+- Museum and university collections.
+
+For the Vijayanagara environment, prioritize:
+
+- Hampi royal architecture.
+- Mahanavami Dibba.
+- Lotus Mahal.
+- Pillared mandapas.
+- Stone carvings.
+- Historical sculptures.
+- Palace-related architectural remains.
+- Bronze sculptures and museum objects.
+
+For the Greek environment:
+
+- Classical Greek architecture.
+- Agora and Academy-related visual references.
+- Marble sculptures.
+- Historical manuscripts and artifacts.
+
+For Rome:
+
+- Roman basilicas.
+- Imperial architecture.
+- Senate-related historical visual references.
+- Roman sculptures and interiors.
+
+For Renaissance Italy:
+
+- Palazzo interiors.
+- Frescoes.
+- Study rooms.
+- Libraries.
+- Historical portraits.
+
+### Asset requirements
+
+For every image or asset, record:
+
+- Title.
+- Creator.
+- Source.
+- License.
+- Attribution.
+- Historical period.
+- Location.
+- Description.
+
+Use actual photographs and archival images for historical reference.
+
+Use original 3D models or properly licensed assets for the immersive palace.
+
+Do not scrape Google Images.
+
+Do not use copyrighted assets without permission.
+
+Do not label AI-generated palace artwork as authentic historical architecture.
+
+### Asset priority
+
+Create a curated asset library rather than loading random images dynamically.
+
+Use consistent visual references to guide the design of the environment.
+
+---
+
+# PART 9 — VISUAL AND AUDIO EXPERIENCE
+
+The visual experience must be exceptional.
+
+Use distinct visual personalities for all eight seats.
+
+Examples:
+
+- Architect: structured geometry, stone, bronze, organized manuscripts.
+- Poet: artistic ornamentation, warm light, poetry scrolls.
+- Questioner: restrained classical design, thoughtful atmosphere.
+- Storyteller: paintings, historical scenes, narrative objects.
+- Investigator: scientific instruments, research tables, diagrams.
+- Systems Thinker: maps, connected models, geometric structures.
+- Challenger: dramatic contrast, strong architectural forms.
+- Synthesizer: balanced composition, refined royal study.
+
+Use distinct but harmonious colors and materials.
+
+### Animations
+
+- Subtle breathing and idle animations.
+- Natural gestures while speaking.
+- Eye and head movement where supported.
+- Highlight the currently speaking thinker.
+- Animate the transition when a thinker is summoned.
+- Show visual activity during a debate.
+- Smooth transitions between the palace and detailed reading experiences.
+
+### Audio
+
+Where feasible, add:
+
+- Subtle palace ambience.
+- Natural environmental sound.
+- Optional voice interaction.
+- Optional spoken explanations.
+- Different voice personalities for the eight thinkers.
+
+Audio must be optional and accessible.
+
+Do not autoplay intrusive music.
+
+---
+
+# PART 10 — CONTENT VALIDATION AND WEBSITE QUALITY TESTING
+
+This is a separate but extremely important requirement.
+
+I want to verify whether the existing website's pages and their content are actually valid, reliable, consistent, and functional.
+
+Do not merely create a visually attractive website while leaving inaccurate content behind.
+
+Build a dedicated internal testing and validation system.
+
+Name it:
+
+**THE KNOWLEDGE INTEGRITY & VALIDATION LAB**
+
+It should inspect the existing website and continuously validate content as new pages are added.
+
+## 10.1 Page integrity testing
+
+For every page, verify:
+
+- Page loads successfully.
+- Correct title.
+- Correct topic classification.
+- Content is present.
+- No broken images.
+- No broken internal links.
+- No broken external links.
+- No missing references.
+- No duplicate content.
+- No placeholder text.
+- No incomplete sections.
+- No malformed formatting.
+- No dead buttons.
+- No broken navigation.
+
+## 10.2 Factual and source validation
+
+For every substantial factual claim, record:
+
+- The claim.
+- Supporting source.
+- Source type.
+- Source URL.
+- Publication date, where known.
+- Relevant passage or evidence.
+- Whether the source actually supports the claim.
+- Verification status.
+
+Check whether:
+
+- The source exists.
+- The author is correctly attributed.
+- The date is correct.
+- The quotation exists in the cited source.
+- The quotation is attributed correctly.
+- The interpretation is represented fairly.
+- The claim is stronger than the evidence supports.
+- Multiple reliable sources disagree.
+
+## 10.3 Content classification
+
+Every topic should be classified appropriately:
+
+- Established scientific knowledge.
+- Scientific theory.
+- Historical fact.
+- Historical interpretation.
+- Philosophical argument.
+- Religious belief.
+- Scholarly interpretation.
+- Hypothesis.
+- Speculation.
+- Disputed attribution.
+
+Do not treat all types of knowledge as if they have the same standards of proof.
+
+## 10.4 Automated validation
+
+Build automated checks for:
+
+- Missing metadata.
+- Broken URLs.
+- Duplicate records.
+- Missing citations.
+- Missing author attribution.
+- Invalid dates.
+- Broken internal relationships.
+- Empty sections.
+- Image attribution omissions.
+- Inconsistent entity names.
+- Missing translations.
+- Incorrectly formatted bibliographies.
+
+Where possible, compare important claims against multiple independent sources.
+
+AI-assisted verification should identify potential problems, not automatically certify truth.
+
+## 10.5 Human review
+
+Create editorial review statuses:
+
+- Not reviewed.
+- Needs verification.
+- Under review.
+- Verified.
+- Partially verified.
+- Disputed.
+- Rejected.
+
+Allow authorized administrators or editors to review and approve corrections.
+
+Keep an audit trail of changes.
+
+Never silently change historical or philosophical content based solely on an AI-generated guess.
+
+## 10.6 Validation dashboard
+
+Create an attractive administrative dashboard showing:
+
+- Total pages inspected.
+- Pages with missing sources.
+- Broken external links.
+- Duplicate content.
+- Claims requiring review.
+- Unverified quotations.
+- Missing image attribution.
+- Incomplete profiles.
+- Content awaiting editorial approval.
+- Validation history.
+
+Provide an option to inspect each issue and open the affected page.
+
+The dashboard must distinguish automated technical checks from actual factual verification.
+
+A successful URL check is not proof that a statement is true.
+
+---
+
+# PART 11 — ARCHITECTURE AND IMPLEMENTATION
+
+Inspect the existing project before implementation.
+
+Reuse the current framework, database, authentication, routing, APIs, and design components where appropriate.
+
+Create reusable components for:
+
+- RoyalCourtEnvironment.
+- RoyalThrone.
+- ThinkerSeat.
+- ThinkerProfile.
+- ThinkerConversation.
+- CouncilSession.
+- DebateEngine.
+- ThoughtExperiment.
+- LearningGame.
+- PalaceTheme.
+- KnowledgeIntegrityDashboard.
+- SourceVerification.
+- ContentValidationReport.
+
+Create structured data models for:
+
+- ThinkerArchetype.
+- ThinkerSession.
+- ConversationMessage.
+- Debate.
+- DebateArgument.
+- GameSession.
+- UserDecision.
+- LearningProgress.
+- KnowledgeSource.
+- ValidationIssue.
+- EditorialReview.
+- PalaceEnvironment.
+
+Use the existing database if possible.
+
+Keep API keys and credentials on the server.
+
+Use real model integrations if available.
+
+If AI integration is not configured, implement the correct integration interface and provide a clear configuration requirement.
+
+Do not simulate working AI using hardcoded answers while claiming the feature is complete.
+
+Implement appropriate loading, error, and fallback states.
+
+---
+
+# PART 12 — IMPLEMENTATION ORDER
+
+Build this feature in stages while preserving the existing website.
+
+### Phase 1 — Royal Court environment
+
+- Transform the existing Philosophy Room.
+- Build the palace architecture.
+- Implement the central throne.
+- Create eight thinker seats.
+- Implement camera navigation and animations.
+- Add responsive fallbacks.
+
+### Phase 2 — Eight thinker personalities
+
+- Implement eight unique thinker archetypes.
+- Create their profile templates.
+- Build distinct explanation methods.
+- Connect them to the existing knowledge content.
+- Implement individual conversations.
+
+### Phase 3 — Royal Council
+
+- Full council conversations.
+- Multi-thinker discussions.
+- Follow-up questions.
+- Debate interactions.
+- Conversation history.
+
+### Phase 4 — Games
+
+- Great Debate.
+- Defend Your Belief.
+- Eight Ways to Explain.
+- Who Would Argue This?
+- Thought Experiment Arena.
+- Find the Flaw.
+- Build Your Own Philosophy.
+- Final Judgment.
+
+### Phase 5 — Historical environments
+
+- Vijayanagara.
+- Greek.
+- Roman.
+- Persian.
+- Renaissance.
+
+Make the architecture extensible so more environments can be added.
+
+### Phase 6 — Knowledge Integrity Lab
+
+- Page testing.
+- Link testing.
+- Citation validation.
+- Content classification.
+- Duplicate detection.
+- Editorial review.
+- Validation dashboard.
+
+### Phase 7 — Final polish
+
+- Performance.
+- Accessibility.
+- Mobile responsiveness.
+- Animation quality.
+- Visual consistency.
+- Testing and bug fixing.
+
+---
+
+# PART 13 — FINAL ACCEPTANCE CRITERIA
+
+The implementation is not complete until the following work.
+
+1. The user can enter the Royal Court.
+2. The palace looks visually convincing and immersive.
+3. The central throne is interactive.
+4. Eight unique thinker seats are visible.
+5. Every thinker has a distinct personality.
+6. Every thinker uses a genuinely different reasoning method.
+7. The user can ask the same question to all eight.
+8. The user can conduct a debate between selected thinkers.
+9. The user can play the intellectual games.
+10. The user can save conversations.
+11. Thinkers connect to actual platform knowledge.
+12. Relevant sources can be inspected.
+13. The user can explore alternative palace environments.
+14. Existing website features continue to work.
+15. The content validation system can inspect real pages.
+16. The validation dashboard identifies actual issues.
+17. The system does not falsely label unverified information as verified.
+18. The experience works on desktop and mobile.
+
+Do not stop after building a beautiful static palace.
+
+Do not create eight cards and call them eight thinkers.
+
+Do not create a chatbot that simply changes its writing style eight times.
+
+Build the actual interaction system, unique reasoning methods, games, historical environment, and validation infrastructure.
+
+At completion, provide an implementation report explaining what genuinely works, what requires external configuration, and what remains incomplete.
+
+# FINAL CREATIVE DIRECTION
+
+Think like a combination of:
+
+- A historical architectural researcher.
+- A world-class 3D environment designer.
+- A philosopher.
+- An educational game designer.
+- A conversational AI architect.
+- A knowledge-system engineer.
+
+The final experience should feel like entering a legendary royal assembly where the greatest methods of human reasoning are gathered in one place.
+
+The user is not merely reading the thoughts of eight people.
+
+**The user is presiding over eight different ways of thinking.**
+
+Build this directly into the existing website. Preserve existing features, implement working functionality, and make the Royal Court one of the defining experiences of the platform.

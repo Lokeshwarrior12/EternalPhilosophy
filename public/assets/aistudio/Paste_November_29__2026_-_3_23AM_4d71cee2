@@ -1,0 +1,1440 @@
+# MASTER DEVELOPMENT PROMPT — THE TREE OF HUMAN WISDOM
+## Build an immersive, interactive philosophy universe inside the existing website
+
+### 1. Your mission
+
+I want you to create a completely new, premium-quality interactive page called:
+
+**THE TREE OF HUMAN WISDOM**
+
+*The Living Tree of Human Thought, Philosophy, and Knowledge.*
+
+This page will represent the intellectual evolution of humanity through the metaphor of an enormous, ancient, living tree.
+
+The tree is not simply an illustration. It is an interactive knowledge system containing the world's philosophical traditions, schools of thought, individual concepts, historical thinkers, original texts, intellectual connections, and practical applications.
+
+The experience should combine:
+
+- The visual beauty of an ancient mythical tree.
+- The intellectual depth of a global philosophy encyclopedia.
+- The exploration experience of an interactive 3D knowledge graph.
+- The clarity of a premium educational platform.
+- The discovery experience of an interactive museum.
+
+**The ultimate objective:** A visitor should be able to enter through the roots of ancient human thought, explore the major traditions of philosophy, discover individual schools and concepts, meet the thinkers behind them, and understand how philosophical ideas can influence human life.
+
+---
+
+# 2. CRITICAL DEVELOPMENT INSTRUCTIONS
+
+Before writing code, inspect the existing website and understand its architecture.
+
+1. Identify the existing framework, components, routing system, styling conventions, data structure, and design system.
+2. Understand the current navigation and determine the appropriate location for the new page.
+3. Preserve all existing pages, features, routes, authentication, functionality, and content.
+4. Do not rebuild the entire website.
+5. Do not remove or replace existing features.
+6. Do not introduce unnecessary dependencies or duplicate components.
+7. Reuse existing components and design tokens wherever appropriate.
+8. Build this as a self-contained, maintainable, expandable module integrated into the existing website.
+9. Make sure all interactions work. Do not create decorative buttons that do nothing.
+10. Do not use placeholder content as if it were historically verified information.
+
+If the website already contains a Philosophy section, integrate this page naturally into it.
+
+The implementation must be responsive, performant, accessible, and compatible with the existing project.
+
+---
+
+# 3. THE VISUAL EXPERIENCE — AN ANCIENT TREE OF KNOWLEDGE
+
+The first impression is extremely important.
+
+I do not want an ordinary website page with a heading, a few cards, and a list of philosophies.
+
+I want an extraordinary visual experience.
+
+### Main visual concept
+
+Imagine an enormous ancient tree standing at the center of a mysterious, timeless environment.
+
+The tree represents the accumulated wisdom of human civilization.
+
+Its roots extend deep into the earth. Its trunk represents the foundations of philosophical thought. Its branches extend in multiple directions, representing the world's intellectual traditions. Its leaves contain philosophical schools. Its flowers represent ideas and insights. Its fruits represent wisdom that can be applied to life.
+
+Visual inspiration:
+
+- Ancient sacred trees and historical tree-of-life symbolism.
+- Monumental botanical illustrations.
+- Ancient libraries and illuminated manuscripts.
+- Museum-quality historical artwork.
+- Cinematic fantasy environments with realistic materials.
+- Premium interactive 3D experiences.
+
+However, do not copy any particular existing artwork or religious symbol.
+
+### Visual quality
+
+Use:
+
+- Realistic tree bark and intricate root structures.
+- Detailed branches and natural leaf arrangements.
+- Subtle golden illumination.
+- Soft volumetric lighting.
+- Deep forest greens, aged bronze, warm gold, dark wood, and muted earth tones.
+- Atmospheric depth and carefully controlled shadows.
+- Elegant typography.
+- Subtle particle effects, floating pollen, and environmental movement.
+- Sophisticated hover animations.
+- Smooth transitions between exploration levels.
+
+Avoid:
+
+- Cartoon illustrations.
+- Flat infographic aesthetics.
+- Cheap-looking gradients.
+- Excessive glowing effects.
+- Overloaded labels.
+- Generic dashboard layouts.
+- Random decorative objects.
+- Excessive animations that interfere with reading.
+
+The design should feel expensive, intelligent, calm, timeless, and immersive.
+
+### Important implementation detail
+
+If the existing application supports Three.js, React Three Fiber, WebGL, or another 3D system, evaluate whether a genuine interactive 3D tree is appropriate.
+
+If a full 3D tree would significantly damage performance or complicate the experience, create a high-quality hybrid experience using layered visuals, SVG, CSS, and interactive knowledge-graph elements.
+
+Do not sacrifice usability for 3D effects.
+
+The tree must work on desktop, tablet, and mobile.
+
+---
+
+# 4. THE SIX LEVELS OF THE TREE
+
+The tree must have six distinct intellectual layers.
+
+These layers are the central information architecture of the entire experience.
+
+## LEVEL 1 — THE ROOTS
+### The Origins of Human Wisdom
+
+The roots represent the earliest human attempts to understand existence, nature, morality, society, consciousness, and the universe.
+
+They should visually extend deep into the ground, with different roots representing different ancient traditions and fundamental questions.
+
+Include the following areas:
+
+**Ancient wisdom traditions**
+
+- Ancient Egyptian wisdom.
+- Mesopotamian wisdom traditions.
+- Vedic thought.
+- Upanishadic thought.
+- Early Chinese thought.
+- Early Greek philosophy.
+- Ancient Persian and Zoroastrian thought.
+- Ancient African intellectual and oral traditions.
+- Indigenous American philosophical traditions.
+- Indigenous Australian knowledge traditions.
+
+Do not assign falsely precise dates to oral traditions or traditions whose origins are uncertain.
+
+For each tradition, show:
+
+- Historical period or approximate dating.
+- Geographic and cultural context.
+- Earliest known surviving texts or evidence, where applicable.
+- Major questions explored.
+- Important historical figures.
+- Primary sources and scholarly references.
+- Dating confidence and historical uncertainty.
+
+**Fundamental questions**
+
+The roots should also contain the foundational questions that have occupied human thought:
+
+1. Why does anything exist?
+2. What is reality?
+3. What is consciousness?
+4. What is the self?
+5. What is truth?
+6. What is knowledge?
+7. What is good and evil?
+8. What happens after death?
+9. What makes a society just?
+10. Is life governed by fate or free will?
+11. What is the purpose of human existence?
+12. What is the relationship between humanity and nature?
+
+### Root interactions
+
+When visitors select a root:
+
+- Highlight its corresponding tree structure.
+- Open a detailed information panel.
+- Display the tradition's history.
+- Show its major questions and ideas.
+- Show relevant texts and thinkers.
+- Display connections to later philosophical traditions.
+
+The visitor should understand that these roots represent different intellectual origins, not one universal historical starting point.
+
+---
+
+## LEVEL 2 — THE TRUNK
+### The Foundations of Philosophy
+
+The trunk represents the major disciplines that support philosophical investigation.
+
+Create prominent sections for:
+
+| Discipline | What it explores |
+|---|---|
+| Metaphysics | Reality, existence, being, causation and time |
+| Epistemology | Knowledge, truth, belief and justification |
+| Ethics | Morality, virtue, duty and right action |
+| Logic | Reasoning, arguments, deduction and inference |
+| Aesthetics | Beauty, art, taste and creativity |
+| Political Philosophy | Justice, liberty, authority and governance |
+| Philosophy of Mind | Consciousness, identity and thought |
+| Philosophy of Science | Scientific knowledge and explanation |
+| Philosophy of Language | Meaning, communication and interpretation |
+| Philosophy of Religion | Divinity, faith and religious knowledge |
+
+Each discipline should be visually represented as a substantial part of the trunk.
+
+When a visitor selects one, show:
+
+- A simple explanation.
+- The central questions.
+- Important philosophical problems.
+- Major historical contributors.
+- Important theories.
+- Related schools of thought.
+- Relevant books and original texts.
+- Connections to other disciplines.
+
+For example, selecting metaphysics should reveal topics such as:
+
+- Being and existence.
+- Substance.
+- Causality.
+- Time.
+- Space.
+- Identity.
+- Possibility and necessity.
+- Mind and matter.
+- Reality and appearance.
+
+Make these sections expandable.
+
+---
+
+## LEVEL 3 — THE BRANCHES
+### The World's Philosophical Traditions
+
+This is one of the most important parts of the page.
+
+The major branches should represent the great intellectual traditions of humanity.
+
+Give every tradition its own branch, visual identity, historical context, and collection of schools.
+
+Do not make European philosophy the default center of the tree.
+
+Ensure global representation.
+
+Create the following major branches.
+
+### A. Indian Philosophy
+
+Include:
+
+- Vedic philosophy.
+- Upanishadic philosophy.
+- Samkhya.
+- Yoga philosophy.
+- Nyaya.
+- Vaisheshika.
+- Mimamsa.
+- Vedanta.
+- Advaita Vedanta.
+- Vishishtadvaita.
+- Dvaita Vedanta.
+- Jain philosophy.
+- Buddhist philosophical traditions originating in India.
+- Charvaka / Lokayata.
+- Kashmir Shaivism.
+
+### B. Buddhist Philosophy
+
+Include:
+
+- Early Buddhist philosophy.
+- Theravada philosophical traditions.
+- Madhyamaka.
+- Yogacara.
+- Abhidharma traditions.
+- Vajrayana philosophy.
+- Zen traditions.
+- Pure Land traditions.
+- Tibetan Buddhist philosophical traditions.
+
+### C. Chinese Philosophy
+
+Include:
+
+- Confucianism.
+- Daoism / Taoism.
+- Mohism.
+- Legalism.
+- School of Names.
+- Yin-Yang traditions.
+- Neo-Confucianism.
+- Later Chinese philosophical developments.
+
+### D. Greek and Roman Philosophy
+
+Include:
+
+- Pre-Socratic philosophy.
+- Platonism.
+- Aristotelianism.
+- Cynicism.
+- Epicureanism.
+- Stoicism.
+- Skepticism.
+- Neoplatonism.
+- Roman Stoicism.
+- Other important ancient schools.
+
+### E. Persianate, Islamic and Middle Eastern Philosophy
+
+Include:
+
+- Zoroastrian philosophical thought.
+- Islamic Kalam.
+- Islamic Peripatetic philosophy.
+- Avicennian philosophy.
+- Illuminationism / Ishraq.
+- Sufi philosophical traditions.
+- Averroism.
+- Jewish philosophy.
+- Medieval Persian and Arabic intellectual traditions.
+
+Distinguish Persianate, Arabic-language, Islamic, Jewish, and other intellectual contexts accurately. Do not treat them as interchangeable categories.
+
+### F. African Philosophy
+
+Include:
+
+- Ancient Egyptian ethical and wisdom traditions.
+- Ethiopian philosophy.
+- Zera Yacob's rational philosophy.
+- Ubuntu philosophical traditions.
+- Akan philosophy.
+- Yoruba philosophy.
+- African communitarian philosophy.
+- Contemporary African philosophy.
+- Other documented African intellectual traditions.
+
+Do not present Africa as having a single unified philosophical system.
+
+### G. Japanese and East Asian Philosophy
+
+Include:
+
+- Japanese Zen traditions.
+- Japanese Buddhist philosophy.
+- Kyoto School.
+- Shinto philosophical thought.
+- Bushido ethical traditions.
+- Japanese Confucian developments.
+- Other East Asian philosophical movements.
+
+### H. European and Modern Philosophy
+
+Include:
+
+- Scholasticism.
+- Rationalism.
+- Empiricism.
+- Liberalism.
+- Idealism.
+- Utilitarianism.
+- Marxism.
+- Pragmatism.
+- Existentialism.
+- Phenomenology.
+- Analytic philosophy.
+- Critical theory.
+- Postmodern philosophy.
+- Absurdism.
+- Humanism.
+- Libertarianism.
+- Feminist philosophy.
+- Contemporary philosophy.
+
+### I. Latin American and Indigenous Philosophies
+
+Include:
+
+- Andean philosophy.
+- Buen Vivir.
+- Latin American liberation philosophy.
+- Indigenous North American philosophical traditions.
+- Indigenous Mesoamerican philosophical traditions.
+- Indigenous South American philosophical traditions.
+- Indigenous Australian philosophical traditions.
+- Deep ecology.
+- Environmental philosophy.
+
+Represent individual peoples, nations, languages, and traditions wherever possible instead of collapsing diverse traditions into one category.
+
+### Branch interaction
+
+When a visitor selects a major branch:
+
+1. The branch becomes visually highlighted.
+2. Its schools of thought become visible.
+3. Historical periods appear along the branch.
+4. Major thinkers are displayed.
+5. Important texts become accessible.
+6. Related traditions are connected through subtle lines.
+7. The visitor can expand any school into its own detailed learning experience.
+
+Each branch should feel like a distinct intellectual world while remaining part of the same tree.
+
+---
+
+## LEVEL 4 — THE LEAVES
+### Individual Philosophies and Schools of Thought
+
+Every philosophical school should be represented as an individual leaf or a small cluster of leaves.
+
+Examples:
+
+**Indian philosophy**
+- Advaita Vedanta.
+- Vishishtadvaita.
+- Dvaita.
+- Samkhya.
+- Yoga.
+- Nyaya.
+- Jain philosophy.
+
+**Buddhist philosophy**
+- Madhyamaka.
+- Yogacara.
+- Theravada.
+- Zen.
+- Vajrayana.
+
+**Chinese philosophy**
+- Confucianism.
+- Daoism.
+- Mohism.
+- Legalism.
+
+**Greek and Roman philosophy**
+- Platonism.
+- Aristotelianism.
+- Stoicism.
+- Epicureanism.
+- Cynicism.
+- Skepticism.
+
+**Modern philosophy**
+- Existentialism.
+- Pragmatism.
+- Rationalism.
+- Empiricism.
+- Utilitarianism.
+- Phenomenology.
+- Marxism.
+- Humanism.
+
+This is an initial collection, not a limit. Expand the catalogue substantially with reliable research.
+
+### Every philosophy must have its own profile
+
+When a leaf is selected, open a rich, beautifully designed detail panel or dedicated detail view.
+
+Include:
+
+**1. Identity**
+- Name.
+- Alternative names.
+- Tradition.
+- Region and historical context.
+- Approximate emergence.
+- Language and important original texts, where known.
+
+**2. Central philosophy**
+- What does this school believe?
+- What questions does it investigate?
+- What problem is it trying to solve?
+- What is its central argument?
+- What makes it distinct?
+
+**3. Key principles**
+- Major doctrines.
+- Important concepts.
+- Core arguments.
+- Philosophical assumptions.
+
+**4. Historical development**
+- Founding or formative figures.
+- Important thinkers.
+- Historical periods.
+- Major developments.
+- Important debates.
+- Later interpretations.
+
+**5. Intellectual relationships**
+- Developed from.
+- Influenced by.
+- Influenced.
+- Disagrees with.
+- Shares concepts with.
+- Historically contemporary with.
+- Independently developed.
+- Later reinterpretation of.
+
+**6. Learning resources**
+- Primary texts.
+- Important books.
+- Scholarly books.
+- Articles.
+- Lectures and educational videos where verified.
+
+**7. Practical relevance**
+- How can this philosophy inform everyday life?
+- What can someone learn from it?
+- What are its limitations?
+- What are common misunderstandings?
+
+Never reduce complex traditions to motivational slogans.
+
+---
+
+## LEVEL 5 — THE FLOWERS
+### Philosophical Ideas and Concepts
+
+The flowers represent individual concepts that emerge within philosophical traditions.
+
+Examples:
+
+**Metaphysical concepts**
+- Non-duality.
+- Being.
+- Existence.
+- Reality.
+- Substance.
+- Causality.
+- Impermanence.
+- Emptiness.
+- The absolute.
+
+**Ethical concepts**
+- Virtue.
+- Justice.
+- Compassion.
+- Duty.
+- Responsibility.
+- Moral character.
+- Nonviolence.
+- Human dignity.
+
+**Knowledge concepts**
+- Truth.
+- Reason.
+- Evidence.
+- Perception.
+- Belief.
+- Knowledge.
+- Doubt.
+- Rationality.
+
+**Existential concepts**
+- Freedom.
+- Meaning.
+- Mortality.
+- Identity.
+- Consciousness.
+- Purpose.
+- Suffering.
+- Happiness.
+
+**Political and social concepts**
+- Equality.
+- Liberty.
+- Authority.
+- Democracy.
+- Social justice.
+- Community.
+- Governance.
+
+### Concept interaction
+
+When visitors select a flower:
+
+- Display its definition.
+- Explain its historical development.
+- Show which traditions use the concept.
+- Explain how its meaning differs across traditions.
+- Link relevant thinkers.
+- Link relevant books and texts.
+- Display related concepts.
+- Show opposing or contrasting concepts.
+
+For example, the concept of non-duality should connect to Advaita Vedanta, but it must not imply that all philosophical traditions discussing unity teach the same doctrine.
+
+Similarly, emptiness in Madhyamaka must be explained in its own philosophical context.
+
+The same concept can appear across multiple branches, but its meaning must be contextualized.
+
+---
+
+## LEVEL 6 — THE FRUITS
+### Wisdom That Can Be Applied to Life
+
+The fruits represent potential practical insights that visitors can take away from philosophical exploration.
+
+Create fruit categories such as:
+
+| Fruit category | Potential lessons |
+|---|---|
+| Self-mastery | Discipline, patience, emotional regulation |
+| Inner peace | Awareness, acceptance, meditation |
+| Understanding reality | Existence, identity, consciousness |
+| Ethical living | Virtue, compassion, responsibility |
+| Better reasoning | Logic, critical thinking, evidence |
+| Meaningful life | Purpose, freedom, responsibility |
+| Relationships | Empathy, respect, social harmony |
+| Leadership | Justice, governance, accountability |
+| Happiness | Contentment, desire, well-being |
+| Scientific thinking | Observation, reasoning, explanation |
+| Environmental wisdom | Reciprocity and ecological responsibility |
+
+Each fruit should connect back to the philosophical schools and concepts that may contribute to it.
+
+For example:
+
+**Self-mastery**
+- Stoicism.
+- Yoga philosophy.
+- Buddhist practices.
+- Confucian self-cultivation.
+
+**Understanding reality**
+- Advaita Vedanta.
+- Platonism.
+- Madhyamaka.
+- Metaphysics.
+
+**Better reasoning**
+- Nyaya.
+- Aristotelian logic.
+- Empiricism.
+- Contemporary critical thinking.
+
+Explain both similarities and differences.
+
+Do not suggest that following a philosophy guarantees happiness, peace, success, or any other outcome.
+
+Use language such as "may help develop," "offers a framework for," and "can encourage."
+
+---
+
+# 5. THE THREE-DIMENSIONAL PHILOSOPHY PROFILE
+
+This is a particularly important feature.
+
+I want visitors to understand three independent dimensions of every philosophical school:
+
+1. Historical age.
+2. Intellectual depth.
+3. Practical applicability.
+
+Never combine them into one overall score.
+
+### A. Historical age
+
+Show:
+
+- Approximate emergence date.
+- Historical period.
+- Age in years where a reliable date is available.
+- Important formative figures.
+- Earliest known texts or evidence.
+- Dating uncertainty.
+
+Use a timeline and clear historical labels.
+
+For example:
+
+**Stoicism**
+- Emerged around the early 3rd century BCE.
+- Associated with Zeno of Citium.
+- More than two millennia of intellectual history.
+
+Do not assign precise founding dates when historians disagree.
+
+For traditions with oral origins, show "Ancient roots — exact origins unknown" where appropriate.
+
+### B. Intellectual depth
+
+Provide an editorial assessment from 1 to 5.
+
+Consider:
+
+- Conceptual complexity.
+- Philosophical argumentation.
+- Breadth of questions investigated.
+- Technical terminology and theoretical structure.
+- Historical scholarly development.
+- Internal debates and competing interpretations.
+
+Explain that this is an editorial learning aid, not an objective scientific measurement.
+
+### C. Practical applicability
+
+Provide a separate editorial assessment from 1 to 5.
+
+Consider:
+
+- Whether the school provides practical methods.
+- Relevance to everyday decisions.
+- Ethical and social applications.
+- Relevance to personal development.
+- Application to relationships, leadership, or institutions.
+
+A highly theoretical philosophy can have low immediate practical applicability without being intellectually inferior.
+
+### Example profile
+
+**STOICISM**
+
+Historical age: Ancient — approximately 3rd century BCE.
+
+Intellectual depth: Editorial assessment — 5/5.
+
+Practical applicability: Editorial assessment — 5/5.
+
+Central question:
+
+*How can a person live well when much of life lies beyond their control?*
+
+Key concepts:
+
+- Virtue.
+- Wisdom.
+- Courage.
+- Justice.
+- Temperance.
+- Judgment.
+- Acceptance.
+
+These example scores should be treated as illustrative, not as established academic ratings. Apply consistent editorial criteria to all entries.
+
+### Visual representation
+
+Create three distinct visual indicators:
+
+- Historical age: Timeline or age indicator.
+- Intellectual depth: Layered depth meter.
+- Practical applicability: Application meter.
+
+Never use a single leaderboard that ranks philosophies by a combined score.
+
+Allow visitors to filter philosophies by:
+
+- Historical period.
+- Intellectual depth.
+- Practical applicability.
+- Region.
+- Philosophical discipline.
+- Tradition.
+
+---
+
+# 6. THE INTERACTIVE TREE EXPERIENCE
+
+This must be the heart of the page.
+
+Visitors should be able to explore the tree naturally.
+
+### Main navigation
+
+Provide:
+
+- Zoom in.
+- Zoom out.
+- Pan around.
+- Reset view.
+- Full-screen mode.
+- Search.
+- Expand all relevant levels.
+- Collapse selected levels.
+- Return to the entire tree.
+
+The user must always understand where they are in the tree.
+
+Display a breadcrumb such as:
+
+Human Wisdom → Indian Philosophy → Vedanta → Advaita Vedanta → Non-duality.
+
+### Exploration flow
+
+Example:
+
+1. Visitor opens the page.
+2. The entire tree appears.
+3. They select the Indian philosophy branch.
+4. The branch expands.
+5. They select Vedanta.
+6. The relevant schools appear.
+7. They select Advaita Vedanta.
+8. The philosophy profile opens.
+9. They select Atman.
+10. The concept profile opens.
+11. They follow the connection to a relevant text.
+12. They explore its possible practical implications.
+
+The same experience should work across all branches.
+
+### Detail panel design
+
+When an item is selected, use a sophisticated information panel.
+
+It should not cover the entire tree unnecessarily.
+
+Include:
+
+- Name.
+- Short description.
+- Historical period.
+- Three evaluation dimensions where applicable.
+- Key concepts.
+- Major thinkers.
+- Relevant texts.
+- Related schools.
+- Explore deeper button.
+
+Allow visitors to close the panel and return to the tree without losing their position.
+
+---
+
+# 7. KNOWLEDGE CONNECTIONS — THE TREE MUST ALSO BE A KNOWLEDGE GRAPH
+
+Do not make this a rigid family tree.
+
+Philosophical traditions are complex. Some influenced each other, some developed independently, and some share similar questions without having a documented historical connection.
+
+Build a knowledge graph underneath the visual tree.
+
+Every item should support multiple relationships.
+
+Use relationship types such as:
+
+- Originated in.
+- Developed from.
+- Influenced by.
+- Influenced.
+- Disagrees with.
+- Shares a concept with.
+- Historically contemporary with.
+- Independently developed.
+- Later reinterpretation of.
+- Associated with a thinker.
+- Discussed in a text.
+- Related to a philosophical discipline.
+
+### Example comparisons
+
+**Advaita Vedanta and Madhyamaka**
+
+Show that both investigate the nature of reality, while carefully explaining their distinct philosophical positions.
+
+**Stoicism and Buddhism**
+
+Compare their approaches to desire, suffering, mental discipline, and human flourishing without treating them as identical.
+
+**Confucianism and Aristotelianism**
+
+Compare virtue, character formation, ethics, and social life while identifying their different foundations.
+
+**Existentialism and Stoicism**
+
+Compare how they approach freedom, responsibility, hardship, and the meaning of life.
+
+### Connection visualization
+
+When a visitor selects a concept or school:
+
+- Highlight its direct connections.
+- Dim unrelated areas.
+- Show the relationship type.
+- Explain why the connection exists.
+- Distinguish documented historical influence from modern comparison.
+
+This should create the feeling that the entire tree is intellectually interconnected.
+
+---
+
+# 8. SPECIAL FEATURES
+
+Create the following additional experiences.
+
+### A. Philosophy Comparison
+
+Allow users to select two philosophies and compare them.
+
+Display:
+
+- Historical origins.
+- Central questions.
+- Main principles.
+- Concepts.
+- Important thinkers.
+- Similarities.
+- Differences.
+- Agreements.
+- Disagreements.
+- Practical applications.
+- Original texts.
+
+Example comparisons:
+
+- Stoicism vs Buddhism.
+- Advaita Vedanta vs Dvaita Vedanta.
+- Advaita Vedanta vs Madhyamaka.
+- Confucianism vs Daoism.
+- Platonism vs Aristotelianism.
+- Existentialism vs Absurdism.
+- Rationalism vs Empiricism.
+
+Do not create simplistic winner-versus-loser comparisons.
+
+### B. Trace the Origins
+
+Allow visitors to select a school and trace its historical development.
+
+Show a timeline containing:
+
+- Earliest known evidence.
+- Important thinkers.
+- Key texts.
+- Major developments.
+- Important disagreements.
+- Later interpretations.
+
+### C. Meet the Thinkers
+
+Connect every school to its historical thinkers.
+
+Each thinker should open an existing thinker profile if available.
+
+If there is an existing Philosophy Room or Royal Court experience, connect the thinkers to that feature.
+
+Visitors should be able to move from the tree to the thinker and back without losing their exploration.
+
+### D. Original Text Library
+
+Connect philosophies to:
+
+- Original texts.
+- Historical manuscripts.
+- Important books.
+- Reliable translations.
+- Academic editions.
+- Scholarly commentary.
+
+Display source language, translator, publication details, and provenance wherever available.
+
+### E. Time Travel
+
+Create a historical timeline that lets visitors move through different periods.
+
+Example periods:
+
+- Ancient civilizations.
+- Early classical traditions.
+- Classical antiquity.
+- Late antiquity.
+- Medieval philosophy.
+- Renaissance.
+- Early modern philosophy.
+- Enlightenment.
+- 19th-century philosophy.
+- 20th-century philosophy.
+- Contemporary philosophy.
+
+Show which schools emerged, developed, overlapped, or declined during each period.
+
+Do not imply that a tradition disappeared merely because another historical period began.
+
+### F. Discover a Philosophy
+
+Create a discovery feature where visitors can explore by questions rather than by tradition.
+
+Examples:
+
+- I want to understand consciousness.
+- I want to explore the meaning of life.
+- I want to understand reality.
+- I want to develop better reasoning.
+- I want to explore ethical living.
+- I want to understand happiness.
+- I want to investigate free will.
+- I want to understand the self.
+
+Recommend relevant philosophies and explain why they are relevant.
+
+### G. Follow a Learning Path
+
+Create guided learning paths such as:
+
+- Introduction to Philosophy.
+- Ancient Wisdom of the World.
+- Understanding Consciousness.
+- The Nature of Reality.
+- Ethics and Human Flourishing.
+- Philosophy of Freedom.
+- Eastern and Western Philosophical Traditions.
+- Logic and Critical Thinking.
+- Philosophy of Society and Justice.
+
+Each learning path should contain a logical sequence of topics, thinkers, texts, and activities.
+
+---
+
+# 9. SEARCH AND DISCOVERY
+
+Create a powerful search system for the entire tree.
+
+Visitors should be able to search:
+
+- Philosophy names.
+- Schools.
+- Thinkers.
+- Concepts.
+- Historical periods.
+- Books.
+- Philosophical questions.
+- Disciplines.
+- Regions.
+
+Search results should indicate the location of each result in the tree.
+
+Example:
+
+Searching "consciousness" should return relevant concepts, philosophical disciplines, schools, thinkers, and texts.
+
+Allow users to filter results by tradition, time period, region, and category.
+
+Include useful empty states and suggestions when there are no exact matches.
+
+---
+
+# 10. CONTENT ACCURACY AND RESEARCH STANDARDS
+
+This page must have intellectual credibility.
+
+Do not generate an impressive-looking encyclopedia full of invented facts.
+
+Historical and philosophical accuracy is essential.
+
+### Source requirements
+
+For every important philosophy, provide references from credible sources such as:
+
+- University publications.
+- Peer-reviewed research.
+- Academic books.
+- Established philosophical encyclopedias.
+- Primary texts.
+- Museum and historical institutions.
+- Reputable scholarly archives.
+
+Prioritize sources such as the Stanford Encyclopedia of Philosophy, Internet Encyclopedia of Philosophy, university presses, academic journals, and reliable primary-text collections where relevant.
+
+### Evidence labels
+
+Clearly distinguish:
+
+- Established historical fact.
+- Scholarly interpretation.
+- Disputed historical claim.
+- Philosophical argument.
+- Hypothesis.
+- Speculation.
+
+### Historical caution
+
+- Do not invent the founder of a tradition when its origins are collective or uncertain.
+- Do not claim that every ancient tradition has a known founding date.
+- Do not confuse a text's earliest surviving manuscript with the date of the ideas it contains.
+- Do not present modern interpretations as original historical doctrine.
+- Do not invent quotations.
+- Do not attribute a statement to a thinker without a traceable source.
+- Do not imply historical influence based only on conceptual similarity.
+- Do not treat distinct religions, cultures, or philosophical traditions as interchangeable.
+
+### Editorial transparency
+
+For each entry, provide:
+
+- Source references.
+- Historical date confidence.
+- Explanation of editorial depth assessment.
+- Explanation of practical applicability assessment.
+- Notes on contested interpretations where relevant.
+
+Where information is incomplete, say so.
+
+It is better to have a smaller, well-sourced entry than a large fabricated one.
+
+---
+
+# 11. DATA ARCHITECTURE
+
+The tree must be data-driven and expandable.
+
+Do not hardcode every philosophy directly into the visual components.
+
+Create a structured content model.
+
+Suggested entities:
+
+- Tradition.
+- Philosophy.
+- Discipline.
+- Concept.
+- Thinker.
+- Text.
+- HistoricalPeriod.
+- Relationship.
+- Source.
+- LearningPath.
+- PracticalApplication.
+
+Suggested philosophy data structure:
+
+```ts
+type Philosophy = {
+  id: string;
+  name: string;
+  alternateNames?: string[];
+  traditionIds: string[];
+  disciplineIds: string[];
+  description: string;
+  centralQuestion?: string;
+  emergence?: {
+    startYear?: number;
+    endYear?: number;
+    periodLabel: string;
+    confidence: "high" | "medium" | "low" | "uncertain";
+    notes?: string;
+  };
+  historicalContext?: string;
+  keyPrinciples: string[];
+  conceptIds: string[];
+  thinkerIds: string[];
+  textIds: string[];
+  relationships: {
+    targetId: string;
+    type: string;
+    explanation?: string;
+    evidenceSourceIds?: string[];
+  }[];
+  assessments?: {
+    intellectualDepth?: {
+      score: number;
+      explanation: string;
+    };
+    practicalApplicability?: {
+      score: number;
+      explanation: string;
+    };
+  };
+  applications?: string[];
+  limitations?: string[];
+  sourceIds: string[];
+  reviewStatus: "draft" | "reviewed" | "verified";
+};
+```
+
+Create equivalent structured models for other entities.
+
+The data model should support:
+
+- Multiple parent categories.
+- Multiple traditions.
+- Multiple concepts.
+- Many-to-many relationships.
+- Historical timelines.
+- Source references.
+- Editorial review.
+- Future expansion.
+
+A philosophy must be able to connect to multiple disciplines and traditions where appropriate.
+
+The tree should not require redesigning the interface whenever new content is added.
+
+### Initial content requirements
+
+Seed the application with a meaningful, broad initial catalogue across all the traditions listed in this prompt.
+
+Do not create only 10–15 examples and call the project complete.
+
+Prioritize breadth and accuracy, then expand the depth of individual entries.
+
+Clearly mark entries that need further research or editorial review.
+
+Do not display invented references or fake verification badges.
+
+---
+
+# 12. VISUAL DESIGN OF THE INTERFACE
+
+The page should have a premium design system.
+
+### Main header
+
+Display:
+
+THE TREE OF HUMAN WISDOM
+
+*Explore the roots, branches, and living ideas of human thought.*
+
+Provide a short introductory explanation.
+
+### Main tree canvas
+
+The tree should dominate the experience.
+
+Use a large central composition with enough space around it for exploration.
+
+The six layers must be visually distinguishable.
+
+Suggested visual language:
+
+| Tree layer | Visual identity |
+|---|---|
+| Roots | Dark earth, ancient stone, subtle bronze |
+| Trunk | Deep wood, carved details, warm illumination |
+| Branches | Natural wood, regional visual distinctions |
+| Leaves | Multiple shades of green |
+| Flowers | Soft luminous accents |
+| Fruits | Rich organic colors and warm highlights |
+
+Do not force one cultural aesthetic onto all traditions.
+
+### Supporting interface
+
+Add:
+
+- Search bar.
+- Filters.
+- Zoom controls.
+- Breadcrumb navigation.
+- Selected-item detail panel.
+- Historical timeline.
+- Relationship explorer.
+- Comparison tool.
+- Learning path entry point.
+
+Keep the tree visually dominant.
+
+The supporting interface should feel integrated rather than like a separate administration dashboard.
+
+### Typography
+
+Use an elegant, readable type system.
+
+- Large editorial title.
+- Refined section headings.
+- Comfortable paragraph widths.
+- Clearly differentiated historical metadata.
+- Highly readable descriptions.
+
+Avoid tiny labels placed directly on the tree.
+
+Use hover labels, tooltips, and detail panels for dense information.
+
+---
+
+# 13. RESPONSIVE DESIGN AND PERFORMANCE
+
+The experience must work well across:
+
+**Desktop**
+- Large interactive tree.
+- Zoom and pan.
+- Expandable details.
+- Comparison side panels.
+
+**Tablet**
+- Simplified tree composition.
+- Touch-friendly selection.
+- Collapsible details.
+
+**Mobile**
+- Optimized tree navigation.
+- Swipe and pinch interactions where supported.
+- Clearly accessible detail pages.
+- No tiny text or horizontally overflowing layouts.
+
+Performance requirements:
+
+- Lazy-load images and heavy components.
+- Avoid unnecessary re-rendering.
+- Optimize large tree datasets.
+- Use progressive loading.
+- Respect reduced-motion preferences.
+- Provide a static or simplified fallback if 3D rendering is unavailable.
+- Avoid loading every historical image at once.
+
+---
+
+# 14. TESTING AND QUALITY CONTROL
+
+After implementation, test the entire experience.
+
+### Functional tests
+
+- The page loads correctly.
+- The main tree renders.
+- Every tree level can be explored.
+- Roots open the correct content.
+- Trunk disciplines open correctly.
+- Branches expand.
+- Leaves open philosophy profiles.
+- Flowers open concept profiles.
+- Fruits open practical application profiles.
+- Search returns correct results.
+- Filters work.
+- Breadcrumbs work.
+- Zoom and pan work.
+- Comparison works.
+- Historical timelines work.
+- Thinker and text links work.
+- Browser back navigation behaves correctly.
+- No dead buttons.
+- No broken images.
+- No broken internal routes.
+
+### Content tests
+
+- Every philosophy has a valid category.
+- Dates are represented responsibly.
+- Sources exist and point to the relevant material.
+- Thinker attributions are accurate.
+- Relationships are correctly classified.
+- Duplicate entries are identified.
+- Editorial assessments have explanations.
+- Unreviewed content is clearly marked.
+
+### Technical tests
+
+- No console errors.
+- No TypeScript errors.
+- No broken builds.
+- No route conflicts.
+- No major performance regressions.
+- No mobile overflow.
+- No accessibility regressions.
+
+Do not mark the page as fully verified merely because the application builds successfully.
+
+---
+
+# 15. IMPLEMENTATION ORDER
+
+Work through the project in this order.
+
+**Phase 1 — Existing project inspection**
+
+Understand the codebase and decide how to integrate the new experience.
+
+**Phase 2 — Tree visual foundation**
+
+Build the main tree composition, the six visual layers, and the page layout.
+
+**Phase 3 — Interactive exploration**
+
+Implement selection, expansion, zoom, pan, breadcrumbs, and detail panels.
+
+**Phase 4 — Philosophy catalogue**
+
+Build the data model and populate the initial global philosophy catalogue.
+
+**Phase 5 — Knowledge graph**
+
+Implement connections between traditions, schools, concepts, thinkers, and texts.
+
+**Phase 6 — Advanced features**
+
+Implement comparisons, timelines, discovery search, and learning paths.
+
+**Phase 7 — Research and content integrity**
+
+Add citations, historical confidence, editorial assessments, and review status.
+
+**Phase 8 — Responsive design and optimization**
+
+Ensure the entire experience works across devices.
+
+**Phase 9 — Testing**
+
+Test the complete feature and fix all discovered problems.
+
+Do not stop after creating a beautiful static tree. The interactive knowledge experience is the actual deliverable.
+
+---
+
+# 16. FINAL CREATIVE DIRECTION
+
+I want this page to communicate something profound:
+
+Humanity has spent thousands of years asking questions about existence, truth, morality, consciousness, society, nature, and the universe.
+
+Different civilizations developed different ways of investigating these questions.
+
+Some ideas grew from ancient traditions. Some developed independently. Some influenced one another. Some challenged everything that came before them.
+
+Together, they form an extraordinary landscape of human thought.
+
+The tree is a visual metaphor for that landscape.
+
+Use this as the guiding statement:
+
+**"Roots preserve the questions of our ancestors. The trunk holds the foundations of thought. Branches represent the many paths of human inquiry. Leaves carry individual philosophies. Flowers reveal the beauty of ideas. Fruits represent the wisdom that can be carried into life."**
+
+The page should not claim to identify the single greatest philosophy or rank civilizations.
+
+It should invite people to explore, question, compare, investigate, and learn.
+
+### FINAL ACCEPTANCE CRITERIA
+
+I will consider this feature complete only when:
+
+1. The page looks visually exceptional and feels like a premium interactive experience.
+2. The complete six-level tree structure is implemented.
+3. The major global philosophical traditions are represented.
+4. Visitors can navigate from a tradition to its schools, concepts, thinkers, and texts.
+5. The three independent evaluation dimensions are visible.
+6. The historical timeline and knowledge graph work.
+7. Philosophical comparisons preserve important differences.
+8. Content is data-driven and expandable.
+9. Sources and uncertainty are handled responsibly.
+10. All existing website functionality remains intact.
+11. The page works on desktop and mobile.
+12. All major interactions have been tested.
+
+**Build the complete experience, not just a visual prototype. Make it intellectually serious, historically responsible, visually extraordinary, and enjoyable to explore.**

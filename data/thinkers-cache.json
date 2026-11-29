@@ -1,0 +1,106 @@
+{
+  "yajnavalkya": {
+    "seed": {
+      "id": "thinker-1",
+      "slug": "yajnavalkya",
+      "name": "Yājñavalkya",
+      "nativeName": "याज्ञवल्क्य",
+      "periodLabel": "c. 8th–7th century BCE",
+      "eraBucket": "ancient",
+      "primaryRole": "Philosopher",
+      "regions": [
+        "South Asia",
+        "Ancient India"
+      ],
+      "collections": [
+        "south-asian",
+        "religious-spiritual"
+      ],
+      "schoolsAndTraditions": [
+        "Upaniṣadic Vedānta",
+        "Bṛhadāraṇyaka"
+      ],
+      "keyWorks": [
+        {
+          "title": "Bṛhadāraṇyaka Upaniṣad"
+        }
+      ],
+      "summary": "Principal Upaniṣadic sage known for the Neti-Neti apophatic inquiry into Ātman and Brahman.",
+      "connections": [
+        {
+          "name": "Adi Śaṅkarācārya",
+          "slug": "adi-shankara",
+          "relation": "Shared South Asian philosophical dialogue"
+        },
+        {
+          "name": "Nāgārjuna",
+          "slug": "nagarjuna",
+          "relation": "Debate over essence, language, and emptiness"
+        }
+      ],
+      "featured": true
+    },
+    "wikipediaSummary": "Yajnavalkya or Yagyavalkya is a Hindu Vedic sage prominently mentioned in the Brihadaranyaka Upanishad and Tattiriya Upanishad. Yajnavalkya proposes and debates metaphysical questions about the nature of existence, consciousness and impermanence, and expounds the epistemic doctrine of neti neti to discover the universal Self and Ātman. Texts attributed to him include the Yajnavalkya Smriti, Yoga Yajnavalkya and some texts of the Vedanta school. He is also mentioned in the Mahabharata as well as various Puranas, Brahmanas and Aranyakas.",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Yajnavalkya",
+    "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Yajnavalkya_and_Janaka.jpg/330px-Yajnavalkya_and_Janaka.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "openLibraryWorks": [
+      {
+        "title": "Yājñavalkyasmr̥ti",
+        "year": "1909",
+        "url": "https://openlibrary.org/works/OL63708W"
+      },
+      {
+        "title": "Yājñavalkyasmr̥tiḥ",
+        "year": "1930",
+        "url": "https://openlibrary.org/works/OL11197616W"
+      },
+      {
+        "title": "Yājñavalkyaśikṣā",
+        "year": "1940",
+        "url": "https://openlibrary.org/works/OL63707W"
+      },
+      {
+        "title": "Yājñavalkyasmr̥tiḥ",
+        "year": "1892",
+        "url": "https://openlibrary.org/works/OL36928035W"
+      },
+      {
+        "title": "Yajnavalkya's Smriti",
+        "year": "1973",
+        "url": "https://openlibrary.org/works/OL8083110W"
+      }
+    ],
+    "synthesizedSections": {
+      "overview": "Yajnavalkya or Yagyavalkya is a Hindu Vedic sage prominently mentioned in the Brihadaranyaka Upanishad and Tattiriya Upanishad. Yajnavalkya proposes and debates metaphysical questions about the nature of existence, consciousness and impermanence, and expounds the epistemic doctrine of neti neti to discover the universal Self and Ātman. Texts attributed to him include the Yajnavalkya Smriti, Yoga Yajnavalkya and some texts of the Vedanta school. He is also mentioned in the Mahabharata as well as various Puranas, Brahmanas and Aranyakas.",
+      "biography": "Yājñavalkya (c. 8th–7th century BCE) is classified under Philosopher across South Asia, Ancient India. Principal Upaniṣadic sage known for the Neti-Neti apophatic inquiry into Ātman and Brahman.",
+      "historicalContext": "Associated with Upaniṣadic Vedānta, Bṛhadāraṇyaka, active during c. 8th–7th century BCE across South Asia and Ancient India.",
+      "philosophyAndIdeology": "Principal Upaniṣadic sage known for the Neti-Neti apophatic inquiry into Ātman and Brahman. Key contributions center on Upaniṣadic Vedānta, Bṛhadāraṇyaka.",
+      "coreConcepts": [
+        "Upaniṣadic Vedānta",
+        "Bṛhadāraṇyaka"
+      ],
+      "legacyAndRelevance": "Remembered across South Asia, Ancient India for works including Bṛhadāraṇyaka Upaniṣad and cross-regional intellectual dialogues.",
+      "debatesAndCriticisms": [
+        "Scholars debate how Yājñavalkya’s core concepts translate across historical periods and languages."
+      ]
+    },
+    "sources": [
+      {
+        "title": "Wikipedia Reference Summary — Yājñavalkya",
+        "url": "https://en.wikipedia.org/wiki/Yajnavalkya",
+        "kind": "Reference Encyclopedia"
+      },
+      {
+        "title": "Stanford Encyclopedia Search — Yājñavalkya",
+        "url": "https://plato.stanford.edu/search/searcher.py?query=Y%C4%81j%C3%B1avalkya",
+        "kind": "Academic Encyclopedia"
+      },
+      {
+        "title": "Library of Congress — Yājñavalkya",
+        "url": "https://www.loc.gov/search/?q=Y%C4%81j%C3%B1avalkya",
+        "kind": "National Archive"
+      }
+    ],
+    "mode": "wikipedia-grounded"
+  }
+}

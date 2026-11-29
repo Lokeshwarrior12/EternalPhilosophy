@@ -1,0 +1,6 @@
+{
+  "name": "Eternal Philosophy",
+  "description": "A 3D knowledge universe exploring global philosophical, spiritual, scientific, and cultural wisdom with verified primary sources.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

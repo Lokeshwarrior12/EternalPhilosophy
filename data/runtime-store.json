@@ -1,0 +1,140 @@
+{
+  "bookmarks": [
+    {
+      "objectSlug": "advaita-vedanta",
+      "title": "Advaita Vedānta",
+      "type": "school",
+      "savedAt": "2026-10-25T10:00:00.000Z"
+    },
+    {
+      "objectSlug": "bhagavad-gita",
+      "title": "Bhagavad Gītā",
+      "type": "text",
+      "savedAt": "2026-10-25T10:05:00.000Z"
+    }
+  ],
+  "notes": [
+    {
+      "id": "note-seed-1",
+      "objectSlug": "advaita-vedanta",
+      "objectTitle": "Advaita Vedānta",
+      "content": "Compare Śaṅkara’s distinction between pāramārthika and vyāvahārika reality with Nāgārjuna’s Two Truths doctrine.",
+      "updatedAt": "2026-10-25T10:15:00.000Z"
+    }
+  ],
+  "progress": [
+    {
+      "pathSlug": "foundations-indian-darshanas",
+      "completedSlugs": [
+        "rigveda"
+      ],
+      "updatedAt": "2026-10-25T10:20:00.000Z"
+    }
+  ],
+  "contributions": [
+    {
+      "id": "contrib-1",
+      "title": "Mandukya Upanishad & Four States of Consciousness",
+      "titleNative": "माण्डूक्योपनिषद्",
+      "type": "text",
+      "regionId": "india",
+      "domainId": "philosophy",
+      "summary": "Twelve-verse Upanishad analyzing waking (jāgrat), dreaming (svapna), deep sleep (suṣupti), and non-dual awareness (turīya).",
+      "sourceCitation": "Radhakrishnan, The Principal Upanishads (1953), pp. 691–705; Gaudapada Karika.",
+      "claimType": "tradition_teaches",
+      "sensitivity": "open",
+      "submittedBy": "Dr. S. Kulkarni",
+      "status": "verified",
+      "auditLog": [
+        {
+          "fromStatus": "new",
+          "toStatus": "draft",
+          "actor": "Dr. S. Kulkarni",
+          "note": "Initial scholarly submission with primary Sanskrit citations.",
+          "timestamp": "2026-10-18T09:00:00.000Z"
+        },
+        {
+          "fromStatus": "draft",
+          "toStatus": "in_review",
+          "actor": "Editorial Desk",
+          "note": "Citation locator and translation license verified.",
+          "timestamp": "2026-10-19T14:30:00.000Z"
+        },
+        {
+          "fromStatus": "in_review",
+          "toStatus": "verified",
+          "actor": "Prof. A. Sharma (Reviewer)",
+          "note": "Approved for publication following Gaudapada Karika cross-check.",
+          "timestamp": "2026-10-21T11:15:00.000Z"
+        }
+      ],
+      "createdAt": "2026-10-18T09:00:00.000Z"
+    },
+    {
+      "id": "contrib-2",
+      "title": "Haudenosaunee Great Law of Peace (Kaianere’kó:wa)",
+      "titleNative": "Kaianere’kó:wa",
+      "type": "tradition",
+      "regionId": "indigenous",
+      "domainId": "society-politics",
+      "summary": "Constitutional philosophy of confederated civic balance, consensus governance, and seventh-generation ecological foresight.",
+      "sourceCitation": "Community-stewarded oral record and Haudenosaunee Confederacy documented archives.",
+      "claimType": "tradition_teaches",
+      "sensitivity": "community_attributed",
+      "submittedBy": "K. Mohawk",
+      "status": "in_review",
+      "auditLog": [
+        {
+          "fromStatus": "new",
+          "toStatus": "draft",
+          "actor": "K. Mohawk",
+          "note": "Submitted with community attribution flag.",
+          "timestamp": "2026-10-22T12:00:00.000Z"
+        },
+        {
+          "fromStatus": "draft",
+          "toStatus": "in_review",
+          "actor": "Editorial Desk",
+          "note": "Awaiting community-aware sensitivity sign-off prior to verification.",
+          "timestamp": "2026-10-23T16:00:00.000Z"
+        }
+      ],
+      "createdAt": "2026-10-22T12:00:00.000Z"
+    }
+  ],
+  "corrections": [],
+  "contentGaps": [],
+  "bookStates": {},
+  "royalProfile": {
+    "royalTitle": "Sovereign Seeker",
+    "sovereignName": "Monarch of Inquiry",
+    "preferredPalaceTheme": "vijayanagara",
+    "favoriteThinkers": [
+      "architect",
+      "questioner",
+      "synthesizer"
+    ],
+    "preferredExplanationCounts": {},
+    "savedSessions": [],
+    "journalEntries": [
+      {
+        "id": "journal-seed-1",
+        "title": "On Distinguishing Evidence from Interpretation",
+        "topic": "Consciousness & Scientific Method",
+        "content": "Keep The Investigator’s empirical boundaries clear when listening to The Poet’s metaphors.",
+        "createdAt": "2026-11-28T09:00:00.000Z"
+      }
+    ],
+    "debateHistory": [],
+    "decisions": [],
+    "exploredQuestions": [
+      "Address \"Consciousness & Reality\" through ask mode."
+    ],
+    "philosophyAnswers": {},
+    "achievements": [
+      "Seat of the Sovereign Claimed"
+    ],
+    "gamesCompletedCount": 0
+  },
+  "validationReviews": {}
+}

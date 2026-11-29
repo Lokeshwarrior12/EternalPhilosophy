@@ -1,0 +1,753 @@
+{
+  "custom|albert einstein|intermediate|default": {
+    "expiresAt": 1795907289249,
+    "payload": {
+      "topic": "Albert Einstein",
+      "objectType": "concept",
+      "depth": "intermediate",
+      "variant": "default",
+      "adaptiveSections": {
+        "introduction": "Albert Einstein is a major subject of human inquiry spanning philosophical analysis, historical context, and interdisciplinary research.",
+        "simpleExplanation": "Think of Albert Einstein as a structured way of making sense of complex patterns in experience, thought, or nature—breaking a big mystery into clearer questions you can test and compare.",
+        "detailedExplanation": "Exploring Albert Einstein at the intermediate level involves distinguishing foundational definitions from historical developments and contemporary debates. Scholars examine both its internal logical structure and its empirical or ethical consequences.",
+        "originAndHistory": "Historical development of Albert Einstein spans multiple intellectual eras and textual traditions.",
+        "keyThinkers": [
+          {
+            "name": "Baruch Spinoza",
+            "role": "1632–1677 CE",
+            "slug": "baruch-spinoza"
+          }
+        ],
+        "corePrinciples": [
+          "Foundational framing of Albert Einstein within its historical and conceptual context.",
+          "Distinction between primary definitions, interpretive schools, and empirical evidence.",
+          "Critical examination of counter-arguments and open questions."
+        ],
+        "realWorldExamples": [
+          "Everyday decision-making: Examining how hidden assumptions shape perception and judgment in Albert Einstein.",
+          "Interdisciplinary dialogue: Comparing classical philosophical insight with contemporary cognitive, scientific, or civic inquiry."
+        ],
+        "relatedTheories": [
+          {
+            "title": "Baruch Spinoza",
+            "relation": "complementary",
+            "summary": "17th-century Dutch-Jewish philosopher whose Ethics argued that God and Nature (Deus sive Natura) are one infinite substance.",
+            "slug": "baruch-spinoza"
+          }
+        ],
+        "whyItMatters": "Understanding Albert Einstein illuminates enduring debates across philosophy, science, ethics, and human culture.",
+        "furtherExploration": [
+          {
+            "title": "Baruch Spinoza",
+            "reason": "Explore how Baruch Spinoza complements Albert Einstein.",
+            "slug": "baruch-spinoza"
+          },
+          {
+            "title": "Primary texts & verified quotes on Albert Einstein",
+            "reason": "Read original-language passages alongside scholarly translations."
+          }
+        ]
+      },
+      "conceptualDiagram": {
+        "title": "Albert Einstein: Conceptual Architecture",
+        "caption": "Structural overview linking historical origin, core claim, critical debate, and connected traditions.",
+        "nodes": [
+          {
+            "id": "center",
+            "label": "Albert Einstein",
+            "role": "concept"
+          },
+          {
+            "id": "origin",
+            "label": "Historical Roots",
+            "role": "origin"
+          },
+          {
+            "id": "principle",
+            "label": "Foundational framing of Albert Einstein wi",
+            "role": "principle"
+          },
+          {
+            "id": "debate",
+            "label": "Key Debate",
+            "role": "tension"
+          },
+          {
+            "id": "bridge",
+            "label": "Baruch Spinoza",
+            "role": "connection"
+          }
+        ],
+        "edges": [
+          {
+            "from": "origin",
+            "to": "center",
+            "label": "shaped"
+          },
+          {
+            "from": "center",
+            "to": "principle",
+            "label": "proposes"
+          },
+          {
+            "from": "center",
+            "to": "debate",
+            "label": "contested on"
+          },
+          {
+            "from": "center",
+            "to": "bridge",
+            "label": "connects with"
+          }
+        ]
+      },
+      "epistemicNote": "Epistemic framing: Distinguishes established historical facts and scientific consensus from philosophical interpretations and open hypotheses.",
+      "scholarlyDisagreements": [
+        "Scholars debate primary textual interpretations and modern cross-disciplinary applications."
+      ],
+      "googleSearch": {
+        "primaryQuery": "Albert Einstein",
+        "primaryUrl": "https://www.google.com/search?q=Albert%20Einstein",
+        "variations": [
+          {
+            "label": "Beginner Explanations",
+            "query": "Albert Einstein simple explanation overview",
+            "url": "https://www.google.com/search?q=Albert%20Einstein%20simple%20explanation%20overview",
+            "intent": "beginner"
+          },
+          {
+            "label": "Advanced Research",
+            "query": "Albert Einstein Stanford Encyclopedia OR peer reviewed journal",
+            "url": "https://www.google.com/search?q=Albert%20Einstein%20Stanford%20Encyclopedia%20OR%20peer%20reviewed%20journal",
+            "intent": "advanced"
+          },
+          {
+            "label": "Historical Background",
+            "query": "Albert Einstein historical origin development primary sources",
+            "url": "https://www.google.com/search?q=Albert%20Einstein%20historical%20origin%20development%20primary%20sources",
+            "intent": "history"
+          },
+          {
+            "label": "Scholarly Interpretations",
+            "query": "Albert Einstein scholarly debate contemporary interpretation",
+            "url": "https://www.google.com/search?q=Albert%20Einstein%20scholarly%20debate%20contemporary%20interpretation",
+            "intent": "scholarly"
+          }
+        ]
+      },
+      "youtubeResources": [
+        {
+          "id": "yt-search-beginner",
+          "category": "youtube",
+          "title": "YouTube Search: Albert Einstein (Beginner Lectures & Explanations)",
+          "url": "https://www.youtube.com/results?search_query=Albert%20Einstein%20explained%20clearly%20introduction",
+          "sourceName": "YouTube Search",
+          "channelName": "University & Educational Channels Query",
+          "description": "Search curated beginner lectures, documentaries, and visual explainers on \"Albert Einstein\".",
+          "level": "Beginner",
+          "verificationStatus": "search_fallback",
+          "verificationNote": "Direct search link (only verified live video IDs are displayed as direct video cards)."
+        },
+        {
+          "id": "yt-search-advanced",
+          "category": "youtube",
+          "title": "YouTube Search: Albert Einstein (Advanced Lectures & Explanations)",
+          "url": "https://www.youtube.com/results?search_query=Albert%20Einstein%20university%20lecture%20philosophy",
+          "sourceName": "YouTube Search",
+          "channelName": "University & Educational Channels Query",
+          "description": "Search curated advanced lectures, documentaries, and visual explainers on \"Albert Einstein\".",
+          "level": "Advanced",
+          "verificationStatus": "search_fallback",
+          "verificationNote": "Direct search link (only verified live video IDs are displayed as direct video cards)."
+        }
+      ],
+      "webResources": [
+        {
+          "id": "seed-sep-search",
+          "category": "webpage",
+          "title": "Stanford Encyclopedia of Philosophy: \"Albert Einstein\"",
+          "url": "https://plato.stanford.edu/search/searcher.py?query=Albert%20Einstein",
+          "sourceName": "Stanford Encyclopedia of Philosophy",
+          "description": "Search peer-reviewed philosophy encyclopedia articles and cross-references.",
+          "level": "Advanced",
+          "verificationStatus": "search_fallback"
+        },
+        {
+          "id": "seed-iep-search",
+          "category": "webpage",
+          "title": "Internet Encyclopedia of Philosophy: \"Albert Einstein\"",
+          "url": "https://iep.utm.edu/?s=Albert%20Einstein",
+          "sourceName": "Internet Encyclopedia of Philosophy",
+          "description": "Accessible yet scholarly peer-reviewed introductions.",
+          "level": "Intermediate",
+          "verificationStatus": "search_fallback"
+        },
+        {
+          "id": "seed-britannica-search",
+          "category": "webpage",
+          "title": "Encyclopædia Britannica: \"Albert Einstein\"",
+          "url": "https://www.britannica.com/search?query=Albert%20Einstein",
+          "sourceName": "Encyclopædia Britannica",
+          "description": "Clear historical and introductory encyclopedia background.",
+          "level": "Beginner",
+          "verificationStatus": "search_fallback"
+        }
+      ],
+      "bookResources": [
+        {
+          "id": "seed-gutenberg-books",
+          "category": "book",
+          "title": "Project Gutenberg Public-Domain Works: \"Albert Einstein\"",
+          "url": "https://www.gutenberg.org/ebooks/search/?query=Albert%20Einstein",
+          "sourceName": "Project Gutenberg",
+          "description": "Legitimate free public-domain primary texts and classic translations.",
+          "whyWorthReading": "Allows direct reading of foundational primary texts without abridgement.",
+          "level": "Intermediate",
+          "isPrimarySource": true,
+          "verificationStatus": "search_fallback"
+        },
+        {
+          "id": "seed-archive-books",
+          "category": "book",
+          "title": "Internet Archive Open Library Texts: \"Albert Einstein\"",
+          "url": "https://archive.org/search?query=Albert%20Einstein&and[]=mediatype%3A%22texts%22",
+          "sourceName": "Internet Archive",
+          "description": "Historical editions, scholarly monographs, and multilingual translations.",
+          "whyWorthReading": "Rich archival coverage of comparative commentaries and historical editions.",
+          "level": "Advanced",
+          "verificationStatus": "search_fallback"
+        }
+      ],
+      "academicResources": [
+        {
+          "id": "seed-google-scholar",
+          "category": "academic",
+          "title": "Google Scholar Peer-Reviewed Papers: \"Albert Einstein\"",
+          "url": "https://scholar.google.com/scholar?q=Albert%20Einstein",
+          "sourceName": "Google Scholar",
+          "description": "Academic journal articles, citations, and systematic reviews.",
+          "level": "Research",
+          "verificationStatus": "search_fallback"
+        },
+        {
+          "id": "seed-philpapers",
+          "category": "academic",
+          "title": "PhilPapers Philosophy Research Index: \"Albert Einstein\"",
+          "url": "https://philpapers.org/s/Albert%20Einstein",
+          "sourceName": "PhilPapers",
+          "description": "Comprehensive bibliographic archive of philosophical papers and monographs.",
+          "level": "Research",
+          "verificationStatus": "search_fallback"
+        }
+      ],
+      "connectedTopics": [
+        {
+          "title": "Baruch Spinoza",
+          "slug": "baruch-spinoza",
+          "relation": "complements"
+        }
+      ],
+      "mode": "verified-archive",
+      "cacheHit": false,
+      "generatedAt": "2026-11-27T23:08:09.140Z"
+    }
+  },
+  "custom|yājñavalkya|intermediate|default": {
+    "expiresAt": 1795973683890,
+    "payload": {
+      "topic": "Yājñavalkya",
+      "objectType": "concept",
+      "depth": "intermediate",
+      "variant": "default",
+      "adaptiveSections": {
+        "introduction": "Yājñavalkya is a major subject of human inquiry spanning philosophical analysis, historical context, and interdisciplinary research.",
+        "simpleExplanation": "Think of Yājñavalkya as a structured way of making sense of complex patterns in experience, thought, or nature—breaking a big mystery into clearer questions you can test and compare.",
+        "detailedExplanation": "Exploring Yājñavalkya at the intermediate level involves distinguishing foundational definitions from historical developments and contemporary debates. Scholars examine both its internal logical structure and its empirical or ethical consequences.",
+        "originAndHistory": "Historical development of Yājñavalkya spans multiple intellectual eras and textual traditions.",
+        "keyThinkers": [],
+        "corePrinciples": [
+          "Foundational framing of Yājñavalkya within its historical and conceptual context.",
+          "Distinction between primary definitions, interpretive schools, and empirical evidence.",
+          "Critical examination of counter-arguments and open questions."
+        ],
+        "realWorldExamples": [
+          "Everyday decision-making: Examining how hidden assumptions shape perception and judgment in Yājñavalkya.",
+          "Interdisciplinary dialogue: Comparing classical philosophical insight with contemporary cognitive, scientific, or civic inquiry."
+        ],
+        "relatedTheories": [],
+        "whyItMatters": "Understanding Yājñavalkya illuminates enduring debates across philosophy, science, ethics, and human culture.",
+        "furtherExploration": [
+          {
+            "title": "Primary texts & verified quotes on Yājñavalkya",
+            "reason": "Read original-language passages alongside scholarly translations."
+          }
+        ]
+      },
+      "conceptualDiagram": {
+        "title": "Yājñavalkya: Conceptual Architecture",
+        "caption": "Structural overview linking historical origin, core claim, critical debate, and connected traditions.",
+        "nodes": [
+          {
+            "id": "center",
+            "label": "Yājñavalkya",
+            "role": "concept"
+          },
+          {
+            "id": "origin",
+            "label": "Historical Roots",
+            "role": "origin"
+          },
+          {
+            "id": "principle",
+            "label": "Foundational framing of Yājñavalkya within",
+            "role": "principle"
+          },
+          {
+            "id": "debate",
+            "label": "Key Debate",
+            "role": "tension"
+          },
+          {
+            "id": "bridge",
+            "label": "Modern Inquiry",
+            "role": "connection"
+          }
+        ],
+        "edges": [
+          {
+            "from": "origin",
+            "to": "center",
+            "label": "shaped"
+          },
+          {
+            "from": "center",
+            "to": "principle",
+            "label": "proposes"
+          },
+          {
+            "from": "center",
+            "to": "debate",
+            "label": "contested on"
+          },
+          {
+            "from": "center",
+            "to": "bridge",
+            "label": "connects with"
+          }
+        ]
+      },
+      "epistemicNote": "Epistemic framing: Distinguishes established historical facts and scientific consensus from philosophical interpretations and open hypotheses.",
+      "scholarlyDisagreements": [
+        "Scholars debate primary textual interpretations and modern cross-disciplinary applications."
+      ],
+      "googleSearch": {
+        "primaryQuery": "Yājñavalkya",
+        "primaryUrl": "https://www.google.com/search?q=Y%C4%81j%C3%B1avalkya",
+        "variations": [
+          {
+            "label": "Beginner Explanations",
+            "query": "Yājñavalkya simple explanation overview",
+            "url": "https://www.google.com/search?q=Y%C4%81j%C3%B1avalkya%20simple%20explanation%20overview",
+            "intent": "beginner"
+          },
+          {
+            "label": "Advanced Research",
+            "query": "Yājñavalkya Stanford Encyclopedia OR peer reviewed journal",
+            "url": "https://www.google.com/search?q=Y%C4%81j%C3%B1avalkya%20Stanford%20Encyclopedia%20OR%20peer%20reviewed%20journal",
+            "intent": "advanced"
+          },
+          {
+            "label": "Historical Background",
+            "query": "Yājñavalkya historical origin development primary sources",
+            "url": "https://www.google.com/search?q=Y%C4%81j%C3%B1avalkya%20historical%20origin%20development%20primary%20sources",
+            "intent": "history"
+          },
+          {
+            "label": "Scholarly Interpretations",
+            "query": "Yājñavalkya scholarly debate contemporary interpretation",
+            "url": "https://www.google.com/search?q=Y%C4%81j%C3%B1avalkya%20scholarly%20debate%20contemporary%20interpretation",
+            "intent": "scholarly"
+          }
+        ]
+      },
+      "youtubeResources": [
+        {
+          "id": "yt-search-beginner",
+          "category": "youtube",
+          "title": "YouTube Search: Yājñavalkya (Beginner Lectures & Explanations)",
+          "url": "https://www.youtube.com/results?search_query=Y%C4%81j%C3%B1avalkya%20explained%20clearly%20introduction",
+          "sourceName": "YouTube Search",
+          "channelName": "University & Educational Channels Query",
+          "description": "Search curated beginner lectures, documentaries, and visual explainers on \"Yājñavalkya\".",
+          "level": "Beginner",
+          "verificationStatus": "search_fallback",
+          "verificationNote": "Direct search link (only verified live video IDs are displayed as direct video cards)."
+        },
+        {
+          "id": "yt-search-advanced",
+          "category": "youtube",
+          "title": "YouTube Search: Yājñavalkya (Advanced Lectures & Explanations)",
+          "url": "https://www.youtube.com/results?search_query=Y%C4%81j%C3%B1avalkya%20university%20lecture%20philosophy",
+          "sourceName": "YouTube Search",
+          "channelName": "University & Educational Channels Query",
+          "description": "Search curated advanced lectures, documentaries, and visual explainers on \"Yājñavalkya\".",
+          "level": "Advanced",
+          "verificationStatus": "search_fallback",
+          "verificationNote": "Direct search link (only verified live video IDs are displayed as direct video cards)."
+        }
+      ],
+      "webResources": [
+        {
+          "id": "seed-sep-search",
+          "category": "webpage",
+          "title": "Stanford Encyclopedia of Philosophy: \"Yājñavalkya\"",
+          "url": "https://plato.stanford.edu/search/searcher.py?query=Y%C4%81j%C3%B1avalkya",
+          "sourceName": "Stanford Encyclopedia of Philosophy",
+          "description": "Search peer-reviewed philosophy encyclopedia articles and cross-references.",
+          "level": "Advanced",
+          "verificationStatus": "search_fallback"
+        },
+        {
+          "id": "seed-iep-search",
+          "category": "webpage",
+          "title": "Internet Encyclopedia of Philosophy: \"Yājñavalkya\"",
+          "url": "https://iep.utm.edu/?s=Y%C4%81j%C3%B1avalkya",
+          "sourceName": "Internet Encyclopedia of Philosophy",
+          "description": "Accessible yet scholarly peer-reviewed introductions.",
+          "level": "Intermediate",
+          "verificationStatus": "search_fallback"
+        },
+        {
+          "id": "seed-britannica-search",
+          "category": "webpage",
+          "title": "Encyclopædia Britannica: \"Yājñavalkya\"",
+          "url": "https://www.britannica.com/search?query=Y%C4%81j%C3%B1avalkya",
+          "sourceName": "Encyclopædia Britannica",
+          "description": "Clear historical and introductory encyclopedia background.",
+          "level": "Beginner",
+          "verificationStatus": "search_fallback"
+        }
+      ],
+      "bookResources": [
+        {
+          "id": "seed-gutenberg-books",
+          "category": "book",
+          "title": "Project Gutenberg Public-Domain Works: \"Yājñavalkya\"",
+          "url": "https://www.gutenberg.org/ebooks/search/?query=Y%C4%81j%C3%B1avalkya",
+          "sourceName": "Project Gutenberg",
+          "description": "Legitimate free public-domain primary texts and classic translations.",
+          "whyWorthReading": "Allows direct reading of foundational primary texts without abridgement.",
+          "level": "Intermediate",
+          "isPrimarySource": true,
+          "verificationStatus": "search_fallback"
+        },
+        {
+          "id": "seed-archive-books",
+          "category": "book",
+          "title": "Internet Archive Open Library Texts: \"Yājñavalkya\"",
+          "url": "https://archive.org/search?query=Y%C4%81j%C3%B1avalkya&and[]=mediatype%3A%22texts%22",
+          "sourceName": "Internet Archive",
+          "description": "Historical editions, scholarly monographs, and multilingual translations.",
+          "whyWorthReading": "Rich archival coverage of comparative commentaries and historical editions.",
+          "level": "Advanced",
+          "verificationStatus": "search_fallback"
+        }
+      ],
+      "academicResources": [
+        {
+          "id": "seed-google-scholar",
+          "category": "academic",
+          "title": "Google Scholar Peer-Reviewed Papers: \"Yājñavalkya\"",
+          "url": "https://scholar.google.com/scholar?q=Y%C4%81j%C3%B1avalkya",
+          "sourceName": "Google Scholar",
+          "description": "Academic journal articles, citations, and systematic reviews.",
+          "level": "Research",
+          "verificationStatus": "search_fallback"
+        },
+        {
+          "id": "seed-philpapers",
+          "category": "academic",
+          "title": "PhilPapers Philosophy Research Index: \"Yājñavalkya\"",
+          "url": "https://philpapers.org/s/Y%C4%81j%C3%B1avalkya",
+          "sourceName": "PhilPapers",
+          "description": "Comprehensive bibliographic archive of philosophical papers and monographs.",
+          "level": "Research",
+          "verificationStatus": "search_fallback"
+        }
+      ],
+      "connectedTopics": [],
+      "mode": "verified-archive",
+      "cacheHit": false,
+      "generatedAt": "2026-11-28T17:34:43.782Z"
+    }
+  },
+  "confucianism|confucianism (ruism — confucius, mencius & zhu xi)|intermediate|default": {
+    "expiresAt": 1795991924192,
+    "payload": {
+      "topic": "Confucianism (Ruism — Confucius, Mencius & Zhu Xi)",
+      "slug": "confucianism",
+      "objectType": "school",
+      "depth": "intermediate",
+      "variant": "default",
+      "adaptiveSections": {
+        "introduction": "Confucianism (Ruism — Confucius, Mencius & Zhu Xi) (Rújiā) is a school originating in East Asia. (551 BCE – Neo-Confucian Era). Chinese ethical and civic philosophy centering moral cultivation, humaneness (rén), ritual reciprocity (lǐ), and harmonious governance.",
+        "simpleExplanation": "At its core, Confucianism (Ruism — Confucius, Mencius & Zhu Xi) asks how reality, mind, or human values fit together: Moral authority flows from exemplary virtue rather than coercion. Rather than remaining abstract theory, it offers a lens for examining lived experience and critical thought.",
+        "detailedExplanation": "Founded by Kǒng Fūzǐ (Confucius) and deepened by Mencius, Xunzi, and Neo-Confucian Zhu Xi, Ruism views society as an ethical network cultivated from family outward. Rén (benevolence), Lǐ (ritual propriety), Xiào (filial care), and Jūnzǐ (exemplary person). ",
+        "originAndHistory": "551 BCE onward across China, Korea (Tasan), Japan, and Vietnam. Active across East Asia..",
+        "keyThinkers": [
+          {
+            "name": "Confucius",
+            "role": "551 BCE – Neo-Confucian Era · Classical Chinese",
+            "slug": "confucius"
+          },
+          {
+            "name": "Mencius",
+            "role": "551 BCE – Neo-Confucian Era · Classical Chinese"
+          },
+          {
+            "name": "Xunzi",
+            "role": "551 BCE – Neo-Confucian Era · Classical Chinese"
+          },
+          {
+            "name": "Zhu Xi",
+            "role": "551 BCE – Neo-Confucian Era · Classical Chinese"
+          },
+          {
+            "name": "Wang Yangming",
+            "role": "551 BCE – Neo-Confucian Era · Classical Chinese"
+          }
+        ],
+        "corePrinciples": [
+          "Moral authority flows from exemplary virtue rather than coercion",
+          "Lifelong learning transforms character and public institutions"
+        ],
+        "realWorldExamples": [
+          "Everyday reflection: Applying Confucianism (Ruism — Confucius, Mencius & Zhu Xi)'s key principle—\"Moral authority flows from exemplary virtue rather than coercion\"—when evaluating assumptions in daily decisions.",
+          "Cross-disciplinary bridge: Studied alongside virtue ethics, role ethics, and East Asian civic philosophy."
+        ],
+        "relatedTheories": [
+          {
+            "title": "Confucius (Kǒngzǐ)",
+            "relation": "foundational",
+            "summary": "Confucius’s recorded conversations in the Analects form the bedrock of the Confucian ethical tradition.",
+            "slug": "confucius"
+          }
+        ],
+        "whyItMatters": "Studied alongside virtue ethics, role ethics, and East Asian civic philosophy.",
+        "furtherExploration": [
+          {
+            "title": "Confucius (Kǒngzǐ)",
+            "reason": "Explore how Confucius (Kǒngzǐ) influences Confucianism (Ruism — Confucius, Mencius & Zhu Xi).",
+            "slug": "confucius"
+          },
+          {
+            "title": "Primary texts & verified quotes on Confucianism (Ruism — Confucius, Mencius & Zhu Xi)",
+            "reason": "Read original-language passages alongside scholarly translations."
+          }
+        ]
+      },
+      "conceptualDiagram": {
+        "title": "Confucianism (Ruism — Confucius, Mencius & Zhu Xi): Conceptual Architecture",
+        "caption": "Structural overview linking historical origin, core claim, critical debate, and connected traditions.",
+        "nodes": [
+          {
+            "id": "center",
+            "label": "Confucianism (Ruism — Confucius, Mencius & Zhu Xi)",
+            "role": "school"
+          },
+          {
+            "id": "origin",
+            "label": "551 BCE – Neo-Confucian Era",
+            "role": "origin"
+          },
+          {
+            "id": "principle",
+            "label": "Moral authority flows from exemplary virtu",
+            "role": "principle"
+          },
+          {
+            "id": "debate",
+            "label": "Mencius (innate goodness) vs. Xunzi (human",
+            "role": "tension"
+          },
+          {
+            "id": "bridge",
+            "label": "Confucius (Kǒngzǐ)",
+            "role": "connection"
+          }
+        ],
+        "edges": [
+          {
+            "from": "origin",
+            "to": "center",
+            "label": "shaped"
+          },
+          {
+            "from": "center",
+            "to": "principle",
+            "label": "proposes"
+          },
+          {
+            "from": "center",
+            "to": "debate",
+            "label": "contested on"
+          },
+          {
+            "from": "center",
+            "to": "bridge",
+            "label": "connects with"
+          }
+        ]
+      },
+      "epistemicNote": "Epistemic framing: Classified as \"tradition teaches\" based on primary sources (directly preserved). Tradition teachings, historical records, and scientific hypotheses are separated rather than conflated.",
+      "scholarlyDisagreements": [
+        "Mencius (innate goodness) vs. Xunzi (human desires shaped by ritual)"
+      ],
+      "googleSearch": {
+        "primaryQuery": "Confucianism (Ruism — Confucius, Mencius & Zhu Xi)",
+        "primaryUrl": "https://www.google.com/search?q=Confucianism%20(Ruism%20%E2%80%94%20Confucius%2C%20Mencius%20%26%20Zhu%20Xi)",
+        "variations": [
+          {
+            "label": "Beginner Explanations",
+            "query": "Confucianism (Ruism — Confucius, Mencius & Zhu Xi) simple explanation overview",
+            "url": "https://www.google.com/search?q=Confucianism%20(Ruism%20%E2%80%94%20Confucius%2C%20Mencius%20%26%20Zhu%20Xi)%20simple%20explanation%20overview",
+            "intent": "beginner"
+          },
+          {
+            "label": "Advanced Research",
+            "query": "Confucianism (Ruism — Confucius, Mencius & Zhu Xi) Stanford Encyclopedia OR peer reviewed journal",
+            "url": "https://www.google.com/search?q=Confucianism%20(Ruism%20%E2%80%94%20Confucius%2C%20Mencius%20%26%20Zhu%20Xi)%20Stanford%20Encyclopedia%20OR%20peer%20reviewed%20journal",
+            "intent": "advanced"
+          },
+          {
+            "label": "Historical Background",
+            "query": "Confucianism (Ruism — Confucius, Mencius & Zhu Xi) historical origin development primary sources",
+            "url": "https://www.google.com/search?q=Confucianism%20(Ruism%20%E2%80%94%20Confucius%2C%20Mencius%20%26%20Zhu%20Xi)%20historical%20origin%20development%20primary%20sources",
+            "intent": "history"
+          },
+          {
+            "label": "Scholarly Interpretations",
+            "query": "Confucianism (Ruism — Confucius, Mencius & Zhu Xi) scholarly debate contemporary interpretation",
+            "url": "https://www.google.com/search?q=Confucianism%20(Ruism%20%E2%80%94%20Confucius%2C%20Mencius%20%26%20Zhu%20Xi)%20scholarly%20debate%20contemporary%20interpretation",
+            "intent": "scholarly"
+          }
+        ]
+      },
+      "youtubeResources": [
+        {
+          "id": "yt-search-beginner",
+          "category": "youtube",
+          "title": "YouTube Search: Confucianism (Ruism — Confucius, Mencius & Zhu Xi) (Beginner Lectures & Explanations)",
+          "url": "https://www.youtube.com/results?search_query=Confucianism%20(Ruism%20%E2%80%94%20Confucius%2C%20Mencius%20%26%20Zhu%20Xi)%20explained%20clearly%20introduction",
+          "sourceName": "YouTube Search",
+          "channelName": "University & Educational Channels Query",
+          "description": "Search curated beginner lectures, documentaries, and visual explainers on \"Confucianism (Ruism — Confucius, Mencius & Zhu Xi)\".",
+          "level": "Beginner",
+          "verificationStatus": "search_fallback",
+          "verificationNote": "Direct search link (only verified live video IDs are displayed as direct video cards)."
+        },
+        {
+          "id": "yt-search-advanced",
+          "category": "youtube",
+          "title": "YouTube Search: Confucianism (Ruism — Confucius, Mencius & Zhu Xi) (Advanced Lectures & Explanations)",
+          "url": "https://www.youtube.com/results?search_query=Confucianism%20(Ruism%20%E2%80%94%20Confucius%2C%20Mencius%20%26%20Zhu%20Xi)%20university%20lecture%20philosophy",
+          "sourceName": "YouTube Search",
+          "channelName": "University & Educational Channels Query",
+          "description": "Search curated advanced lectures, documentaries, and visual explainers on \"Confucianism (Ruism — Confucius, Mencius & Zhu Xi)\".",
+          "level": "Advanced",
+          "verificationStatus": "search_fallback",
+          "verificationNote": "Direct search link (only verified live video IDs are displayed as direct video cards)."
+        }
+      ],
+      "webResources": [
+        {
+          "id": "seed-sep-search",
+          "category": "webpage",
+          "title": "Stanford Encyclopedia of Philosophy: \"Confucianism (Ruism — Confucius, Mencius & Zhu Xi)\"",
+          "url": "https://plato.stanford.edu/search/searcher.py?query=Confucianism%20(Ruism%20%E2%80%94%20Confucius%2C%20Mencius%20%26%20Zhu%20Xi)",
+          "sourceName": "Stanford Encyclopedia of Philosophy",
+          "description": "Search peer-reviewed philosophy encyclopedia articles and cross-references.",
+          "level": "Advanced",
+          "verificationStatus": "search_fallback"
+        },
+        {
+          "id": "seed-iep-search",
+          "category": "webpage",
+          "title": "Internet Encyclopedia of Philosophy: \"Confucianism (Ruism — Confucius, Mencius & Zhu Xi)\"",
+          "url": "https://iep.utm.edu/?s=Confucianism%20(Ruism%20%E2%80%94%20Confucius%2C%20Mencius%20%26%20Zhu%20Xi)",
+          "sourceName": "Internet Encyclopedia of Philosophy",
+          "description": "Accessible yet scholarly peer-reviewed introductions.",
+          "level": "Intermediate",
+          "verificationStatus": "search_fallback"
+        },
+        {
+          "id": "seed-britannica-search",
+          "category": "webpage",
+          "title": "Encyclopædia Britannica: \"Confucianism (Ruism — Confucius, Mencius & Zhu Xi)\"",
+          "url": "https://www.britannica.com/search?query=Confucianism%20(Ruism%20%E2%80%94%20Confucius%2C%20Mencius%20%26%20Zhu%20Xi)",
+          "sourceName": "Encyclopædia Britannica",
+          "description": "Clear historical and introductory encyclopedia background.",
+          "level": "Beginner",
+          "verificationStatus": "search_fallback"
+        }
+      ],
+      "bookResources": [
+        {
+          "id": "seed-gutenberg-books",
+          "category": "book",
+          "title": "Project Gutenberg Public-Domain Works: \"Confucianism (Ruism — Confucius, Mencius & Zhu Xi)\"",
+          "url": "https://www.gutenberg.org/ebooks/search/?query=Confucianism%20(Ruism%20%E2%80%94%20Confucius%2C%20Mencius%20%26%20Zhu%20Xi)",
+          "sourceName": "Project Gutenberg",
+          "description": "Legitimate free public-domain primary texts and classic translations.",
+          "whyWorthReading": "Allows direct reading of foundational primary texts without abridgement.",
+          "level": "Intermediate",
+          "isPrimarySource": true,
+          "verificationStatus": "search_fallback"
+        },
+        {
+          "id": "seed-archive-books",
+          "category": "book",
+          "title": "Internet Archive Open Library Texts: \"Confucianism (Ruism — Confucius, Mencius & Zhu Xi)\"",
+          "url": "https://archive.org/search?query=Confucianism%20(Ruism%20%E2%80%94%20Confucius%2C%20Mencius%20%26%20Zhu%20Xi)&and[]=mediatype%3A%22texts%22",
+          "sourceName": "Internet Archive",
+          "description": "Historical editions, scholarly monographs, and multilingual translations.",
+          "whyWorthReading": "Rich archival coverage of comparative commentaries and historical editions.",
+          "level": "Advanced",
+          "verificationStatus": "search_fallback"
+        }
+      ],
+      "academicResources": [
+        {
+          "id": "seed-google-scholar",
+          "category": "academic",
+          "title": "Google Scholar Peer-Reviewed Papers: \"Confucianism (Ruism — Confucius, Mencius & Zhu Xi)\"",
+          "url": "https://scholar.google.com/scholar?q=Confucianism%20(Ruism%20%E2%80%94%20Confucius%2C%20Mencius%20%26%20Zhu%20Xi)",
+          "sourceName": "Google Scholar",
+          "description": "Academic journal articles, citations, and systematic reviews.",
+          "level": "Research",
+          "verificationStatus": "search_fallback"
+        },
+        {
+          "id": "seed-philpapers",
+          "category": "academic",
+          "title": "PhilPapers Philosophy Research Index: \"Confucianism (Ruism — Confucius, Mencius & Zhu Xi)\"",
+          "url": "https://philpapers.org/s/Confucianism%20(Ruism%20%E2%80%94%20Confucius%2C%20Mencius%20%26%20Zhu%20Xi)",
+          "sourceName": "PhilPapers",
+          "description": "Comprehensive bibliographic archive of philosophical papers and monographs.",
+          "level": "Research",
+          "verificationStatus": "search_fallback"
+        }
+      ],
+      "connectedTopics": [
+        {
+          "title": "Confucius (Kǒngzǐ)",
+          "slug": "confucius",
+          "relation": "influences"
+        }
+      ],
+      "mode": "verified-archive",
+      "cacheHit": false,
+      "generatedAt": "2026-11-28T22:38:44.052Z"
+    }
+  }
+}
